@@ -1,0 +1,22 @@
+{
+  "instituteName": "Indian Institute of Technology Guwahati",
+  "centreName": "Centre for Career Development",
+  "logoAsset": "/assets/img/Logo/iitg-logo.png",
+  "address": "Indian Institute of Technology Guwahati, Guwahati, Assam 781039",
+  "phone": "+91-361-258-2175",
+  "emails": [
+    { "label": "General", "address": "ccd@iitg.ac.in" },
+    { "label": "Placement", "address": "placement@iitg.ac.in" },
+    { "label": "Internship", "address": "internship@iitg.ac.in" },
+    { "label": "Training & Placement Office", "address": "tpo@iitg.ac.in" }
+  ],
+  "socialLinks": [
+    { "platform": "linkedin", "url": "https://www.linkedin.com/in/ccdiitg/" },
+    { "platform": "instagram", "url": "https://www.instagram.com/ccd.iitg/" }
+  ],
+  "copyrightHolder": "Centre for Career Development, Indian Institute of Technology Guwahati",
+  "contactFormDestination": {
+    "status": "to be confirmed",
+    "note": "The current site's contact form posts through an opaque third-party form-handling token with no visible destination email in the source markup. Do not invent a destination."
+  }
+}

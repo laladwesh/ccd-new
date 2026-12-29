@@ -1,0 +1,50 @@
+[
+  {
+    "id": "internship-recruitment-25-26",
+    "title": "Internship Recruitment 25–26",
+    "type": "internship",
+    "bodyText": "The registration for Intern Recruitment season has begun. The below link will be activated to facilitate the registration process for the companies soon. Until then please contact via mail: internship@iitg.ac.in",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "https://iitg.ac.in/intern/auth/login/recruiter",
+    "linkLabel": "Internship Portal for Companies",
+    "contactEmail": "internship@iitg.ac.in",
+    "active": true
+  },
+  {
+    "id": "placement-recruitment-25-26",
+    "title": "Placement Recruitment 25–26",
+    "type": "placement",
+    "bodyText": "The registration for Placement Recruitment season has begun. The below link will be activated to facilitate the registration process for the companies soon. Until then please contact via mail: placement@iitg.ac.in",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "https://iitg.ac.in/placements/auth/login/recruiter",
+    "linkLabel": "Placement Portal for Companies",
+    "contactEmail": "placement@iitg.ac.in",
+    "active": true
+  },
+  {
+    "id": "internship-policies-25-26",
+    "title": "Internship Policies 25–26",
+    "type": "policy",
+    "bodyText": "The updated internship policies for this year are now available. Visit the policies section using the sidebar for all policies, or use the button below for the updated policies.",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "/assets/docs/policies/Internship_Policies.pdf",
+    "linkLabel": "Learn more",
+    "contactEmail": null,
+    "active": true
+  },
+  {
+    "id": "placement-policies-25-26",
+    "title": "Placement Policies 25–26",
+    "type": "policy",
+    "bodyText": "The updated placement policies for this year are now available. Visit the policies section using the sidebar for all policies, or use the button below for the updated policies.",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "/assets/docs/policies/Placement_Policies.pdf",
+    "linkLabel": "Learn more",
+    "contactEmail": null,
+    "active": true
+  }
+]

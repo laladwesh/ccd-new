@@ -1,0 +1,63 @@
+{
+  "recruiters": [
+    {
+      "question": "What are the different ways a company can hire students from the campus?",
+      "answer": "The different ways of recruiting students are:\n- Campus Recruitment Program in which final year students participate.\n- Summer Internship Program for pre final year students which can be converted into a pre placement offer."
+    },
+    {
+      "question": "How can a company register itself for the Campus Recruitment Program?",
+      "answer": "To participate in the Campus Recruitment Program, a company must first contact CCD or register on the portal. The company is then sent the login details which would let them login enabling them to post job opportunities & see the profiles of students interested in their job opening. If the portal is unavailable, CCD will provide the JAF in an editable pdf format which the recruiter will fill and revert to the CCD."
+    },
+    {
+      "question": "When does the Recruitment Process start?",
+      "answer": "The recruitment season is held in December every year and the PPT's can be held anytime between mid-September to mid-November."
+    },
+    {
+      "question": "On what basis is the slot allotted to a company for the final placement?",
+      "answer": "Slotting is done subject to the following parameters:\n- Student Preferences\n- Work profile\n- Compensation package\n- Career Prospects\n- Student Intake\n- Past relationship with IIT Guwahati"
+    },
+    {
+      "question": "Where will the company officials be accommodated?",
+      "answer": "Subject to availability of rooms in the institute guest house, accommodation could be arranged at a nominal rate for delegates from a company if they do intimate their requirements to us well in advance."
+    },
+    {
+      "question": "Can a company interview the students already placed in other company?",
+      "answer": "No, once a job is registered against the student, he/she is not entitled to sit for any other company."
+    },
+    {
+      "question": "Are there multiple companies recruiting in the same slot? How is the case of multiple offers resolved?",
+      "answer": "Yes, there are multiple companies recruiting in the same slot. The results of all the companies are announced at the end of the slot and if a student gets multiple offers then he is allowed to choose between one of them and inform the office of his decision before the beginning of the next slot."
+    }
+  ],
+  "students": [
+    {
+      "question": "What are the restrictions on Resume format?",
+      "answer": "Student must strictly follow the official IITG Resume format. Single page resumes are preferred. Some recommended ways to create resumes:\n- Overleaf (https://www.overleaf.com/latex/templates/iit-guwahati-resume/fvqtppmzhvxn)\n- Figma (https://www.figma.com/community/file/1057731080039016074/IIT-Guwahati-Resume/CV-Template/IIT-Guwahati-Resume%2FCV-Template)\n- CV Generator (https://nitish6174.github.io/resume-generator/)"
+    },
+    {
+      "question": "How to mention ranks of different examinations in Resume?",
+      "answer": "Only the Common Rank List (CRL) must be mentioned in the Resume. If someone wants to mention their rank in their department, a mail from the HoD of the department is required. Definitely mention the year of Activity or Achievement."
+    },
+    {
+      "question": "How will personal project be verified?",
+      "answer": "For verification of such projects, one has to submit codes/git repo links/ (or any other proof) as deemed necessary. You will have to clearly mention that the project is a self-project."
+    },
+    {
+      "question": "How will PORs/Club Projects be verified?",
+      "answer": "PORs and Club projects will be ratified through the lists sent by Students' Gymkhana Council (SGC) and respective Club secretaries."
+    },
+    {
+      "question": "How will online courses be verified?",
+      "answer": "You will have to submit the certificate of completion in PDF format."
+    },
+    {
+      "question": "Can we mention audit courses in CV?",
+      "answer": "Yes, audit courses can be mentioned on your resume."
+    },
+    {
+      "question": "Is is required to mention Minor degree on CV?",
+      "answer": "No, you are free to mention your Minor specialisation if you want to. It is not required to mention it.",
+      "sourceTypoNote": "The source question reads \"Is is required\" (not \"Is it required\") \u2014 reproduced verbatim, per project rule."
+    }
+  ]
+}

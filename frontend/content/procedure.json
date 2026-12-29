@@ -1,0 +1,23 @@
+[
+  {
+    "step": 1,
+    "text": "Placement team contacts companies or companies approach placement coordinators via call/mail at placement@iitg.ac.in.",
+    "links": [
+      { "label": "placement coordinators", "href": "/team/lead-student-coordinators" },
+      { "label": "placement@iitg.ac.in", "href": "mailto:placement@iitg.ac.in" }
+    ]
+  },
+  { "step": 2, "text": "A student placement coordinator (POC) is appointed for further discussions." },
+  { "step": 3, "text": "Company fills a job application form for each profile they plan to visit." },
+  { "step": 4, "text": "The corresponding profile on the placement portal is updated by the company or their POC using the submitted JAF." },
+  { "step": 5, "text": "Placement Office verifies the details provided by the company for a particular profile." },
+  { "step": 6, "text": "Dates for Pre-Placement Talk (PPT) and test are finalized by the Placement Office. Involves discussion of POC and the Companies." },
+  { "step": 7, "text": "Job is made available online to students as per the schedule decided by the Placement Office." },
+  { "step": 8, "text": "Interested students apply for the recruitment process of a company through the portal." },
+  { "step": 9, "text": "Companies view resumes of interested students and shortlist candidates." },
+  { "step": 10, "text": "Eligible candidates appear for the coding/aptitude/test round." },
+  { "step": 11, "text": "Shortlisted students selected by the company are eligible to appear for interviews in December." },
+  { "step": 12, "text": "Date and time of the interview are finalised after discussion and approval of CCD office." },
+  { "step": 13, "text": "Interviews of the eligible candidates are conducted on the mutually agreed upon date and time." },
+  { "step": 14, "text": "The company has to provide the selected students the offer letters mentioning compensation, joining dates, etc." }
+]

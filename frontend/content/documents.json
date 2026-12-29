@@ -1,0 +1,423 @@
+[
+  {
+    "id": "report-2025-26",
+    "title": "Placement Report, 2025 – 2026",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2025–2026",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2025_26.pdf",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "report-2024-25",
+    "title": "Placement Report, 2024 – 2025",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2024–2025",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2024_25.pdf",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "report-2023-24",
+    "title": "Placement Report, 2023 – 2024",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2023–2024",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2023_24.pdf",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "report-2022-23",
+    "title": "Placement Report, 2022 – 2023",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2022–2023",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2022_23.pdf",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "report-2021-22",
+    "title": "Placement Report, 2021 – 2022",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2021–2022",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2021_22.pdf",
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "report-2020-21",
+    "title": "Placement Report, 2020 – 2021",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2020–2021",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2020_21.pdf",
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "report-2019-20",
+    "title": "Placement Report, 2019 – 2020",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2019–2020",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2019_20.pdf",
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "report-2018-19",
+    "title": "Placement Report, 2018 – 2019",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2018–2019",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2018_19.pdf",
+    "order": 8,
+    "active": true
+  },
+  {
+    "id": "report-2003-17",
+    "title": "Placement Report, 2003 – 2017",
+    "category": "report",
+    "department": null,
+    "periodLabel": "2003–2017",
+    "fileAsset": "/assets/docs/reports/Placement_reports_2003_17.pdf",
+    "order": 9,
+    "active": true
+  },
+  {
+    "id": "brochure-overall-2027",
+    "title": "Overall Brochure, 2027",
+    "category": "brochure",
+    "department": null,
+    "periodLabel": "2027",
+    "fileAsset": "/assets/docs/brochures/Overall-Brochure-2027.pdf",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "brochure-overall-2026",
+    "title": "Overall Brochure, 2026",
+    "category": "brochure",
+    "department": null,
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/Overall-Brochure-2026.pdf",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "brochure-cse",
+    "title": "Department Brochure — Computer Science and Engineering",
+    "category": "brochure",
+    "department": "Computer Science and Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB CSE.pdf",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "policy-internship-25-26",
+    "title": "Internship Policies, 25–26",
+    "category": "policy",
+    "department": null,
+    "periodLabel": "2025",
+    "fileAsset": "/assets/docs/policies/Internship_Policies.pdf",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "policy-placement-25-26",
+    "title": "Placement Policies, 25–26",
+    "category": "policy",
+    "department": null,
+    "periodLabel": "2025",
+    "fileAsset": "/assets/docs/policies/Placement_Policies.pdf",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "policy-aipc-guidelines",
+    "title": "AIPC Guidelines",
+    "category": "policy",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/policies/AIPC_Guidelines.pdf",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "policy-deferred",
+    "title": "Deferred Placement Policy",
+    "category": "policy",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/policies/Deferred.pdf",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "form-jaf",
+    "title": "Job Application Form",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/JAF.pdf",
+    "order": 1,
+    "active": true
+  },
+  {
+    "id": "form-internship-noc",
+    "title": "Internship NOC",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Internship_NOC.pdf",
+    "order": 2,
+    "active": true
+  },
+  {
+    "id": "form-internship-declaration-pg",
+    "title": "Internship Declaration (PG)",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Internship_Declaration_PG.pdf",
+    "order": 3,
+    "active": true
+  },
+  {
+    "id": "form-phd-application",
+    "title": "PhD Application Form",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/PhD_Application_Form.pdf",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "brochure-bsbe",
+    "title": "Department Brochure — Biosciences and Bioengineering",
+    "category": "brochure",
+    "department": "Biosciences and Bioengineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB BSBE.pdf",
+    "order": 4,
+    "active": true
+  },
+  {
+    "id": "brochure-chemical",
+    "title": "Department Brochure — Chemical Engineering",
+    "category": "brochure",
+    "department": "Chemical Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Chemical.pdf",
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "brochure-chemistry",
+    "title": "Department Brochure — Chemistry",
+    "category": "brochure",
+    "department": "Chemistry",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Chemistry.pdf",
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "brochure-civil",
+    "title": "Department Brochure — Civil Engineering",
+    "category": "brochure",
+    "department": "Civil Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Civil.pdf",
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "brochure-ds",
+    "title": "Department Brochure — Data Science (MA-EEE-DSAI)",
+    "category": "brochure",
+    "department": "Data Science (MA-EEE-DSAI)",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB DS.pdf",
+    "order": 8,
+    "active": true
+  },
+  {
+    "id": "brochure-design",
+    "title": "Department Brochure — Design",
+    "category": "brochure",
+    "department": "Design",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Design.pdf",
+    "order": 9,
+    "active": true
+  },
+  {
+    "id": "brochure-eee",
+    "title": "Department Brochure — Electronics and Electrical Engineering",
+    "category": "brochure",
+    "department": "Electronics and Electrical Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB EEE.pdf",
+    "order": 10,
+    "active": true
+  },
+  {
+    "id": "brochure-sese",
+    "title": "Department Brochure — Energy Science and Engineering",
+    "category": "brochure",
+    "department": "Energy Science and Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB SESE.pdf",
+    "order": 11,
+    "active": true
+  },
+  {
+    "id": "brochure-hst",
+    "title": "Department Brochure — Health science and technology",
+    "category": "brochure",
+    "department": "Health science and technology",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB HST.pdf",
+    "order": 12,
+    "active": true
+  },
+  {
+    "id": "brochure-hss",
+    "title": "Department Brochure — Humanities and Social Sciences",
+    "category": "brochure",
+    "department": "Humanities and Social Sciences",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB HSS.pdf",
+    "order": 13,
+    "active": true
+  },
+  {
+    "id": "brochure-maths",
+    "title": "Department Brochure — Mathematics",
+    "category": "brochure",
+    "department": "Mathematics",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Maths.pdf",
+    "order": 14,
+    "active": true
+  },
+  {
+    "id": "brochure-sob",
+    "title": "Department Brochure — MBA",
+    "category": "brochure",
+    "department": "MBA",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB SOB.pdf",
+    "order": 15,
+    "active": true
+  },
+  {
+    "id": "brochure-me",
+    "title": "Department Brochure — Mechanical Engineering",
+    "category": "brochure",
+    "department": "Mechanical Engineering",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB ME.pdf",
+    "order": 16,
+    "active": true
+  },
+  {
+    "id": "brochure-physics",
+    "title": "Department Brochure — Physics",
+    "category": "brochure",
+    "department": "Physics",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB Physics.pdf",
+    "order": 17,
+    "active": true
+  },
+  {
+    "id": "brochure-sart",
+    "title": "Department Brochure — School of Agro and Rural Technology",
+    "category": "brochure",
+    "department": "School of Agro and Rural Technology",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB SART.pdf",
+    "order": 18,
+    "active": true
+  },
+  {
+    "id": "brochure-dsai",
+    "title": "Department Brochure — School of Data Science & AI",
+    "category": "brochure",
+    "department": "School of Data Science & AI",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB DSAI.pdf",
+    "order": 19,
+    "active": true
+  },
+  {
+    "id": "brochure-sisas",
+    "title": "Department Brochure — School of Interdisciplinary Studies and Sustainability",
+    "category": "brochure",
+    "department": "School of Interdisciplinary Studies and Sustainability",
+    "periodLabel": "2026",
+    "fileAsset": "/assets/docs/brochures/dept_26/DB SISAS.pdf",
+    "order": 20,
+    "active": true
+  },
+  {
+    "id": "brochure-rural-technology",
+    "title": "Department Brochure — Rural Technology",
+    "category": "brochure",
+    "department": "Rural Technology",
+    "periodLabel": null,
+    "periodLabelStatus": "to be confirmed — this file is in an older dept/ folder, separate from the dept_26/ set; year not confirmed",
+    "fileAsset": "/assets/docs/brochures/dept/DB Rural Technology.pdf",
+    "order": 21,
+    "active": true
+  },
+  {
+    "id": "form-collaborative-research-step0",
+    "title": "Collaborative Research Form (Step 0)",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Collaborative_Research_Form_External_Companies_Step_0.pdf",
+    "order": 5,
+    "active": true
+  },
+  {
+    "id": "form-collaborative-research-step1",
+    "title": "Collaborative Research Form 1",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Collaborative_Research_Form_for_Students_Step_1.pdf",
+    "order": 6,
+    "active": true
+  },
+  {
+    "id": "form-collaborative-research-step2",
+    "title": "Collaborative Research Form 2",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Collaborative_Research_Form_Supervisor_and_Companies_Step_2.pdf",
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "form-academic-leave",
+    "title": "Long Academic Leave Form",
+    "category": "form",
+    "department": null,
+    "periodLabel": null,
+    "fileAsset": "/assets/docs/forms/Academic_Leave_Longer_duration.pdf",
+    "order": 8,
+    "active": true
+  }
+]

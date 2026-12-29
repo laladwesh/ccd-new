@@ -1,0 +1,50 @@
+{
+  "slug": "recruiters",
+  "title": "For Companies - CCD, IIT Guwahati",
+  "metaDescription": "Explore the comprehensive hub tailored for companies at IIT Guwahati's Career Development Centre (CCD). Access tools, policies, portal links, FAQs, and placement reports in one place, facilitating effective company-student interactions. Contact us at placement@iitg.ac.in for further assistance.",
+  "updatedAt": null,
+  "updatedAtStatus": "to be confirmed",
+  "leadParagraph": "Collection of resources to facilitate recruitment at IIT Guwahati",
+  "mainPoints": [
+    {
+      "title": "Placement Brochures",
+      "body": "Overall brochure containing the steps for registration in placement season, department-wise brochures, profile-wise brochures and more."
+    },
+    {
+      "title": "Portals",
+      "body": "Provides a streamlined interface to connect with talented students, post job opportunities, and efficiently manage the placement and internship process."
+    },
+    {
+      "title": "Placement Reports",
+      "body": "Comprehensive documents encompassing placement season summaries, departmental breakdowns, profile-specific analyses, and additional valuable information."
+    },
+    {
+      "title": "Policies and Documents",
+      "body": "Policies for the placement and intern recruitment season, All IITs' Placement Committee (AIPC) Guidelines, Job Application Form (JAF) and more."
+    },
+    {
+      "title": "F.A.Q.",
+      "body": "Provides essential information and answers commonly asked questions regarding the placement and internship process at IIT Guwahati."
+    }
+  ],
+  "procedureLink": {
+    "label": "View the full placement procedure",
+    "href": "/procedure"
+  },
+  "relatedDocumentIds": [
+    "brochure-overall-2026",
+    "report-2024-25",
+    "policy-placement-25-26"
+  ],
+  "contactEmails": [
+    {
+      "label": "Placement",
+      "address": "placement@iitg.ac.in"
+    }
+  ],
+  "faqLink": {
+    "label": "FAQ for Companies",
+    "href": "/recruiters/faq",
+    "status": "built"
+  }
+}

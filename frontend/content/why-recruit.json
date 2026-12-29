@@ -1,0 +1,100 @@
+[
+  {
+    "order": 1,
+    "title": "Excellence Reflected in Rankings",
+    "bodyText": "Ranked 8th nationally, IIT Guwahati is dedicated to achieving excellence, with our rankings mirroring remarkable advancements.",
+    "modalTitle": "Excellence Reflected In Global & National Rankings",
+    "rankings": [
+      { "label": "QS World University Ranking by subject (Engineering and Technology)", "year": "2025", "value": "140" },
+      { "label": "QS World University Ranking", "year": "2026", "value": "334" },
+      { "label": "NIRF (Engineering)", "year": "2025", "value": "8" },
+      { "label": "NIRF (Overall)", "year": "2025", "value": "11" },
+      { "label": "India Today Rankings (Engineering)", "year": "2025", "value": "5" }
+    ],
+    "rankingFiguresStatus": "to be confirmed — the Director's message, the Head's message and this rankings list give different NIRF and QS figures for the same year (see the Home page's Messages section). These figures are taken from the source's own rankings modal; reconciliation is pending confirmation from the Institute."
+  },
+  {
+    "order": 2,
+    "title": "Extracurricular & Leadership Opportunities",
+    "bodyText": "IIT Guwahati provides diverse extracurricular chances such as student councils, sports contests, clubs, and festivals, cultivating a balanced and enthusiastic student community.",
+    "modalTitle": "Extracurricular and Leadership Opportunities at IIT Guwahati",
+    "paragraphs": [
+      "The true motto of IIT Guwahati - achieving excellence through the amalgamation of the mind, heart, and body - is brilliantly exhibited through the myriad extracurricular, sports, and leadership roles undertaken by the students, in addition to a strenuous academic schedule. Students show intense time-management, intrapersonal, interpersonal as well as managerial and leadership skills as they take up versatile roles, such as managing the student body, organizing international festivals, competing fiercely in prestigious national and international competitions, and taking up social initiatives."
+    ],
+    "subsections": [
+      {
+        "heading": "Student Gymkhana Council",
+        "body": "The Students' Gymkhana Council is the body that promotes the objectives of fostering extra-curricular and co-curricular activities and welfare of the students during their stay on the campus. Being in the Gymkhana council enhances a student's leadership and managerial skills."
+      },
+      {
+        "heading": "Inter-Hostel Events",
+        "body": "Fierce competition exists amongst the residents of the 10 hostels of IIT Guwahati, which is exhibited during the inter-hostel technical, sports, and cultural festivals leading up to the overall championship. Students are thus provided with ample opportunities to nurture and develop their team-bonding and interpersonal skills. Major inter-hostel events: Manthan (Cultural), Spardha (Sports), Kriti (Technical)."
+      },
+      {
+        "heading": "Sports and Inter IIT",
+        "body": "The institute is well equipped with training infrastructure for major outdoor and indoor sports including football, hockey, basketball, body-building, cricket, volleyball, lawn tennis, athletics, badminton, squash, swimming, and more. Students work rigorously all year-round for the Inter-IIT sports meet held in December every year. IITG students have exemplary records in these events and in several national level sports competitions."
+      },
+      {
+        "heading": "Clubs",
+        "body": "Imperative to promoting co-curricular activities, the 30+ active clubs of IIT Guwahati provide stimulus and order for growth and experience in cultural, technical, sports, and entrepreneurship."
+      },
+      {
+        "heading": "Student Organized Fests",
+        "body": "Each year, the students organize three major international festivals in the field of culture, technology, and entrepreneurship, run and managed entirely by students."
+      },
+      {
+        "heading": "Alcheringa — The Annual Cultural Festival",
+        "body": "Alcheringa has completed 19 successful editions and is the largest cultural festival of North-East India."
+      },
+      {
+        "heading": "Techniche — The Annual Techno-Management Festival",
+        "body": "Techniche has completed 14 successful editions and has become one of the largest Techno-Management Festivals in the country, with modules such as robotics, technical writing, workshops, industrial conclave, and lecture series."
+      },
+      {
+        "heading": "Udgam — The Annual Entrepreneurship Summit",
+        "body": "E-Cell organizes this summit annually, bringing together workshops, lectures, and showcases of the most promising entrepreneurs and start-ups of India."
+      }
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Rigorous Admission Process",
+    "bodyText": "At IIT Guwahati, every student's admission undergoes a stringent selection procedure, ensuring the cultivation of some of India's brightest minds.",
+    "modalTitle": "Rigorous Admission Process",
+    "admissionRoutes": [
+      { "programme": "B.Tech Programs", "route": "JEE (Advanced Joint Entrance Examination)" },
+      { "programme": "M.Tech, M.Sc Programs", "route": "GATE (Graduate Aptitude Test in Engineering)" },
+      { "programme": "M.Des and PhD Programs", "route": "CEED (Common Entrance Exam for Design)" },
+      { "programme": "M.Sc. Programs", "route": "JAM (Joint Admission Test for M.Sc.)" },
+      { "programme": "B.Des Programs", "route": "UCEED (Undergraduate Common Entrance Exam in Design)" },
+      { "programme": "M.S. by Research Programs", "route": "GATE examination, written test, and interview" },
+      { "programme": "Ph.D. Programs", "route": "Departmental entrance examination and interview" },
+      { "programme": "M.B.A. Programs", "route": "CAT (Common Admission Test)" }
+    ],
+    "sourceNote": "The source lists both \"M.Tech, M.Sc Programs\" (via GATE) and a separate \"M.Sc. Programs\" (via JAM) as two distinct rows — reproduced as-is, not merged, since the source itself keeps them separate."
+  },
+  {
+    "order": 4,
+    "title": "Leading Excellence Across Disciplines",
+    "bodyText": "Explore the rich array of schools, departments, and centers that contribute to IIT Guwahati's excellence in the broad range of fields ranging from Computer Science to Core, Design to Business Administration.",
+    "modalTitle": "Leading Excellence Across Disciplines",
+    "departments": [
+      "Biosciences & Bioengineering", "Chemical Engineering", "Chemistry", "Civil Engineering",
+      "Computer Science and Engineering", "Design", "Electronics & Electrical Engineering",
+      "Humanities and Social Sciences", "Mathematics", "Mechanical Engineering", "Physics"
+    ],
+    "schools": [
+      "School of Agro and Rural Technology", "School of Business",
+      "Mehta Family School of Data Science and Artificial Intelligence",
+      "School of Energy Science and Engineering",
+      "Jyoti & Bhupat Mehta School of Health Sciences and Technology"
+    ],
+    "centres": [
+      "Disaster Management and Research", "Drone Technology", "The Environment",
+      "Indian Knowledge Systems", "Intelligent Cyber Physical Systems",
+      "Linguistic Science and Technology", "Manekshaw Centre of Excellence for National Security Studies and Research",
+      "Nanotechnology", "Sustainable Polymers", "Sustainable Water Research"
+    ],
+    "countsStatus": "The source's own disciplines list gives 11 departments, 5 schools and 10 centres — this disagrees with the Head's and Director's messages, which both say \"nine\" academic centres. The list above is reproduced in full; the 9-vs-10 count is to be confirmed, not guessed."
+  }
+]

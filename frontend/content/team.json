@@ -1,0 +1,1917 @@
+[
+  {
+    "name": "Dr. John Jose",
+    "category": "head",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Head of Centre, CCD / Professor (Dept. of CSE)",
+    "photoAsset": "/assets/img/Faculty Heads/john_jose.jpg"
+  },
+  {
+    "name": "Dr. Lalit Mohan Pandey",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Sep 2022 – Dec 2024)",
+    "department": "Biosciences and Bioengineering Department"
+  },
+  {
+    "name": "Dr. Abhishek Kumar",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Sep 2020 – Dec 2022)",
+    "department": "Civil Engineering Department"
+  },
+  {
+    "name": "Prof. Vinayak Narayan Kulkarni",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Feb 2020 – Sep 2020)",
+    "department": "Mechanical Engineering Department"
+  },
+  {
+    "name": "Prof. Rakhesh Singh Kshetrimayum",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Apr 2018 – Feb 2020)",
+    "department": "Electrical and Electronics Engineering Department"
+  },
+  {
+    "name": "Prof. Kaustubha Mohanty",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Apr 2015 – Apr 2018)",
+    "department": "Chemical Engineering Department"
+  },
+  {
+    "name": "Dr. Natesan Srinivasan",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Jun 2012 – Apr 2015)",
+    "department": "Mathematics Department"
+  },
+  {
+    "name": "Dr. Saurabh Basu",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Jul 2009 – Jun 2012)",
+    "department": "Physics Department"
+  },
+  {
+    "name": "Prof. Debabrata Chakraborty",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: Aug 2008 – Jul 2009)",
+    "department": "Mechanical Engineering Department"
+  },
+  {
+    "name": "Prof. Ratnajit Bhattacharjee",
+    "category": "former_head",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Former Head of Centre, CCD (tenure: May 2005 – Aug 2008)",
+    "department": "Electrical and Electronics Engineering Department"
+  },
+  {
+    "name": "Dr. Rajkumar P. Thummer",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Faculty Coordinator for Placement / Associate Professor (Dept. of BSBE)",
+    "coordinatorId": "fc1",
+    "openItem": "Email to be confirmed. The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page."
+  },
+  {
+    "name": "Dr. Biranchi Panda",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Faculty Coordinator for Internship / Associate Professor (Dept. of Mechanical Engineering)",
+    "coordinatorId": "fc2",
+    "openItem": "Email to be confirmed. The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page. This person also appears as a Department Faculty Coordinator for two departments on this page — role/department assignment to be confirmed."
+  },
+  {
+    "name": "Dr. Aariya Sen",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Faculty Coordinator for Training and Skilling / Assistant Professor (School of Business)",
+    "coordinatorId": "fc3",
+    "openItem": "Email to be confirmed (the source page's email link text and underlying address do not match). The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page."
+  },
+  {
+    "name": "Prof. Nitin Chaudhary",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Biosciences & Bioengineering"
+  },
+  {
+    "name": "Dr. Sumit Kumar",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Chemical Engineering"
+  },
+  {
+    "name": "Dr. Samir Kr. Sarkar",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Chemistry"
+  },
+  {
+    "name": "Dr. Santu Kar",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Debayan Dhar",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Design"
+  },
+  {
+    "name": "Dr. Ayon Ganguly",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Mathematics"
+  },
+  {
+    "name": "Dr. Vipul Dutta",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Humanities & Social Sciences"
+  },
+  {
+    "name": "Dr. Biranchi Panda",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Mechanical Engineering",
+    "openItem": "This person appears under more than one department/role on the source page (also an Overall Faculty Coordinator) — confirm whether this is one person holding multiple roles or a data entry duplication."
+  },
+  {
+    "name": "Dr. Abhishek Shrivastava",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Linguistic Science and Technology"
+  },
+  {
+    "name": "Dr. Anirban Dasgupta",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Electronics & Electrical Engineering"
+  },
+  {
+    "name": "Dr. Chandan Karfa",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Computer Science & Engineering"
+  },
+  {
+    "name": "Dr. Sagar Surendra Deshmukh",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "School of Agro and Rural Technology"
+  },
+  {
+    "name": "Dr. E S N Raju P",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Energy Science and Engineering"
+  },
+  {
+    "name": "Prof. Subhash Thota",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Physics"
+  },
+  {
+    "name": "Ms. Aariya Sen",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Business"
+  },
+  {
+    "name": "Dr. Rajiv Kumar Kar",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Health Sciences and Technology"
+  },
+  {
+    "name": "Dr. Kaustubh Dasgupta",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Disaster Management & Research"
+  },
+  {
+    "name": "Dr. Ankush Bag",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Nanotechnology"
+  },
+  {
+    "name": "Dr. Biranchi Panda",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Intelligent Cyber Physical Systems",
+    "openItem": "This person appears under more than one department/role on the source page (also an Overall Faculty Coordinator) — confirm whether this is one person holding multiple roles or a data entry duplication."
+  },
+  {
+    "name": "Dr. Neeraj Kumar Sharma",
+    "category": "faculty_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Faculty Coordinator",
+    "department": "Data Science and Artificial Intelligence"
+  },
+  {
+    "name": "Ms. Akangshita Goswami",
+    "category": "placement_training_officer",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Career Development Officer",
+    "photoAsset": "/assets/img/TPO/CDO.jpeg"
+  },
+  {
+    "name": "Mr. Vishesh Jindal",
+    "category": "placement_training_officer",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Personality Development Trainer",
+    "photoAsset": "/assets/img/TPO/pdt.png"
+  },
+  {
+    "name": "Hitesh Arjunbhai Ramrakhiyani",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Hitesh.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Kumud Malik",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Kumud.jpeg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Chandrashekhar Rao",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Chandrashekhar.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rishav Bharti",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Rishav.PNG",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aadit Siroya",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Aadit.jpg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Ravit Chatrath",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Ravit.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Saksham Kumar Bansal",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Saksham.jpeg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Shivam",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Industry Liaison",
+    "photoAsset": "/assets/img/LSC26-27/Shivam.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Nena Thokchom",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/Nena.jpeg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Abhishek Anand",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/AA.jpg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Krupakar Reddy Akiti",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/Krupakar.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Abhinav Soni",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/Abhinav.jpg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Gaurav Anand",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/Gaurav.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Avinash Gupta",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Logistics Support",
+    "photoAsset": "/assets/img/LSC26-27/Avinash.jpeg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rahul Raj",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Training & Skilling",
+    "photoAsset": "/assets/img/LSC26-27/Rahul.JPG",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Ishika Mandal",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Training & Skilling",
+    "photoAsset": "/assets/img/LSC26-27/Ishika.jpg",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Pratyush Kumar Jha",
+    "category": "lead_student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator",
+    "department": "Training & Skilling",
+    "photoAsset": "/assets/img/LSC26-27/Pratyush.png",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Mayank Agrawal",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Rajat Gupta",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Saikiran Yalgam",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Vishnudatta I",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Amal Abraham",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Ashu Kumar",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Anirban Ghosh",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Aagam Bhavesh Mehta",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Nidhin Sanilkumar",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "25-26"
+  },
+  {
+    "name": "Avinav Yadav",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Jagdish Panda",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Mansi Nema",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Sayak Bhattacharya",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Sravya Vardhani",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Priyanshu Kumar",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "24-25"
+  },
+  {
+    "name": "Rethym Gupta",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Umang Jain",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Prakhar Pandey",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Ankush Patanwal",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Zainab Sariya",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Ishaan Agrawal",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Abhijeet Patnaik",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Pankaj Sharma",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Deep Shikha",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Sajal Gupta",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Chiranjeet Mishra",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Nitya Tiwari",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Krunal Patel",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Bhavesh Solanki",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Samarth Khanna",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "23-24"
+  },
+  {
+    "name": "Ashwani Yadav",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Ayush Agarwal",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Ayush Prasad Kini",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Ishant Khurana",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Mugundhan B",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Murtaza Nimachwala",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Prasshanna S",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Saket Kuchibhotla",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Siddharth Shankar Pandey",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Varenyam Bakshi",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "22-23",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Maneshwar Singh",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Pratyush Muduli",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Ramakant",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Sachidanand Prajapati",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Vineeth Sai Ram Varma",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Sanskar Kumar",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Smita Saxena",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Vishwaprasanna Hariharan",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Vaibhav Kumar Singh",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "21-22",
+    "openItem": "Name reconstructed from a line-wrapped source listing — exact spelling/word-split to be confirmed against the live page."
+  },
+  {
+    "name": "Abhinav Singh",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Jayant Bhaskar",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Krishnakant Singh",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Kushal Paudel",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Milan Rayat",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Omang Saxena",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Sanchit Khess",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Shubham Rohilla",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Unmesh Desale",
+    "category": "lead_student_coordinator",
+    "active": false,
+    "consentStatus": "unconfirmed",
+    "role": "Lead Student Coordinator (historical)",
+    "cohortYear": "20-21"
+  },
+  {
+    "name": "Amey Shriram Mindewar",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Angela Anna Jossy",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aparna Udayan",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aravind Darbha",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Bhogi Rama Krishna",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Cyrus Mohan Ponnamalla",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Devesh Tripathi",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Harshit Garg",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Harshita Garg",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Jadi Pranathi",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Jaya Dass",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Jayanth Mummana",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Kedar Dattaram Pednekar",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Kritansh Singh",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Lipsa Priyadarshini Dash",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Mayuresh Shet",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Prem Prakash Agarwal",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Ravi Shekhar Sharma",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Razeen Aman",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rohan Ankush Lokhande",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Sohini Bhattacharjee",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Suraj Kumar",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Sweta Kumari",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Vinit Kumar Sharma",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Industry Liaison",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aahel Paul",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aishvaryaa J",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Anivesh Garauthiya",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Anjana K Mohan",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Dev Shukla",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Freya Sheth",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Mahi Chauhan",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Nachiket Nagda",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Pathikrit Deb Purkayastha",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Pondala Jaswanth",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rishabh Nayan",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rishav Kumar",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Rohit Attri",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Sayantanu Ghosh",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Shiladitya Patra",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Swarnava Kundu",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Operations",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Bibek Nath",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Technical",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Kabya Ranjan Chaubey",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Technical",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Nomula Hari Chakravarthy",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Technical",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Raman Agrawal",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Technical",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Yash Raghav",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Logistics - Technical",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Aishwarya Rao",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Anurag Singh",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Barrenkula Charan Sai",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Deepu Asish Durga Mohan Naid",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Janhavi Tripathi",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Prarthana M",
+    "category": "student_coordinator",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Student Coordinator",
+    "department": "Training & Skilling",
+    "cohortYear": "26-27"
+  },
+  {
+    "name": "Harsh H Nair",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Rural Technology"
+  },
+  {
+    "name": "Sourav Paul",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Biotechnology"
+  },
+  {
+    "name": "Ritu Sharma",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Bioengineering"
+  },
+  {
+    "name": "Nikhil J Amin",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Materials Science and Technology"
+  },
+  {
+    "name": "Rahul Dev",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Petroleum Science and Technology"
+  },
+  {
+    "name": "Vikas Ramprasad Gupta",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Computer Aided Process Engineering"
+  },
+  {
+    "name": "Borish Heisnam",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Earth System Science and Engineering"
+  },
+  {
+    "name": "Arsalan Hasan",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Environmental Engineering"
+  },
+  {
+    "name": "Ananya Mishra",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Geotechnical Engineering"
+  },
+  {
+    "name": "Hemanth Dommaraju",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Infrastructure Engineering and Management"
+  },
+  {
+    "name": "Amen Bakthiar K M",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Structural Engineering"
+  },
+  {
+    "name": "Hamid Irfan",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Transportation Systems Engineering"
+  },
+  {
+    "name": "Bivash Ghosh",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Water Resources Engineering and Management"
+  },
+  {
+    "name": "Samual",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Computer Science and Engineering",
+    "openItem": "First name only in source — surname to be confirmed, not guessed."
+  },
+  {
+    "name": "Gaurav",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Communication Engineering",
+    "openItem": "First name only in source — surname to be confirmed, not guessed."
+  },
+  {
+    "name": "Animesh Sinha",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Power Engineering"
+  },
+  {
+    "name": "Akhilesh Kumar Jena",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Microelectronics, Photonics & RF Engineering"
+  },
+  {
+    "name": "Mayank Chauhan",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Signal Processing & Machine Learning"
+  },
+  {
+    "name": "Ameya S Moghe",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "VLSI and Nanoelectronics"
+  },
+  {
+    "name": "Mukesh Kumar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Systems, Control and Automation"
+  },
+  {
+    "name": "Yash Thakkar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Robotics and Artificial Intelligence"
+  },
+  {
+    "name": "Prasann Arora",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Data Science"
+  },
+  {
+    "name": "Likitha V",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Food Science and Technology"
+  },
+  {
+    "name": "Sumit Tanaji Wathore",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Medical Devices and Diagnostics"
+  },
+  {
+    "name": "Dhanishtha Sandeep Desai",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Regenerative Medicines, Stem Cells and Therapeutics"
+  },
+  {
+    "name": "Payal Anand Pawar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Aerodynamics and Propulsion"
+  },
+  {
+    "name": "Dhanush V",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Computational Mechanics"
+  },
+  {
+    "name": "Shaishav Verma",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Manufacturing Science and Engineering"
+  },
+  {
+    "name": "Shubhronil Mondal",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Fluids and Thermal Engineering"
+  },
+  {
+    "name": "Mayank Gupta",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Tech",
+    "specialisation": "Machine Design"
+  },
+  {
+    "name": "Diganta Biswas",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Des",
+    "specialisation": "General"
+  },
+  {
+    "name": "Gaurav Chourasia",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Des",
+    "specialisation": "Electronic Product Design"
+  },
+  {
+    "name": "Soham Banshpal",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "MBA"
+  },
+  {
+    "name": "Shivam Shandilya",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.A",
+    "specialisation": "Development Studies"
+  },
+  {
+    "name": "Roshni Mhetre",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.A",
+    "specialisation": "Liberal Arts"
+  },
+  {
+    "name": "Naitik Gupta",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Sc",
+    "specialisation": "Physics"
+  },
+  {
+    "name": "Saurabh Gupta",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Sc",
+    "specialisation": "Chemistry"
+  },
+  {
+    "name": "Chetan Malik",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Sc",
+    "specialisation": "Mathematics"
+  },
+  {
+    "name": "Himanshu Rauniyar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "M.Sc",
+    "specialisation": "Mathematics and Computing"
+  },
+  {
+    "name": "Govind Verma",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "MS(R)",
+    "specialisation": "Energy Science and Engineering"
+  },
+  {
+    "name": "Annigandla Kameshwara Rao",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Computer Science and Engineering"
+  },
+  {
+    "name": "Pallempati Sharvani",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Data Science and Artificial Intelligence"
+  },
+  {
+    "name": "Kanav Bansal",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Mathematics and Computing"
+  },
+  {
+    "name": "Kummetha Manvitha",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Electronics and Communication Engineering"
+  },
+  {
+    "name": "Krrish Kavya",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Electronics and Electrical Engineering"
+  },
+  {
+    "name": "Amit Kumar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Mechanical Engineering"
+  },
+  {
+    "name": "Tanmay Kumar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Chemical Engineering"
+  },
+  {
+    "name": "Ayush Kumar",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Civil Engineering"
+  },
+  {
+    "name": "Srinjoy Ghosh",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Chemical Science and Technology"
+  },
+  {
+    "name": "Kothawala Khush Nilesh",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Energy Engineering"
+  },
+  {
+    "name": "Jasvindar Singh",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Engineering Physics"
+  },
+  {
+    "name": "Harshit Saraswat",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Tech",
+    "specialisation": "Biosciences and Bioengineering"
+  },
+  {
+    "name": "Akshat Sharma",
+    "category": "department_representative",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Department Placement Representative",
+    "programme": "B.Des",
+    "specialisation": "Design"
+  },
+  {
+    "name": "Bablu Das",
+    "category": "administrative_staff",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Superintendent",
+    "photoAsset": "/assets/img/Administrative Staff/bablu_das.jpg"
+  },
+  {
+    "name": "Rupinder Singh",
+    "category": "administrative_staff",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Superintendent",
+    "photoAsset": "/assets/img/Administrative Staff/rupinder.jpeg"
+  },
+  {
+    "name": "Durga Sarma",
+    "category": "administrative_staff",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Senior Attendant",
+    "photoAsset": "/assets/img/Administrative Staff/durga.jpeg"
+  },
+  {
+    "name": "Abhinab Jyoti Boruah",
+    "category": "administrative_staff",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Technical Staff",
+    "photoAsset": "/assets/img/Administrative Staff/abhinab.jpg"
+  },
+  {
+    "name": "Perkyson Shadap",
+    "category": "administrative_staff",
+    "active": true,
+    "consentStatus": "unconfirmed",
+    "role": "Technical Staff",
+    "photoAsset": "/assets/img/Administrative Staff/perkyson.jpg"
+  }
+]

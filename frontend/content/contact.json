@@ -1,0 +1,25 @@
+{
+  "title": "Contact Us",
+  "eyebrow": "For Companies",
+  "address": [
+    "Office of the Centre for Career Development,",
+    "Indian Institute of Technology Guwahati,",
+    "Assam, India - 781039"
+  ],
+  "phone": "+91-361-258-2175",
+  "emails": [
+    { "address": "ccd@iitg.ac.in", "purpose": "CCD office" },
+    { "address": "placement@iitg.ac.in", "purpose": "Placements" },
+    { "address": "internship@iitg.ac.in", "purpose": "Internships" },
+    { "address": "tpo@iitg.ac.in", "purpose": "Training & Placement Officer" }
+  ],
+  "formFields": [
+    { "name": "company_name", "label": "Company Name", "type": "text", "required": true },
+    { "name": "name", "label": "Your Name", "type": "text", "required": true },
+    { "name": "designation", "label": "Your Designation", "type": "text", "required": true },
+    { "name": "phone", "label": "Your Phone Number", "type": "tel", "required": true },
+    { "name": "email", "label": "Your Email", "type": "email", "required": true },
+    { "name": "message", "label": "Message", "type": "textarea", "required": true }
+  ],
+  "formDestinationStatus": "to be confirmed — the source site's form posted through an opaque third-party (Bootstrap Studio) email-forwarding token with no visible destination address in the markup; do not invent a destination."
+}

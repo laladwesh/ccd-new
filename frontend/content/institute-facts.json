@@ -1,0 +1,10 @@
+{
+  "established": "1994",
+  "departments": "11",
+  "schools": "5",
+  "centres": "10",
+  "centresStatus": "to be confirmed — the Home page's own \"Disciplines\" modal lists 10 named centres, but the Director's and Head's messages both say \"nine\" academic centres. The figure above (10) is the one actually counted from the named list; the discrepancy is not resolved.",
+  "nirfEngineering2025": "Rank 8",
+  "rankingFiguresStatus": "to be confirmed — the Director's message, the Head's message and the rankings table give different NIRF and QS figures for the same year. Figures above are taken from the rankings table as published; reconciliation is pending confirmation from the Institute. Do not treat as final.",
+  "unusedNote": "This file is not currently rendered anywhere in the UI — its content (department/school/centre counts, NIRF rank) is instead shown via the Home page's \"Why Recruit\" Disciplines and Rankings panels (frontend/content/why-recruit.json), which are more complete. Kept, not deleted, per project rule; flagged here rather than silently left stale."
+}

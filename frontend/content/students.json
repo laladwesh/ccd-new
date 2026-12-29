@@ -1,0 +1,50 @@
+{
+  "slug": "students",
+  "title": "For Students - CCD, IIT Guwahati",
+  "metaDescription": "Discover a comprehensive resource hub for students at IIT Guwahati's Career Development Centre (CCD). Access tools, policies, portal links, and FAQs all in one place for streamlined student-company interactions. Contact us at placement@iitg.ac.in for further assistance.",
+  "updatedAt": null,
+  "updatedAtStatus": "to be confirmed",
+  "leadParagraph": "Collection of resources to facilitate recruitment at IIT Guwahati",
+  "mainPoints": [
+    {
+      "title": "Policies, Forms & Docs",
+      "body": "Policies for the placement and intern recruitment season, internship NOC form, collaborative research declaration form and more"
+    },
+    {
+      "title": "Portals",
+      "body": "The internship and placement portals for students offer comprehensive platforms to discover, apply, and secure placements and internships"
+    },
+    {
+      "title": "Resume Building",
+      "body": "Convenient and user-friendly platforms like Overleaf, Figma and Resume Builder for creating resumes adhering to the IITG CV format."
+    },
+    {
+      "title": "F.A.Q.",
+      "body": "Compilation for students addressing various queries, including resume-related doubts. If none answer your queries, contact the SPCs."
+    }
+  ],
+  "procedureLink": {
+    "label": "View the full placement procedure",
+    "href": "/procedure"
+  },
+  "relatedDocumentIds": [
+    "policy-internship-25-26",
+    "form-internship-noc",
+    "form-collaborative-research-step1"
+  ],
+  "contactEmails": [
+    {
+      "label": "Placement",
+      "address": "placement@iitg.ac.in"
+    }
+  ],
+  "faqLink": {
+    "label": "FAQ for Students",
+    "href": "/students/faq",
+    "status": "built"
+  },
+  "eligibilityLink": {
+    "label": "Eligibility & Instructions",
+    "href": "/students/eligibility"
+  }
+}
