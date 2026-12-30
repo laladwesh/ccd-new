@@ -3,6 +3,7 @@ import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
 import TeamCard from "../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 export const metadata = {
   title: "Team",
@@ -46,7 +47,7 @@ export default function TeamHubPage() {
 
       <section className="section section-band">
         <div className="container">
-          <a href="/team/leadership" className="section-link type-h2">
+          <a href={withBase("/team/leadership")} className="section-link type-h2">
             Head of Centre
             <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
@@ -67,7 +68,7 @@ export default function TeamHubPage() {
 
       <section className="section">
         <div className="container">
-          <a href="/team/faculty-coordinators" className="section-link type-h2">
+          <a href={withBase("/team/faculty-coordinators")} className="section-link type-h2">
             Faculty Coordinators
             <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
@@ -91,7 +92,7 @@ export default function TeamHubPage() {
 
       <section className="section section-band">
         <div className="container">
-          <a href="/team/lead-student-coordinators" className="section-link type-h2">
+          <a href={withBase("/team/lead-student-coordinators")} className="section-link type-h2">
             Lead Student Coordinators 2026–27
             <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
@@ -118,7 +119,7 @@ export default function TeamHubPage() {
               <div className="row" key={s.href}>
                 <span className="n">{String(i + 1).padStart(2, "0")}</span>
                 <div>
-                  <a href={s.href} className="section-link type-h3 mb-0">
+                  <a href={withBase(s.href)} className="section-link type-h3 mb-0">
                     {s.label}
                     <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                   </a>

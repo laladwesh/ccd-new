@@ -3,6 +3,7 @@ import { ChevronRight } from "lucide-react";
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
 import { getProcedureSteps } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 export const metadata = {
   title: "Placement Procedure",
@@ -32,7 +33,7 @@ export default function PlacementProcedurePage() {
       }
       parts.push(remaining.slice(0, idx));
       parts.push(
-        <a key={i} href={link.href}>
+        <a key={i} href={withBase(link.href)}>
           {link.label}
         </a>
       );
@@ -54,7 +55,7 @@ export default function PlacementProcedurePage() {
           </h1>
           <div className="resource-row-chips" style={{ marginTop: 24 }}>
             {relatedLinks.map((link) => (
-              <a key={link.label} href={link.href} className="resource-row-chip">
+              <a key={link.label} href={withBase(link.href)} className="resource-row-chip">
                 {link.label}
                 <ChevronRight size={16} strokeWidth={1.75} aria-hidden="true" />
               </a>

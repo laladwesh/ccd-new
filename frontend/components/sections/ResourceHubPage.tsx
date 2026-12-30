@@ -4,6 +4,7 @@ import Footer from "../layout/Footer";
 import ToBeConfirmed from "../ui/ToBeConfirmed";
 import DocumentList from "../ui/DocumentList";
 import { getDocumentsByIds } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 type HubContent = {
   title: string;
@@ -35,7 +36,7 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
           <p className="type-lead" style={{ marginTop: 24 }}>
             {content.leadParagraph}
           </p>
-          <a href={content.procedureLink.href} className="procedure-callout">
+          <a href={withBase(content.procedureLink.href)} className="procedure-callout">
             <span className="procedure-callout-text">
               <span className="type-h3 mb-0">{content.procedureLink.label}</span>
               <span className="type-caption text-muted" style={{ display: "block", marginTop: 4 }}>
@@ -54,7 +55,7 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
               <div className="resource-card" key={point.title}>
                 <span className="resource-card-n">{String(i + 1).padStart(2, "0")}</span>
                 {point.href ? (
-                  <a href={point.href} className="resource-row-link">
+                  <a href={withBase(point.href)} className="resource-row-link">
                     <h2 className="type-h3 mb-0">{point.title}</h2>
                     <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                   </a>
@@ -67,7 +68,7 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
                     {point.links.map((link) => (
                       <a
                         key={link.label}
-                        href={link.href}
+                        href={withBase(link.href)}
                         target="_blank"
                         rel="noreferrer"
                         className="resource-row-chip"
@@ -116,7 +117,7 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
             FAQ
           </h2>
           <p className="type-body">
-            <a href={content.faqLink.href}>{content.faqLink.label}</a>
+            <a href={withBase(content.faqLink.href)}>{content.faqLink.label}</a>
           </p>
           {content.faqLink.status !== "built" && (
             <div style={{ marginTop: 8 }}>
@@ -130,7 +131,7 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
                 Eligibility
               </h2>
               <p className="type-body">
-                <a href={content.eligibilityLink.href}>{content.eligibilityLink.label}</a>
+                <a href={withBase(content.eligibilityLink.href)}>{content.eligibilityLink.label}</a>
               </p>
             </>
           )}

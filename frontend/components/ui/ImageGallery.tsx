@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { withBase } from "../../lib/basePath";
 
 export default function ImageGallery({
   images,
@@ -19,7 +20,7 @@ export default function ImageGallery({
     <div className="image-gallery">
       <div className="image-gallery-frame">
         <img
-          src={images[index].src}
+          src={withBase(images[index].src)}
           alt={images[index].alt}
           className="image-gallery-img"
         />

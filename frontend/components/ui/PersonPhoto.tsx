@@ -1,3 +1,5 @@
+import { withBase } from "../../lib/basePath";
+
 export default function PersonPhoto({ src, alt, size = 96 }: { src?: string; alt: string; size?: number }) {
   if (!src) {
     return (
@@ -11,7 +13,7 @@ export default function PersonPhoto({ src, alt, size = 96 }: { src?: string; alt
   }
   return (
     <img
-      src={encodeURI(src)}
+      src={encodeURI(withBase(src))}
       alt={alt}
       width={size}
       height={size}

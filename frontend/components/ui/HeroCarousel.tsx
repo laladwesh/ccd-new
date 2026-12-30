@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { withBase } from "../../lib/basePath";
 
 export default function HeroCarousel({ images }: { images: Array<{ src: string; alt: string }> }) {
   const [index, setIndex] = useState(0);
@@ -36,7 +37,7 @@ export default function HeroCarousel({ images }: { images: Array<{ src: string; 
           key={img.src}
           className="hero-carousel-slide"
           style={{
-            backgroundImage: `url('${img.src}')`,
+            backgroundImage: `url('${withBase(img.src)}')`,
             opacity: i === index ? 1 : 0,
           }}
           role="img"

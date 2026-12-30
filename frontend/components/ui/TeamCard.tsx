@@ -1,4 +1,5 @@
 import { Mail, Phone, Globe, Link2, MoveRight } from "lucide-react";
+import { withBase } from "../../lib/basePath";
 
 export default function TeamCard({
   name,
@@ -28,7 +29,7 @@ export default function TeamCard({
         <div className="team-card team-card--photo">
           <div className="team-card-photo-frame">
             {photoAsset ? (
-              <img src={encodeURI(photoAsset)} alt={name} className="team-card-photo-img" />
+              <img src={encodeURI(withBase(photoAsset))} alt={name} className="team-card-photo-img" />
             ) : (
               <div className="team-card-photo-placeholder">Photo to be supplied</div>
             )}

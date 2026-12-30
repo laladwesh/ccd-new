@@ -2,6 +2,7 @@ import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import TeamCard from "../../../components/ui/TeamCard";
 import { getEvent, getIndustryConclave2026Detail } from "../../../lib/content";
+import { withBase } from "../../../lib/basePath";
 
 export const metadata = {
   title: "Industry Conclave 2026",
@@ -31,7 +32,7 @@ export default function IndustryConclave2026Page() {
           <p className="type-caption text-muted" style={{ marginTop: 16, maxWidth: "72ch" }}>{detail.heroFootnote}</p>
           {event.heroImageAsset && (
             <img
-              src={event.heroImageAsset}
+              src={withBase(event.heroImageAsset)}
               alt="IIT Guwahati campus view"
               style={{ marginTop: 24, width: "100%", maxWidth: 720, borderRadius: 12 }}
             />
@@ -112,7 +113,7 @@ export default function IndustryConclave2026Page() {
           )}
           {detail.breakoutSession.imageAsset && (
             <img
-              src={detail.breakoutSession.imageAsset}
+              src={withBase(detail.breakoutSession.imageAsset)}
               alt={detail.breakoutSession.imageAlt ?? ""}
               style={{ marginTop: 24, width: "100%", maxWidth: 720, borderRadius: 12 }}
             />

@@ -3,6 +3,7 @@ import { ChevronRight } from "lucide-react";
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import { getInternshipProcedureSteps } from "../../../lib/content";
+import { withBase } from "../../../lib/basePath";
 
 export const metadata = {
   title: "Internship Procedure",
@@ -32,7 +33,7 @@ export default function InternshipProcedurePage() {
       }
       parts.push(remaining.slice(0, idx));
       parts.push(
-        <a key={i} href={link.href}>
+        <a key={i} href={withBase(link.href)}>
           {link.label}
         </a>
       );
@@ -61,7 +62,7 @@ export default function InternshipProcedurePage() {
             {relatedLinks.map((link) => (
               <a
                 key={link.label}
-                href={link.href}
+                href={withBase(link.href)}
                 className="resource-row-chip"
                 target={link.external ? "_blank" : undefined}
                 rel={link.external ? "noreferrer" : undefined}

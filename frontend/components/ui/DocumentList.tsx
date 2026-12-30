@@ -1,3 +1,5 @@
+import { withBase } from "../../lib/basePath";
+
 export default function DocumentList({
   items,
 }: {
@@ -14,10 +16,10 @@ export default function DocumentList({
             )}
           </div>
           <div className="document-row-actions">
-            <a href={item.href} target="_blank" rel="noreferrer" className="document-action-link">
+            <a href={withBase(item.href)} target="_blank" rel="noreferrer" className="document-action-link">
               View
             </a>
-            <a href={item.href} download className="document-action-link">
+            <a href={withBase(item.href)} download className="document-action-link">
               Download
             </a>
           </div>

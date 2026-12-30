@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
+import { withBase } from "../../lib/basePath";
 
 export const metadata = {
   title: "Documents",
@@ -32,7 +33,7 @@ export default function DocumentsHubPage() {
               <div className="row" key={s.href}>
                 <span className="n">{String(i + 1).padStart(2, "0")}</span>
                 <div>
-                  <a href={s.href} className="type-h3" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+                  <a href={withBase(s.href)} className="type-h3" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                     {s.label}
                     <ChevronRight size={20} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
                   </a>

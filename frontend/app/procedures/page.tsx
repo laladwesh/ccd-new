@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
+import { withBase } from "../../lib/basePath";
 
 export const metadata = {
   title: "Procedures",
@@ -41,7 +42,7 @@ export default function ProceduresPage() {
             {procedures.map((p, i) => (
               <div className="resource-card" key={p.href}>
                 <span className="resource-card-n">{String(i + 1).padStart(2, "0")}</span>
-                <a href={p.href} className="resource-row-link">
+                <a href={withBase(p.href)} className="resource-row-link">
                   <h2 className="type-h3 mb-0">{p.label}</h2>
                   <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                 </a>

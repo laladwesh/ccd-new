@@ -237,7 +237,7 @@ export default function HomePage() {
                   {a.linkUrl && (
                     <p style={{ marginTop: 8 }}>
                       <a
-                        href={a.linkUrl}
+                        href={withBase(a.linkUrl)}
                         target={a.linkUrl.startsWith("http") ? "_blank" : undefined}
                         rel={a.linkUrl.startsWith("http") ? "noreferrer" : undefined}
                         className="type-body"
@@ -261,7 +261,7 @@ export default function HomePage() {
             <div className="row">
               <span className="n">01</span>
               <div>
-                <a href="/placement-procedure" className="section-link type-h3 mb-0">
+                <a href={withBase("/placement-procedure")} className="section-link type-h3 mb-0">
                   View the Placement Procedure
                   <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                 </a>
@@ -274,7 +274,7 @@ export default function HomePage() {
             <div className="row">
               <span className="n">02</span>
               <div>
-                <a href="/students/internship-procedure" className="section-link type-h3 mb-0">
+                <a href={withBase("/students/internship-procedure")} className="section-link type-h3 mb-0">
                   View the Internship Procedure
                   <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                 </a>
@@ -307,7 +307,7 @@ export default function HomePage() {
               <span className="n">01</span>
               <div>
                 <a
-                  href="/team/faculty-coordinators"
+                  href={withBase("/team/faculty-coordinators")}
                   className="type-h3"
                   style={{ display: "inline-flex", alignItems: "center", gap: 8 }}
                 >
@@ -323,7 +323,7 @@ export default function HomePage() {
               <span className="n">02</span>
               <div>
                 <a
-                  href="/team/lead-student-coordinators"
+                  href={withBase("/team/lead-student-coordinators")}
                   className="type-h3"
                   style={{ display: "inline-flex", alignItems: "center", gap: 8 }}
                 >
