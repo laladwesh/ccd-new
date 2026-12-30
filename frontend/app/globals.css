@@ -352,7 +352,7 @@
   }
   .team-card-grid > * {
     width: 100%;
-    max-width: 320px;
+    max-width: 240px;
   }
   @media (min-width: 640px) {
     .team-card-grid > * {
