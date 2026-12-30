@@ -69,8 +69,7 @@
       { "programme": "M.S. by Research Programs", "route": "GATE examination, written test, and interview" },
       { "programme": "Ph.D. Programs", "route": "Departmental entrance examination and interview" },
       { "programme": "M.B.A. Programs", "route": "CAT (Common Admission Test)" }
-    ],
-    "sourceNote": "The source lists both \"M.Tech, M.Sc Programs\" (via GATE) and a separate \"M.Sc. Programs\" (via JAM) as two distinct rows — reproduced as-is, not merged, since the source itself keeps them separate."
+    ]
   },
   {
     "order": 4,
@@ -93,7 +92,6 @@
       "Indian Knowledge Systems", "Intelligent Cyber Physical Systems",
       "Linguistic Science and Technology", "Manekshaw Centre of Excellence for National Security Studies and Research",
       "Nanotechnology", "Sustainable Polymers", "Sustainable Water Research"
-    ],
-    "countsStatus": "The source's own disciplines list gives 11 departments, 5 schools and 10 centres — this disagrees with the Head's and Director's messages, which both say \"nine\" academic centres. The list above is reproduced in full; the 9-vs-10 count is to be confirmed, not guessed."
+    ]
   }
 ]
