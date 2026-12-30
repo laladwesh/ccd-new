@@ -1,6 +1,5 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../../lib/content";
 
@@ -21,7 +20,6 @@ export default function DepartmentRepresentativesPage() {
           <h1 className="type-h1 mt-4 mb-4">
             Department Placement Representatives
           </h1>
-          <ToBeConfirmed>This page&apos;s place in the site navigation is to be confirmed.</ToBeConfirmed>
         </div>
       </section>
 
@@ -35,12 +33,6 @@ export default function DepartmentRepresentativesPage() {
                 lines={[p.programme, p.specialisation ?? "—"]}
               />
             ))}
-          </div>
-          <div className="mt-4">
-            <ToBeConfirmed>
-              Rows for &ldquo;Samual&rdquo; and &ldquo;Gaurav&rdquo; show a first name only in the source — their
-              surnames are to be confirmed, not guessed.
-            </ToBeConfirmed>
           </div>
         </div>
       </section>
