@@ -1,6 +1,5 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory, groupBy } from "../../../lib/content";
 
