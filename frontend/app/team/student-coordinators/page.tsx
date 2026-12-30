@@ -23,7 +23,6 @@ export default function StudentCoordinatorsPage() {
           <h1 className="type-h1 mt-4 mb-4">
             Student Coordinators
           </h1>
-          <ToBeConfirmed>This page&apos;s place in the site navigation is to be confirmed.</ToBeConfirmed>
         </div>
       </section>
 

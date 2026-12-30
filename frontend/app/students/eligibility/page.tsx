@@ -1,6 +1,5 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import { getEligibility } from "../../../lib/content";
 
 export const metadata = {
@@ -30,13 +29,6 @@ export default function EligibilityPage() {
             ))}
           </div>
 
-          <div style={{ marginTop: 32 }}>
-            <ToBeConfirmed>
-              This page&apos;s place in the site navigation is to be confirmed — on the source site it was not
-              linked from the header, sidebar, or footer, and was reachable only from a button on the For
-              Students page.
-            </ToBeConfirmed>
-          </div>
         </div>
       </section>
 
