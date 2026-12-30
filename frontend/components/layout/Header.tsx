@@ -133,38 +133,24 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
 
         {mobileOpen && (
           <nav
-            className="lg:hidden absolute top-full left-0 right-0 mt-2 max-h-[calc(100vh-120px)] overflow-y-auto rounded-2xl bg-paper shadow-[0_16px_40px_rgba(0,0,0,0.18)] border border-rule"
+            className="lg:hidden absolute top-full left-0 right-0 mt-2 max-h-[calc(100vh-140px)] overflow-y-auto rounded-2xl bg-paper shadow-[0_16px_40px_rgba(0,0,0,0.18)] border border-rule"
             aria-label="Mobile"
           >
-            <ul className="list-none m-0 p-2">
+            <ul className="list-none m-0 p-3">
               {allItems.map((item) => {
                 const isActive = item.href === "/" ? pathname === "/" : pathname?.startsWith(item.href);
                 return (
-                  <li key={item.href} className="border-b border-rule last:border-b-0">
+                  <li key={item.href}>
                     <a
                       href={item.href}
                       aria-current={isActive ? "page" : undefined}
-                      className={`block py-3 px-3 font-body font-semibold text-body no-underline ${
-                        isActive ? "text-forest" : "text-ink"
+                      className={`flex items-center justify-between py-3.5 px-3 rounded-xl font-body font-semibold text-body no-underline transition-colors ${
+                        isActive ? "text-forest bg-band" : "text-ink hover:bg-band"
                       }`}
                     >
                       {item.label}
+                      <ChevronRight size={18} strokeWidth={1.75} className="text-muted" aria-hidden="true" />
                     </a>
-                    {item.children && item.children.length > 0 && (
-                      <ul className="list-none m-0 pb-2 px-3">
-                        {item.children.map((child) => (
-                          <li key={child.href}>
-                            <a
-                              href={child.href}
-                              className="flex items-center gap-2 py-2 pl-3 font-body text-caption text-muted no-underline"
-                            >
-                              <ChevronRight size={14} strokeWidth={1.75} aria-hidden="true" />
-                              {child.label}
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
                   </li>
                 );
               })}

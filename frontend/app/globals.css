@@ -219,7 +219,7 @@
     background: linear-gradient(90deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0.15) 75%, rgba(0, 0, 0, 0) 100%);
   }
   .hero-panel {
-    @apply relative z-[2] w-full max-w-[640px] flex flex-col justify-end px-6 pb-12 pt-8 md:px-12 md:pb-16 md:pt-16;
+    @apply relative z-[2] w-full max-w-[640px] flex flex-col justify-end px-6 pb-12 pt-32 md:px-12 md:pb-16 md:pt-16;
   }
   .hero-photo {
     @apply absolute inset-0 z-0 w-full h-full;
@@ -231,11 +231,25 @@
   }
   .hero-split h1 {
     @apply text-white mt-4;
+    font-size: 30px;
+  }
+  @media (min-width: 768px) {
+    .hero-split h1 {
+      font-size: 52px;
+    }
   }
   .hero-lead {
     @apply mt-4;
     color: #e6e6e6;
     max-width: 46ch;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  @media (min-width: 768px) {
+    .hero-lead {
+      font-size: 21px;
+      line-height: 1.5;
+    }
   }
   .hero-cta-row {
     @apply flex flex-wrap gap-4 mt-8;
