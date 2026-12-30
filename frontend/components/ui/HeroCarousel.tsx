@@ -45,7 +45,7 @@ export default function HeroCarousel({ images }: { images: Array<{ src: string; 
         />
       ))}
 
-      <div className="absolute inset-x-0 bottom-4 z-[2] flex items-center px-4">
+      <div className="hidden md:flex absolute inset-x-0 bottom-4 z-[2] items-center px-4">
         <div className="hero-carousel-dots" role="tablist" aria-label="Hero image slides">
           {images.map((img, i) => (
             <button

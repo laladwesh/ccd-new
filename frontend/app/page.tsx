@@ -85,12 +85,9 @@ export default function HomePage() {
               For Students
             </a>
           </div>
-        </div>
-
-        <div className="absolute left-6 md:left-12 bottom-4 z-[2] flex items-center h-14">
           <a
             href="/placement-procedure"
-            className="type-body inline-flex items-center gap-2 text-paper"
+            className="type-body inline-flex items-center gap-2 text-paper mt-6"
           >
             View the placement procedure
             <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
