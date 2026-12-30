@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { withBase } from "../lib/basePath";
 
 export const dynamic = "force-static";
 
@@ -10,8 +11,8 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: "/",
-      disallow: "/procedure",
+      allow: withBase("/"),
+      disallow: withBase("/procedure"),
     },
     sitemap: `${BASE_URL}/sitemap.xml`,
   };

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { sourceSerif, plexSans } from "./fonts";
 import { sora } from "./fonts-d";
+import { withBase } from "../lib/basePath";
 import "./globals.css";
 
 const SITE_DESCRIPTION =
@@ -14,8 +15,8 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   applicationName: "Centre for Career Development, IIT Guwahati",
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
+    icon: withBase("/favicon.ico"),
+    shortcut: withBase("/favicon.ico"),
   },
   openGraph: {
     type: "website",
