@@ -57,11 +57,10 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
             <img
               src={profile.logoAsset}
               alt="Indian Institute of Technology Guwahati crest"
-              className="h-10 w-10 lg:h-14 lg:w-14 object-contain shrink-0"
+              className="h-9 w-9 sm:h-10 sm:w-10 lg:h-14 lg:w-14 object-contain shrink-0"
             />
-            <span className="font-heading font-bold text-[15px] lg:text-[18px] -tracking-[0.005em] text-forest truncate">
-              <span className="lg:hidden">CCD</span>
-              <span className="hidden lg:inline">{profile.centreName}</span>
+            <span className="font-heading font-bold text-[12px] sm:text-[14px] lg:text-[18px] -tracking-[0.005em] text-forest leading-tight">
+              {profile.centreName}
             </span>
           </Link>
 

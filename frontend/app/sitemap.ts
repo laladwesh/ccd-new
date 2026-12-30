@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-// IMPORTANT: replace with the real production domain before deploy.
-// Set NEXT_PUBLIC_SITE_URL in the deploy environment to override this placeholder.
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://ccd.iitg.ac.in";
+// Real production URL will be https://www.iitg.ac.in/ccd (per project owner, 2026-12-30).
+// Set NEXT_PUBLIC_SITE_URL in the deploy environment to override for staging/testing.
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.iitg.ac.in/ccd";
 
 const routes = [
   "/",
