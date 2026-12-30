@@ -1,9 +1,30 @@
-import { Calendar, ChevronRight } from "lucide-react";
+import type { ReactNode } from "react";
+import { Calendar, ChevronDown, ChevronRight } from "lucide-react";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
 import ToBeConfirmed from "../components/ui/ToBeConfirmed";
 import HeroCarousel from "../components/ui/HeroCarousel";
-import { getAnnouncements, getEvent, getSiteProfile, getTeamByCategory, getWhyRecruit } from "../lib/content";
+import { getAnnouncements, getEvent, getMessages, getSiteProfile, getTeamByCategory, getWhyRecruit } from "../lib/content";
+import MessagesSection from "../components/sections/MessagesSection";
+
+const EMAIL_PATTERN = /[\w.+-]+@[\w-]+\.[\w.-]+/g;
+
+function linkifyEmails(text: string) {
+  const parts = text.split(EMAIL_PATTERN);
+  const matches = text.match(EMAIL_PATTERN) ?? [];
+  const nodes: ReactNode[] = [];
+  parts.forEach((part, i) => {
+    nodes.push(part);
+    if (matches[i]) {
+      nodes.push(
+        <a key={i} href={`mailto:${matches[i]}`}>
+          {matches[i]}
+        </a>
+      );
+    }
+  });
+  return nodes;
+}
 
 const heroImages = [
   { src: "/assets/img/home-carousel/slide-01.jpg", alt: "IIT Guwahati campus at sunset" },
@@ -31,6 +52,7 @@ export default function HomePage() {
   const facultyCoordinators = getTeamByCategory("faculty_coordinator").filter((p) => p.active && p.coordinatorId);
   const lscCurrent = getTeamByCategory("lead_student_coordinator").filter((p) => p.active);
   const whyRecruit = getWhyRecruit();
+  const messages = getMessages();
 
   return (
     <>
@@ -67,8 +89,8 @@ export default function HomePage() {
 
         <div className="absolute left-6 md:left-12 bottom-4 z-[2] flex items-center h-14">
           <a
-            href="/procedure"
-            className="type-body inline-flex items-center gap-2 text-footer-secondary"
+            href="/placement-procedure"
+            className="type-body inline-flex items-center gap-2 text-paper"
           >
             View the placement procedure
             <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
@@ -112,31 +134,24 @@ export default function HomePage() {
                   <h3 className="type-h3" style={{ marginBottom: 8 }}>{topic.title}</h3>
                   <p className="type-body">{topic.bodyText}</p>
 
-                  <details style={{ marginTop: 16 }}>
-                    <summary className="type-caption" style={{ cursor: "pointer", color: "var(--color-forest)" }}>
+                  <details className="learn-more">
+                    <summary className="learn-more-toggle">
                       Learn more
+                      <ChevronDown size={18} strokeWidth={1.75} className="learn-more-chevron" aria-hidden="true" />
                     </summary>
 
-                    <div style={{ marginTop: 16 }}>
+                    <div className="learn-more-body">
                       {topic.rankings && (
-                        <table>
-                          <thead>
-                            <tr>
-                              <th>Ranking</th>
-                              <th>Year</th>
-                              <th>Result</th>
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {topic.rankings.map((r) => (
-                              <tr key={r.label}>
-                                <td>{r.label}</td>
-                                <td className="tabular-nums">{r.year}</td>
-                                <td className="tabular-nums">{r.value}</td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
+                        <div className="stat-list">
+                          {topic.rankings.map((r) => (
+                            <div className="stat-row" key={r.label}>
+                              <span className="stat-row-label">
+                                {r.label} <span className="text-muted">({r.year})</span>
+                              </span>
+                              <span className="stat-row-value">{r.value}</span>
+                            </div>
+                          ))}
+                        </div>
                       )}
                       {topic.rankingFiguresStatus && (
                         <div style={{ marginTop: 16 }}>
@@ -148,33 +163,25 @@ export default function HomePage() {
                         <p className="type-body" key={pi} style={{ marginTop: pi === 0 ? 0 : 16 }}>{p}</p>
                       ))}
                       {topic.subsections && (
-                        <div style={{ marginTop: 16 }}>
+                        <div style={{ marginTop: 16, display: "grid", gap: 16 }}>
                           {topic.subsections.map((s) => (
-                            <p className="type-body" key={s.heading} style={{ marginTop: 16 }}>
-                              <strong>{s.heading}</strong><br />
-                              {s.body}
-                            </p>
+                            <div key={s.heading}>
+                              <p className="type-body font-semibold text-ink">{s.heading}</p>
+                              <p className="type-body text-muted mt-1">{s.body}</p>
+                            </div>
                           ))}
                         </div>
                       )}
 
                       {topic.admissionRoutes && (
-                        <table>
-                          <thead>
-                            <tr>
-                              <th>Programme</th>
-                              <th>Admission Route</th>
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {topic.admissionRoutes.map((r) => (
-                              <tr key={r.programme}>
-                                <td>{r.programme}</td>
-                                <td>{r.route}</td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
+                        <div className="stat-list">
+                          {topic.admissionRoutes.map((r) => (
+                            <div className="stat-row" key={r.programme}>
+                              <span className="stat-row-label">{r.programme}</span>
+                              <span className="stat-row-value">{r.route}</span>
+                            </div>
+                          ))}
+                        </div>
                       )}
                       {topic.sourceNote && (
                         <div style={{ marginTop: 16 }}>
@@ -184,12 +191,12 @@ export default function HomePage() {
 
                       {topic.departments && (
                         <>
-                          <p className="type-body" style={{ fontWeight: 600 }}>Departments</p>
-                          <ul>{topic.departments.map((d) => <li className="type-body" key={d}>{d}</li>)}</ul>
-                          <p className="type-body" style={{ fontWeight: 600, marginTop: 16 }}>Schools</p>
-                          <ul>{topic.schools!.map((s) => <li className="type-body" key={s}>{s}</li>)}</ul>
-                          <p className="type-body" style={{ fontWeight: 600, marginTop: 16 }}>Centres</p>
-                          <ul>{topic.centres!.map((c) => <li className="type-body" key={c}>{c}</li>)}</ul>
+                          <p className="type-caption font-semibold text-muted mt-4">Departments</p>
+                          <div className="tag-list">{topic.departments.map((d) => <span className="tag-chip" key={d}>{d}</span>)}</div>
+                          <p className="type-caption font-semibold text-muted mt-4">Schools</p>
+                          <div className="tag-list">{topic.schools!.map((s) => <span className="tag-chip" key={s}>{s}</span>)}</div>
+                          <p className="type-caption font-semibold text-muted mt-4">Centres</p>
+                          <div className="tag-list">{topic.centres!.map((c) => <span className="tag-chip" key={c}>{c}</span>)}</div>
                         </>
                       )}
                       {topic.countsStatus && (
@@ -213,16 +220,18 @@ export default function HomePage() {
           </h2>
           <div className="dated-list">
             {announcements.map((a) => (
-              <div className="entry" key={a.id}>
-                <span className="date tabular-nums" style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                  <Calendar size={20} strokeWidth={1.5} className="icon-muted" aria-hidden="true" />
-                  {a.date ?? "Date not published"}
-                </span>
+              <div className={`entry${a.date ? "" : " entry--no-date"}`} key={a.id}>
+                {a.date && (
+                  <span className="date tabular-nums" style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                    <Calendar size={20} strokeWidth={1.5} className="icon-muted" aria-hidden="true" />
+                    {a.date}
+                  </span>
+                )}
                 <div>
                   <h3 className="type-h3" style={{ marginBottom: 8 }}>
                     {a.title}
                   </h3>
-                  <p className="type-body">{a.bodyText}</p>
+                  <p className="type-body">{linkifyEmails(a.bodyText)}</p>
                   {a.linkUrl && (
                     <p style={{ marginTop: 8 }}>
                       <a
@@ -237,17 +246,52 @@ export default function HomePage() {
                       </a>
                     </p>
                   )}
-                  {a.dateStatus === "to be confirmed" && (
-                    <div style={{ marginTop: 8 }}>
-                      <ToBeConfirmed>
-                        Posting date not published on the source site
-                      </ToBeConfirmed>
-                    </div>
-                  )}
                 </div>
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="section section-band">
+        <div className="container">
+          <div className="ruled-list">
+            <div className="row">
+              <span className="n">01</span>
+              <div>
+                <a href="/placement-procedure" className="section-link type-h3 mb-0">
+                  View the Placement Procedure
+                  <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
+                </a>
+                <p className="type-body mt-2">
+                  A step-by-step look at how campus placements are coordinated — from a company first reaching
+                  out, through job postings, tests and interviews, to the final offer letter.
+                </p>
+              </div>
+            </div>
+            <div className="row">
+              <span className="n">02</span>
+              <div>
+                <a href="/students/internship-procedure" className="section-link type-h3 mb-0">
+                  View the Internship Procedure
+                  <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
+                </a>
+                <p className="type-body mt-2">
+                  How internships are coordinated end-to-end — largely the same process as placements, with
+                  companies, student coordinators, and CCD working together, adapted for internship timelines.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-band">
+        <div className="container">
+          <h2 className="type-h2" style={{ marginBottom: 32 }}>
+            Messages
+          </h2>
+          <MessagesSection messages={messages} />
         </div>
       </section>
 

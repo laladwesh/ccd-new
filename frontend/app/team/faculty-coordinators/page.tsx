@@ -1,7 +1,6 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import TeamCard from "../../../components/ui/TeamCard";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import { getTeamByCategory } from "../../../lib/content";
 
 export const metadata = {
@@ -62,12 +61,6 @@ export default function FacultyCoordinatorsPage() {
             {departmentLevel.map((p, i) => (
               <TeamCard key={`${p.name}-${p.department}-${i}`} name={p.name} lines={[p.department]} />
             ))}
-          </div>
-          <div className="mt-4">
-            <ToBeConfirmed>
-              Dr. Biranchi Panda appears under more than one role and department on the source pages — whether
-              this is one person holding multiple roles, or a data entry duplication, is to be confirmed.
-            </ToBeConfirmed>
           </div>
         </div>
       </section>

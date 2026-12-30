@@ -1,8 +1,57 @@
 [
   { "label": "Home", "href": "/", "location": "header", "order": 1, "external": false, "active": true },
-  { "label": "For Recruiters", "href": "/recruiters", "location": "header", "order": 2, "external": false, "active": true },
-  { "label": "For Students", "href": "/students", "location": "header", "order": 3, "external": false, "active": true },
-  { "label": "Team", "href": "/team", "location": "header", "order": 4, "external": false, "active": true },
-  { "label": "Documents", "href": "/documents", "location": "header", "order": 5, "external": false, "active": true },
-  { "label": "Events", "href": "/events", "location": "header", "order": 6, "external": false, "active": true }
+  {
+    "label": "For Recruiters",
+    "href": "/recruiters",
+    "location": "header",
+    "order": 2,
+    "external": false,
+    "active": true,
+    "children": [
+      { "label": "Procedures", "href": "/procedures" },
+      { "label": "FAQ for Companies", "href": "/recruiters/faq" }
+    ]
+  },
+  {
+    "label": "For Students",
+    "href": "/students",
+    "location": "header",
+    "order": 3,
+    "external": false,
+    "active": true,
+    "children": [
+      { "label": "Procedures", "href": "/procedures" },
+      { "label": "Eligibility & Instructions", "href": "/students/eligibility" },
+      { "label": "FAQ for Students", "href": "/students/faq" }
+    ]
+  },
+  {
+    "label": "Team",
+    "href": "/team",
+    "location": "header",
+    "order": 4,
+    "external": false,
+    "active": true
+  },
+  {
+    "label": "Documents",
+    "href": "/documents",
+    "location": "header",
+    "order": 5,
+    "external": false,
+    "active": true,
+    "children": [
+      { "label": "Brochures", "href": "/documents/brochures" },
+      { "label": "Placement Reports", "href": "/documents/reports" },
+      { "label": "Policies & Forms", "href": "/documents/policies" }
+    ]
+  },
+  {
+    "label": "Events",
+    "href": "/events",
+    "location": "header",
+    "order": 6,
+    "external": false,
+    "active": true
+  }
 ]

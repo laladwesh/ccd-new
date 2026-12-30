@@ -1,5 +1,6 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
+import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
@@ -20,31 +21,14 @@ export default function ReportsPage() {
             Placement Reports
           </h1>
 
-          <table>
-            <caption>Reports</caption>
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th className="hidden sm:table-cell">Category</th>
-                <th>Period</th>
-                <th>Date</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {reports.map((doc) => (
-                <tr key={doc.id}>
-                  <td>{doc.title}</td>
-                  <td className="hidden sm:table-cell">Report</td>
-                  <td className="tabular-nums">{doc.periodLabel ?? "—"}</td>
-                  <td className="type-caption">Date to be confirmed</td>
-                  <td className="text-right">
-                    <a href={doc.fileAsset}>Download</a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <DocumentList
+            items={reports.map((doc) => ({
+              id: doc.id,
+              title: doc.title,
+              href: doc.fileAsset,
+              meta: [doc.periodLabel],
+            }))}
+          />
         </div>
       </section>
 

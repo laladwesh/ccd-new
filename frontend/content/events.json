@@ -9,8 +9,7 @@
     "venue": "Indian Institute of Technology Guwahati",
     "homeSnippetTitle": "Industry Conclave 2026 happened at IIT Guwahati",
     "homeSnippetBody": "Held on 11 May 2026, at IIT Guwahati, the Industry Conclave brought together industry leaders, recruiters, and academic experts for strategic dialogues on talent, innovation, and research collaborations.",
-    "overviewText": "Industry Conclave 2026 was a high-impact, two-day engagement platform that enabled organizations to connect with exceptional talent at the Institute, strengthen their campus presence, and build strategic partnerships.",
-    "twoDayWordingStatus": "to be confirmed — the event's own page calls itself a \"two-day\" event, but only one day (11 May 2026) has a populated schedule in the source markup; no second day exists anywhere. The homepage card and the event page agree on the single date of 11 May 2026 — there is no date conflict between them (an earlier note in this project claiming the homepage said \"5 April 2026\" was checked against the live source and found to be incorrect; corrected 2026-12-28).",
+    "overviewText": "Industry Conclave 2026 was a high-impact, one-day engagement platform that enabled organizations to connect with exceptional talent at the Institute, strengthen their campus presence, and build strategic partnerships.",
     "heroImageAsset": "/assets/img/hero-img.jpg",
     "registrationUrl": null
   },

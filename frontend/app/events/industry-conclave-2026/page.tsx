@@ -1,6 +1,6 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
+import TeamCard from "../../../components/ui/TeamCard";
 import { getEvent, getIndustryConclave2026Detail } from "../../../lib/content";
 
 export const metadata = {
@@ -25,14 +25,15 @@ export default function IndustryConclave2026Page() {
           <p className="type-caption" style={{ marginTop: 16 }}>
             Held <time className="tabular-nums">{event.dateDisplay}</time> · {event.venue}
           </p>
-          {event.twoDayWordingStatus && (
-            <div style={{ marginTop: 16 }}>
-              <ToBeConfirmed>{event.twoDayWordingStatus.replace(/^to be confirmed\s*—\s*/i, "")}</ToBeConfirmed>
-            </div>
+          <p className="type-body" style={{ marginTop: 24, maxWidth: "72ch" }}>{detail.heroSubtext}</p>
+          <p className="type-caption text-muted" style={{ marginTop: 16, maxWidth: "72ch" }}>{detail.heroFootnote}</p>
+          {event.heroImageAsset && (
+            <img
+              src={event.heroImageAsset}
+              alt="IIT Guwahati campus view"
+              style={{ marginTop: 24, width: "100%", maxWidth: 720, borderRadius: 12 }}
+            />
           )}
-          <div style={{ marginTop: 16 }}>
-            <ToBeConfirmed>{detail.dateStatusNote}</ToBeConfirmed>
-          </div>
         </div>
       </section>
 
@@ -102,6 +103,18 @@ export default function IndustryConclave2026Page() {
               <li className="type-body" key={i}>{b}</li>
             ))}
           </ul>
+          {detail.breakoutSession.registrationNote && (
+            <p className="type-body" style={{ marginTop: 16, fontWeight: 600 }}>
+              {detail.breakoutSession.registrationNote}
+            </p>
+          )}
+          {detail.breakoutSession.imageAsset && (
+            <img
+              src={detail.breakoutSession.imageAsset}
+              alt={detail.breakoutSession.imageAlt ?? ""}
+              style={{ marginTop: 24, width: "100%", maxWidth: 720, borderRadius: 12 }}
+            />
+          )}
         </div>
       </section>
 
@@ -109,49 +122,39 @@ export default function IndustryConclave2026Page() {
         <div className="container">
           <h2 className="type-h2" style={{ marginBottom: 32 }}>Organizing Team</h2>
           <h3 className="type-h3" style={{ marginBottom: 16 }}>Faculty Team</h3>
-          <table>
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th>Role</th>
-              </tr>
-            </thead>
-            <tbody>
-              {detail.organizingTeamFaculty.map((p) => (
-                <tr key={p.name}>
-                  <td>{p.name}</td>
-                  <td>{p.role}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <div style={{ marginTop: 16 }}>
-            <ToBeConfirmed>{detail.organizingTeamEmailNote}</ToBeConfirmed>
+          <div className="team-card-grid">
+            {detail.organizingTeamFaculty.map((p) => (
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                email={p.email}
+                phone={p.phone}
+              />
+            ))}
           </div>
 
           <h3 className="type-h3" style={{ marginTop: 48, marginBottom: 16 }}>Student Team</h3>
-          <table>
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th>Role</th>
-              </tr>
-            </thead>
-            <tbody>
-              {detail.organizingTeamStudents.map((p) => (
-                <tr key={p.name}>
-                  <td>{p.name}</td>
-                  <td>{p.role}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <div className="team-card-grid team-card-grid--loose">
+            {detail.organizingTeamStudents.map((p) => (
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                phone={p.phone}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-          <ToBeConfirmed>{detail.notLiveSectionsNote}</ToBeConfirmed>
+          <p className="type-body">{detail.closingNote}</p>
         </div>
       </section>
 

@@ -8,24 +8,38 @@
   "mainPoints": [
     {
       "title": "Policies, Forms & Docs",
-      "body": "Policies for the placement and intern recruitment season, internship NOC form, collaborative research declaration form and more"
+      "body": "Policies for the placement and intern recruitment season, internship NOC form, collaborative research declaration form and more",
+      "href": "/documents/policies"
     },
     {
       "title": "Portals",
-      "body": "The internship and placement portals for students offer comprehensive platforms to discover, apply, and secure placements and internships"
+      "body": "The internship and placement portals for students offer comprehensive platforms to discover, apply, and secure placements and internships",
+      "links": [
+        { "label": "Placement", "href": "https://iitg.ac.in/placements/auth/login" },
+        { "label": "Internship", "href": "https://iitg.ac.in/intern/auth/login" },
+        { "label": "DDay", "href": "https://iitg.ac.in/dday" },
+        { "label": "CCD IITG — Android", "href": "https://play.google.com/store/apps/details?id=com.ccd.application" },
+        { "label": "CCD IITG — iOS", "href": "https://apps.apple.com/app/ccd-iitg/id6770862333" }
+      ]
     },
     {
       "title": "Resume Building",
-      "body": "Convenient and user-friendly platforms like Overleaf, Figma and Resume Builder for creating resumes adhering to the IITG CV format."
+      "body": "Convenient and user-friendly platforms like Overleaf, Figma and Resume Builder for creating resumes adhering to the IITG CV format.",
+      "links": [
+        { "label": "Overleaf Template", "href": "https://www.overleaf.com/latex/templates/iit-guwahati-resume/fvqtppmzhvxn" },
+        { "label": "Figma Template", "href": "https://www.figma.com/community/file/1057731080039016074/IIT-Guwahati-Resume/CV-Template/IIT-Guwahati-Resume%2FCV-Template" },
+        { "label": "CV Generator", "href": "https://nitish6174.github.io/resume-generator/" }
+      ]
     },
     {
       "title": "F.A.Q.",
-      "body": "Compilation for students addressing various queries, including resume-related doubts. If none answer your queries, contact the SPCs."
+      "body": "Compilation for students addressing various queries, including resume-related doubts. If none answer your queries, contact the SPCs.",
+      "href": "/students/faq"
     }
   ],
   "procedureLink": {
     "label": "View the full placement procedure",
-    "href": "/procedure"
+    "href": "/placement-procedure"
   },
   "relatedDocumentIds": [
     "policy-internship-25-26",

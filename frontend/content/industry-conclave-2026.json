@@ -1,7 +1,9 @@
 {
   "tagline": "Connect · Engage · Lead",
+  "heroSubtext": "A full day engagement platform at IIT Guwahati, organized by the Centre for Career Development (CCD), bringing together industry leaders and top talent to enable hiring, exchange insights, and build strategic collaborations.",
+  "heroFootnote": "Centre For Career Development (CCD) oversees placements, internships, and industry collaborations at IIT Guwahati, ensuring smooth coordination between students and recruiting organizations.",
   "overviewParagraphs": [
-    "Industry Conclave 2026 at IIT Guwahati is a high-impact, two-day engagement platform that enables organizations to connect with exceptional talent, including students actively seeking internships, strengthen their campus presence, and build strategic partnerships.",
+    "Industry Conclave 2026 at IIT Guwahati is a high-impact, one-day engagement platform that enables organizations to connect with exceptional talent, including students actively seeking internships, strengthen their campus presence, and build strategic partnerships.",
     "Bringing together industry leaders, domain experts, and some of IIT Guwahati's brightest students, the conclave creates a powerful space for direct talent engagement, insightful conversations on emerging industry trends, and meaningful collaboration.",
     "More than just an event, Industry Conclave 2026 is a gateway to long-term industry-academia partnerships and a catalyst for accelerating hiring pipelines."
   ],
@@ -29,20 +31,23 @@
       "Career and company discussions",
       "Networking with potential talent",
       "Showcase your organization and opportunities"
-    ]
+    ],
+    "registrationNote": "For Registration please write to internship@iitg.ac.in",
+    "imageAsset": "/assets/img/talk_image.jpg",
+    "imageAlt": "Breakout session at Industry Conclave"
   },
   "organizingTeamFaculty": [
-    { "name": "Dr. John Jose", "role": "Head of CCD" },
-    { "name": "Dr. Rishikesh", "role": "Placement Coordinator" },
-    { "name": "Dr. Omkar", "role": "Internship Coordinator" },
-    { "name": "Dr. Abraham", "role": "Training Coordinator" }
+    { "name": "Dr. John Jose", "role": "Head of CCD", "email": "hocccd@iitg.ac.in", "phone": "+91 90486 65842", "photoAsset": "/assets/img/Faculty Heads/john_jose.jpg" },
+    { "name": "Dr. Rishikesh D. Kulkarni", "role": "Placement Coordinator", "email": "fc1ccd@iitg.ac.in", "phone": "+91 7636892279", "photoAsset": "/assets/img/Faculty Heads/rishikesh.jpg" },
+    { "name": "Dr. Omkar S. Deshmukh", "role": "Internship Coordinator", "email": "fc2ccd@iitg.ac.in", "phone": "+91 9545861206", "photoAsset": "/assets/img/Faculty Heads/omkar.jpg" },
+    { "name": "Dr. Abraham Cyril Issac", "role": "Training Coordinator", "email": "fc3ccd@iitg.ac.in", "phone": "+91 8136927376", "photoAsset": "/assets/img/Faculty Heads/abraham.jpg" }
   ],
   "organizingTeamStudents": [
-    { "name": "Saksham K. Bansal", "role": "Lead Student Coordinator" },
-    { "name": "Chandrashekhar Rao", "role": "Lead Student Coordinator" },
-    { "name": "Avinash Gupta", "role": "Lead Student Coordinator" }
+    { "name": "Saksham K. Bansal", "role": "Lead Student Coordinator", "phone": "+91 98786 92965", "photoAsset": "/assets/img/LSC26-27/Saksham.jpeg" },
+    { "name": "Chandrashekhar Rao", "role": "Lead Student Coordinator", "phone": "+91 7222940112", "photoAsset": "/assets/img/LSC26-27/Chandrashekhar.png" },
+    { "name": "Avinash Gupta", "role": "Lead Student Coordinator", "phone": "+91 9838368756", "photoAsset": "/assets/img/LSC26-27/Avinash.jpeg" }
   ],
-  "dateStatusNote": "The event's own page describes the event as upcoming, scheduled for \"11th May 2026,\" while the homepage card describes the same event, same date, in the past tense (\"happened\" / \"Held on 11 May 2026\"). Checked directly against the source (2026-12-28): both pages agree on the single date of 11 May 2026 — there is no date conflict. What remains unresolved is only that the page calls itself a \"two-day\" event while only one day's schedule is populated in the source markup.",
-  "organizingTeamEmailNote": "The Industry Conclave page's own markup lists this faculty team under the fc1/fc2/fc3 email aliases, naming different people (Dr. Rishikesh, Dr. Omkar, Dr. Abraham) than the fc1/fc2/fc3 mapping confirmed elsewhere (Thummer, Panda, Aariya Sen — see /team/faculty-coordinators). No email address is shown here for that reason; the fc1/fc2/fc3 mapping confirmed by CCD is the one on the Faculty Coordinators page, so this page's own fc-alias labelling is the one understood to be in error.",
-  "notLiveSectionsNote": "Several sections present in the source page's markup are commented out and not live on the current site — a duplicate \"Event Overview\" block, an \"Event Formats\" section with session pricing (including a stated additional fee for breakout sessions), a \"Travel & Accommodation\" section, and a \"Register Your Organization\" call-to-action linking to a URL that is not live anywhere else on the site. None of these are included here, since they are not part of the current live page."
+  "organizingTeamEmailNote": "These fc1/fc2/fc3 email aliases were held by Dr. Rishikesh D. Kulkarni, Dr. Omkar S. Deshmukh, and Dr. Abraham Cyril Issac at the time of this event (11 May 2026) — a different assignment than the fc1/fc2/fc3 mapping confirmed later by CCD (Thummer, Panda, Aariya Sen — see /team/faculty-coordinators). This is not an error: the roles changed hands between this event and the current team roster, so this archive record shows the people and emails as they were at the time.",
+  "notLiveSectionsNote": "Several sections present in the source page's markup are commented out and not live on the current site — a duplicate \"Event Overview\" block, an \"Event Formats\" section with session pricing (including a stated additional fee for breakout sessions), a \"Travel & Accommodation\" section, and a \"Register Your Organization\" call-to-action linking to a URL that is not live anywhere else on the site. None of these are included here, since they are not part of the current live page.",
+  "closingNote": "If you have any questions or require additional details, contact us at internship@iitg.ac.in and our team will get back to you with the necessary support."
 }

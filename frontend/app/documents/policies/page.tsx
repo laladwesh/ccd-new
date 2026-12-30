@@ -1,5 +1,6 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
+import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
@@ -28,24 +29,9 @@ export default function PoliciesPage() {
           <h2 className="type-h2" style={{ marginBottom: 32 }}>
             Policies
           </h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {policies.map((doc) => (
-                <tr key={doc.id}>
-                  <td>{doc.title}</td>
-                  <td style={{ textAlign: "right" }}>
-                    <a href={doc.fileAsset}>Download</a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <DocumentList
+            items={policies.map((doc) => ({ id: doc.id, title: doc.title, href: doc.fileAsset }))}
+          />
         </div>
       </section>
 
@@ -54,24 +40,9 @@ export default function PoliciesPage() {
           <h2 className="type-h2" style={{ marginBottom: 32 }}>
             Forms
           </h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {forms.map((doc) => (
-                <tr key={doc.id}>
-                  <td>{doc.title}</td>
-                  <td style={{ textAlign: "right" }}>
-                    <a href={doc.fileAsset}>Download</a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <DocumentList
+            items={forms.map((doc) => ({ id: doc.id, title: doc.title, href: doc.fileAsset }))}
+          />
         </div>
       </section>
 

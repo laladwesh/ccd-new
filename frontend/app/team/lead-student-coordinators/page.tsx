@@ -2,6 +2,7 @@ import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import TeamCard from "../../../components/ui/TeamCard";
+import ArchivePersonCard from "../../../components/ui/ArchivePersonCard";
 import { getTeamByCategory, groupBy } from "../../../lib/content";
 
 export const metadata = {
@@ -43,7 +44,7 @@ export default function LeadStudentCoordinatorsPage() {
               </h2>
               <div className="team-card-grid">
                 {members.map((p) => (
-                  <TeamCard key={p.name} name={p.name} lines={[p.role]} photoAsset={p.photoAsset} showPhotoSlot />
+                  <TeamCard key={p.name} name={p.name} lines={[p.role, p.department]} photoAsset={p.photoAsset} showPhotoSlot />
                 ))}
               </div>
             </div>
@@ -68,9 +69,9 @@ export default function LeadStudentCoordinatorsPage() {
                 <h3 className="type-h3 mb-4">
                   {year}
                 </h3>
-                <div className="team-card-grid">
+                <div className="archive-person-grid">
                   {members.map((p) => (
-                    <TeamCard key={p.name} name={p.name} />
+                    <ArchivePersonCard key={p.name} name={p.name} photoAsset={p.photoAsset} />
                   ))}
                 </div>
                 {flagged && (

@@ -8,32 +8,40 @@
   "mainPoints": [
     {
       "title": "Placement Brochures",
-      "body": "Overall brochure containing the steps for registration in placement season, department-wise brochures, profile-wise brochures and more."
+      "body": "Overall brochure containing the steps for registration in placement season, department-wise brochures, profile-wise brochures and more.",
+      "href": "/documents/brochures"
     },
     {
       "title": "Portals",
-      "body": "Provides a streamlined interface to connect with talented students, post job opportunities, and efficiently manage the placement and internship process."
+      "body": "Provides a streamlined interface to connect with talented students, post job opportunities, and efficiently manage the placement and internship process.",
+      "links": [
+        { "label": "Placement", "href": "https://iitg.ac.in/placements/auth/login/recruiter" },
+        { "label": "Internship", "href": "https://iitg.ac.in/intern/auth/login/recruiter" }
+      ]
     },
     {
       "title": "Placement Reports",
-      "body": "Comprehensive documents encompassing placement season summaries, departmental breakdowns, profile-specific analyses, and additional valuable information."
+      "body": "Comprehensive documents encompassing placement season summaries, departmental breakdowns, profile-specific analyses, and additional valuable information.",
+      "href": "/documents/reports"
     },
     {
       "title": "Policies and Documents",
-      "body": "Policies for the placement and intern recruitment season, All IITs' Placement Committee (AIPC) Guidelines, Job Application Form (JAF) and more."
+      "body": "Policies for the placement and intern recruitment season, All IITs' Placement Committee (AIPC) Guidelines, Job Application Form (JAF) and more.",
+      "href": "/documents/policies"
     },
     {
       "title": "F.A.Q.",
-      "body": "Provides essential information and answers commonly asked questions regarding the placement and internship process at IIT Guwahati."
+      "body": "Provides essential information and answers commonly asked questions regarding the placement and internship process at IIT Guwahati.",
+      "href": "/recruiters/faq"
     }
   ],
   "procedureLink": {
     "label": "View the full placement procedure",
-    "href": "/procedure"
+    "href": "/placement-procedure"
   },
   "relatedDocumentIds": [
     "brochure-overall-2026",
-    "report-2024-25",
+    "report-2025-26",
     "policy-placement-25-26"
   ],
   "contactEmails": [

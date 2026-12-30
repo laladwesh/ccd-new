@@ -43,7 +43,7 @@ export default function StudentCoordinatorsPage() {
                 </h2>
                 <div className="team-card-grid">
                   {members.map((p) => (
-                    <TeamCard key={p.name} name={p.name} />
+                    <TeamCard key={p.name} name={p.name} lines={[p.role]} />
                   ))}
                 </div>
               </div>

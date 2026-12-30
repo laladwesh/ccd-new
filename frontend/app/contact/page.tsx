@@ -1,7 +1,7 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
-import ToBeConfirmed from "../../components/ui/ToBeConfirmed";
+import SmartContactForm from "../../components/sections/SmartContactForm";
 import { getContact } from "../../lib/content";
 
 export const metadata = {
@@ -58,24 +58,7 @@ export default function ContactPage() {
           <h2 className="type-h2" style={{ marginBottom: 32 }}>
             Send a Message
           </h2>
-          <div style={{ display: "grid", gap: 16, maxWidth: 560 }}>
-            {contact.formFields.map((field) => (
-              <label key={field.name} className="type-caption" style={{ display: "block" }}>
-                {field.label}
-                {field.type === "textarea" ? (
-                  <textarea name={field.name} required={field.required} rows={6} style={{ width: "100%", marginTop: 8 }} />
-                ) : (
-                  <input name={field.name} type={field.type} required={field.required} style={{ width: "100%", marginTop: 8, minHeight: 44 }} />
-                )}
-              </label>
-            ))}
-            <button type="button" className="btn btn-primary" style={{ justifySelf: "start" }}>
-              Send
-            </button>
-          </div>
-          <div style={{ marginTop: 24 }}>
-            <ToBeConfirmed>{contact.formDestinationStatus}</ToBeConfirmed>
-          </div>
+          <SmartContactForm />
         </div>
       </section>
 

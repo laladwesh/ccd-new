@@ -1,0 +1,23 @@
+[
+  {
+    "step": 1,
+    "text": "Internship team contacts companies or companies approach internship coordinators via call/mail at internship@iitg.ac.in.",
+    "links": [
+      { "label": "internship coordinators", "href": "/team/lead-student-coordinators" },
+      { "label": "internship@iitg.ac.in", "href": "mailto:internship@iitg.ac.in" }
+    ]
+  },
+  { "step": 2, "text": "A student internship coordinator (POC) is appointed for further discussions." },
+  { "step": 3, "text": "Company fills a job application form for each internship profile they plan to offer." },
+  { "step": 4, "text": "The corresponding profile on the internship portal is updated by the company or their POC using the submitted JAF." },
+  { "step": 5, "text": "CCD verifies the details provided by the company for a particular internship profile." },
+  { "step": 6, "text": "Dates for the Pre-Internship Talk (PIT) and any test are finalized by CCD, in discussion with the company's POC." },
+  { "step": 7, "text": "The internship opportunity is made available online to students as per the schedule decided by CCD." },
+  { "step": 8, "text": "Interested and eligible students apply for the internship through the portal." },
+  { "step": 9, "text": "Companies view resumes of interested students and shortlist candidates." },
+  { "step": 10, "text": "Eligible candidates appear for the coding/aptitude/test round, where applicable." },
+  { "step": 11, "text": "Shortlisted students are eligible to appear for interviews." },
+  { "step": 12, "text": "Date and time of the interview are finalised after discussion and approval of the CCD office." },
+  { "step": 13, "text": "Interviews of the eligible candidates are conducted on the mutually agreed upon date and time." },
+  { "step": 14, "text": "The company provides selected students an internship offer letter mentioning stipend, duration, and joining dates." }
+]

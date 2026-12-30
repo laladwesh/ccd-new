@@ -375,10 +375,10 @@
     "category": "brochure",
     "department": "Rural Technology",
     "periodLabel": null,
-    "periodLabelStatus": "to be confirmed — this file is in an older dept/ folder, separate from the dept_26/ set; year not confirmed",
+    "periodLabelStatus": "stale — confirmed as the outdated duplicate of brochure-sart (School of Agro and Rural Technology); excluded from the live listing, not deleted.",
     "fileAsset": "/assets/docs/brochures/dept/DB Rural Technology.pdf",
     "order": 21,
-    "active": true
+    "active": false
   },
   {
     "id": "form-collaborative-research-step0",

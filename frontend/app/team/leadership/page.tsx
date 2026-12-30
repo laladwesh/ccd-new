@@ -57,6 +57,8 @@ export default function LeadershipPage() {
                   key={p.name}
                   name={p.name}
                   lines={[p.department, tenureMatch ? tenureMatch[1] : null]}
+                  photoAsset={p.photoAsset}
+                  showPhotoSlot
                 />
               );
             })}

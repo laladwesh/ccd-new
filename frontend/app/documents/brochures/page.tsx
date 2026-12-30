@@ -1,6 +1,6 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
+import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
@@ -21,38 +21,14 @@ export default function BrochuresPage() {
             Brochures
           </h1>
 
-          <table>
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th className="hidden sm:table-cell">Department</th>
-                <th>Period</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {brochures.map((doc) => (
-                <tr key={doc.id}>
-                  <td>{doc.title}</td>
-                  <td className="hidden sm:table-cell">{doc.department ?? "—"}</td>
-                  <td className="tabular-nums">
-                    {doc.periodLabel ?? (doc.periodLabelStatus ? "To be confirmed" : "—")}
-                  </td>
-                  <td className="text-right">
-                    <a href={doc.fileAsset}>Download</a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-
-          <div className="mt-8">
-            <ToBeConfirmed>
-              Two similarly-named brochures exist — &ldquo;Department Brochure — Rural Technology&rdquo; and
-              &ldquo;School of Agro and Rural Technology&rdquo; — with different files. Whether both are
-              intentionally distinct, or one is stale, is to be confirmed.
-            </ToBeConfirmed>
-          </div>
+          <DocumentList
+            items={brochures.map((doc) => ({
+              id: doc.id,
+              title: doc.title,
+              href: doc.fileAsset,
+              meta: [doc.department, doc.periodLabel ?? (doc.periodLabelStatus ? "Period to be confirmed" : null)],
+            }))}
+          />
         </div>
       </section>
 

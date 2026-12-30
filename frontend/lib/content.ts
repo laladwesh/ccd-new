@@ -9,6 +9,8 @@ import recruitersPage from "../content/recruiters.json";
 import studentsPage from "../content/students.json";
 import team from "../content/team.json";
 import procedure from "../content/procedure.json";
+import internshipProcedure from "../content/internship-procedure.json";
+import messages from "../content/messages.json";
 import faq from "../content/faq.json";
 import eligibility from "../content/eligibility.json";
 import contact from "../content/contact.json";
@@ -22,6 +24,7 @@ export type NavItem = {
   external: boolean;
   active: boolean;
   note?: string;
+  children?: Array<{ label: string; href: string }>;
 };
 
 export type Announcement = {
@@ -160,6 +163,14 @@ export function groupBy<T, K extends string>(items: T[], keyFn: (item: T) => K):
 
 export function getProcedureSteps() {
   return procedure.sort((a, b) => a.step - b.step);
+}
+
+export function getInternshipProcedureSteps() {
+  return internshipProcedure.sort((a, b) => a.step - b.step);
+}
+
+export function getMessages() {
+  return messages;
 }
 
 export function getFaq(audience: "recruiters" | "students") {

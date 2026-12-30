@@ -163,6 +163,9 @@
   .dated-list .entry:first-child {
     @apply border-t-0;
   }
+  .dated-list .entry.entry--no-date {
+    grid-template-columns: 1fr;
+  }
   .dated-list .entry .date {
     @apply font-body font-semibold text-caption text-muted tabular-nums;
   }
@@ -306,15 +309,18 @@
     @apply text-footer-secondary;
   }
   .site-footer .legal {
-    @apply mt-12 pt-6 text-caption text-footer-muted;
+    @apply mt-12 pt-6 text-caption text-footer-muted flex flex-wrap items-center justify-between gap-4;
     border-top: 1px solid #3c5f43;
+  }
+  .site-footer .legal a {
+    @apply text-footer-secondary;
   }
 
   /* ---- Section link: a section heading that is itself a link to its own
      page, with a chevron that nudges right on hover — used on the Team hub
      and similar hub pages ---- */
   .section-link {
-    @apply inline-flex items-center gap-2 no-underline text-forest mb-8;
+    @apply inline-flex items-center gap-2 underline decoration-1 underline-offset-4 text-forest mb-8;
   }
   .section-link svg {
     @apply transition-transform;
@@ -350,17 +356,12 @@
     }
   }
   /* A wider gap for grids that only ever hold 2 or 3 cards (Administrative
-     Staff, and similar few-person sections) — cards use a flat px width
-     here instead of a percentage so the gap and card size are independent
-     of each other and of the breakpoint, unlike the default grid above
-     where a four-wide grid's card width and gap have to add up to exactly
-     the container width. */
+     Staff, and similar few-person sections). Card width is left untouched
+     — it inherits the same percentage-based sizing as every other grid —
+     only the gap changes, so these cards stay exactly the same size as
+     cards anywhere else on the site. */
   .team-card-grid--loose {
     @apply gap-24;
-  }
-  .team-card-grid--loose > * {
-    width: 320px;
-    max-width: 320px;
   }
   .team-card {
     @apply relative flex flex-col bg-paper border border-rule rounded-2xl overflow-hidden;
@@ -449,5 +450,329 @@
   }
   .team-card-icon-link {
     @apply flex items-center justify-center w-8 h-8 rounded-full text-muted bg-band;
+  }
+
+  /* ---- Image gallery: a sliding set of archived screenshots on an event's
+     Archive Record page (e.g. Leadership Summit 2024), where the original
+     content was image-only and is shown as-is rather than retyped. Uses
+     object-fit: contain, not cover, since these are dense infographics —
+     cropping would cut off real text. ---- */
+  .image-gallery {
+    @apply mt-8;
+  }
+  .image-gallery-frame {
+    @apply relative w-full bg-band border border-rule rounded-xl overflow-hidden flex items-center justify-center;
+    aspect-ratio: 16 / 10;
+  }
+  .image-gallery-img {
+    @apply w-full h-full object-contain;
+  }
+  .image-gallery-controls {
+    @apply flex items-center justify-center gap-4 mt-4;
+  }
+  .image-gallery-btn {
+    @apply flex items-center justify-center w-10 h-10 rounded-full border border-rule text-ink bg-paper;
+  }
+  .image-gallery-dots {
+    @apply flex items-center gap-2;
+  }
+  .image-gallery-dot {
+    @apply w-2.5 h-2.5 rounded-full bg-rule;
+  }
+  .image-gallery-dot.is-active {
+    @apply bg-accent;
+  }
+
+  /* ---- Messages: the Director's and Head's welcome messages, shown as a
+     short excerpt card with a Read More button opening the full text in a
+     modal, rather than the old site's always-visible wall of text. ---- */
+  .message-card-grid {
+    @apply grid gap-8;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .message-card {
+    @apply flex flex-col bg-band border border-rule rounded-xl p-8;
+  }
+  .message-card-excerpt {
+    @apply text-ink;
+  }
+  .message-card-person {
+    @apply flex items-center gap-4 mt-auto pt-6 border-t border-rule;
+  }
+
+  .message-modal-overlay {
+    @apply fixed inset-0 bg-ink/60 flex items-center justify-center p-4;
+    z-index: 100;
+  }
+  .message-modal-panel {
+    @apply relative bg-paper rounded-xl p-8 w-full overflow-y-auto;
+    max-width: 640px;
+    max-height: 85vh;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* old Edge/IE */
+  }
+  .message-modal-panel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, new Edge */
+  }
+  .message-modal-close {
+    @apply absolute top-4 right-4 flex items-center justify-center w-10 h-10 rounded-full text-muted bg-band;
+  }
+  .message-modal-header {
+    @apply flex items-center gap-4 mb-6 pb-6 border-b border-rule;
+  }
+
+  /* Plays once each time the overlay header switches from floating-over-the-
+     hero to pinned-and-sticky, so it slides/fades into place instead of
+     just snapping to position: fixed. */
+  @keyframes header-slide-down {
+    from {
+      transform: translateY(-16px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .header-sticky-in {
+    animation: header-slide-down 260ms ease-out;
+  }
+
+  /* ---- Resource hub grid (For Recruiters / For Students): an editorial
+     numbered grid — large accent numerals, a top rule that fills in on
+     hover, rather than a generic bordered icon-card grid — so the 4-5
+     resource points read at a glance, without scrolling a vertical list. ---- */
+  .resource-grid {
+    @apply grid gap-x-10 gap-y-12;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .resource-card {
+    @apply relative pt-6;
+  }
+  .resource-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: theme("colors.rule");
+  }
+  .resource-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: theme("colors.accent");
+    transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .resource-card:hover::after {
+    width: 100%;
+  }
+  .resource-card-n {
+    @apply block type-display font-heading text-rule mb-2;
+    font-size: 40px;
+    line-height: 1;
+    transition: color 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .resource-card:hover .resource-card-n {
+    @apply text-accent;
+  }
+  .resource-card-body {
+    @apply text-muted;
+  }
+
+  .resource-row-link {
+    @apply inline-flex items-center gap-2 no-underline text-ink;
+    transition: color 220ms ease;
+  }
+  .resource-row-link:hover {
+    @apply text-accent;
+  }
+  .resource-row-link svg {
+    @apply text-muted;
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), color 220ms ease;
+  }
+  .resource-row-link:hover svg {
+    @apply text-accent;
+    transform: translateX(6px);
+  }
+  .resource-row-chips {
+    @apply flex flex-wrap gap-3 mt-4;
+  }
+  .resource-row-chip {
+    @apply inline-flex items-center gap-2 type-caption font-semibold text-ink no-underline border border-rule rounded-full px-3 py-2 bg-paper;
+    transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+  }
+  .resource-row-chip:hover {
+    @apply bg-forest border-forest text-paper;
+  }
+  .resource-row-chip svg {
+    @apply text-muted;
+    transition: color 220ms ease;
+  }
+  .resource-row-chip:hover svg {
+    @apply text-paper;
+  }
+
+  /* ---- Procedure callout: a short, visually distinct banner linking to
+     the full step-by-step procedure, placed above the resource list for
+     first-glance visibility rather than buried as a plain text link
+     further down the page. ---- */
+  .procedure-callout {
+    @apply flex items-center justify-between gap-6 no-underline mt-8 py-6;
+    border-top: 1px solid theme("colors.rule");
+    border-bottom: 1px solid theme("colors.rule");
+  }
+  .procedure-callout-text {
+    @apply flex-1;
+  }
+  .procedure-callout-text .type-h3 {
+    @apply text-ink;
+    transition: color 220ms ease;
+  }
+  .procedure-callout:hover .type-h3 {
+    @apply text-accent;
+  }
+  .procedure-callout-arrow {
+    @apply text-muted shrink-0;
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), color 220ms ease;
+  }
+  .procedure-callout:hover .procedure-callout-arrow {
+    @apply text-accent;
+    transform: translateX(6px);
+  }
+
+  /* ---- Archive person card: a plain circular photo + name, deliberately
+     not the navy-panel TeamCard — used only for historical/archived
+     rosters (e.g. previous Lead Student Coordinator cohorts) where a card
+     chrome built for live contact details would be the wrong fit. ---- */
+  .archive-person-grid {
+    @apply flex flex-wrap gap-8;
+  }
+  .archive-person-card {
+    @apply flex flex-col items-center text-center gap-3;
+    width: 110px;
+  }
+  .archive-person-name {
+    @apply type-caption font-semibold text-ink;
+  }
+
+  /* ---- Document list: a plain editorial index for downloadable files
+     (Policies, Forms, Brochures, Reports) — just a title, a metadata line,
+     and two bare text links, deliberately with no icons and no button
+     chrome, which is where this kept reading as a templated "UI kit"
+     component rather than a real page. ---- */
+  .document-list {
+    @apply flex flex-col;
+  }
+  .document-row {
+    @apply flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 py-5 border-t border-rule;
+  }
+  .document-row:first-child {
+    @apply border-t-0;
+  }
+  .document-row-title {
+    @apply type-body font-semibold text-ink;
+  }
+  .document-row-meta {
+    @apply type-caption text-muted mt-1;
+  }
+  .document-row-actions {
+    @apply flex items-baseline gap-3 shrink-0;
+  }
+  .document-row-actions a + a {
+    @apply pl-3;
+    border-left: 1px solid theme("colors.rule");
+  }
+  .document-action-link {
+    @apply type-caption text-muted no-underline;
+    transition: color 150ms ease;
+  }
+  .document-action-link:hover {
+    @apply text-accent underline;
+    text-underline-offset: 3px;
+  }
+
+  /* ---- Nav dropdown: a sub-menu panel that appears below a header item on
+     hover (desktop only — on narrower/stacked nav layouts there's no room
+     for an absolutely-positioned panel, so it's hidden there). ---- */
+  .nav-dropdown {
+    @apply absolute left-0 top-full mt-2 bg-paper border border-rule rounded-xl py-1 z-30;
+    min-width: 230px;
+    box-shadow: 0 12px 28px -12px rgba(27, 31, 39, 0.16);
+    transition: opacity 180ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1), visibility 180ms;
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .nav-dropdown {
+      display: block;
+    }
+  }
+  .nav-dropdown-link {
+    @apply flex items-center justify-between gap-3 type-body text-ink no-underline px-5 py-3;
+    transition: color 150ms ease;
+  }
+  .nav-dropdown li + li {
+    border-top: 1px solid theme("colors.rule");
+  }
+  .nav-dropdown-link svg {
+    @apply text-rule shrink-0;
+    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms ease;
+  }
+  .nav-dropdown-link:hover {
+    @apply text-accent;
+  }
+  .nav-dropdown-link:hover svg {
+    @apply text-accent;
+    transform: translateX(3px);
+  }
+
+  /* ---- Why Recruit "Learn more" panels: a styled disclosure toggle plus
+     plain stat rows and tag chips, replacing bare <table> elements and the
+     browser's default <details> marker/table chrome. ---- */
+  .learn-more {
+    @apply mt-4;
+  }
+  .learn-more-toggle {
+    @apply inline-flex items-center gap-2 type-caption font-semibold text-forest cursor-pointer select-none;
+    list-style: none;
+  }
+  .learn-more-toggle::-webkit-details-marker {
+    display: none;
+  }
+  .learn-more-chevron {
+    transition: transform 200ms ease;
+  }
+  details[open] > .learn-more-toggle .learn-more-chevron {
+    transform: rotate(180deg);
+  }
+  .learn-more-body {
+    @apply mt-4;
+  }
+
+  .stat-list {
+    @apply flex flex-col;
+  }
+  .stat-row {
+    @apply flex items-center justify-between gap-6 py-3 border-t border-rule;
+  }
+  .stat-row:first-child {
+    @apply border-t-0;
+  }
+  .stat-row-label {
+    @apply type-body text-ink;
+  }
+  .stat-row-value {
+    @apply type-body font-semibold text-ink tabular-nums text-right;
+  }
+
+  .tag-list {
+    @apply flex flex-wrap gap-2 mt-2;
+  }
+  .tag-chip {
+    @apply inline-flex items-center type-caption text-muted border border-rule rounded-full px-3 py-1;
   }
 }

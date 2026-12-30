@@ -1,5 +1,29 @@
 [
   {
+    "id": "internship-recruitment-26-27",
+    "title": "Internship Recruitment 26–27",
+    "type": "internship",
+    "bodyText": "Registration for the Internship Recruitment season 2026–27 is now open. Companies can register and post opportunities through the portal below; for any queries in the meantime, please write to internship@iitg.ac.in.",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "https://iitg.ac.in/intern/auth/login/recruiter",
+    "linkLabel": "Internship Portal for Companies",
+    "contactEmail": "internship@iitg.ac.in",
+    "active": true
+  },
+  {
+    "id": "placement-recruitment-26-27",
+    "title": "Placement Recruitment 26–27",
+    "type": "placement",
+    "bodyText": "Registration for the Placement Recruitment season 2026–27 is now open. Companies can register and post opportunities through the portal below; for any queries in the meantime, please write to placement@iitg.ac.in.",
+    "date": null,
+    "dateStatus": "to be confirmed",
+    "linkUrl": "https://iitg.ac.in/placements/auth/login/recruiter",
+    "linkLabel": "Placement Portal for Companies",
+    "contactEmail": "placement@iitg.ac.in",
+    "active": true
+  },
+  {
     "id": "internship-recruitment-25-26",
     "title": "Internship Recruitment 25–26",
     "type": "internship",

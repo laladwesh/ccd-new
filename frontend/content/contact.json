@@ -2,6 +2,7 @@
   "title": "Contact Us",
   "eyebrow": "For Companies",
   "address": [
+    "1st Floor, Administrative Building,",
     "Office of the Centre for Career Development,",
     "Indian Institute of Technology Guwahati,",
     "Assam, India - 781039"
@@ -11,7 +12,8 @@
     { "address": "ccd@iitg.ac.in", "purpose": "CCD office" },
     { "address": "placement@iitg.ac.in", "purpose": "Placements" },
     { "address": "internship@iitg.ac.in", "purpose": "Internships" },
-    { "address": "tpo@iitg.ac.in", "purpose": "Training & Placement Officer" }
+    { "address": "cdo.ccd@iitg.ac.in", "purpose": "Career Development Officer" },
+    { "address": "ccd.techsupport@iitg.ac.in", "purpose": "Technical issues or queries" }
   ],
   "formFields": [
     { "name": "company_name", "label": "Company Name", "type": "text", "required": true },
@@ -21,5 +23,5 @@
     { "name": "email", "label": "Your Email", "type": "email", "required": true },
     { "name": "message", "label": "Message", "type": "textarea", "required": true }
   ],
-  "formDestinationStatus": "to be confirmed — the source site's form posted through an opaque third-party (Bootstrap Studio) email-forwarding token with no visible destination address in the markup; do not invent a destination."
+  "formDestination": "placement@iitg.ac.in"
 }

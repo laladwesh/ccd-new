@@ -10,6 +10,33 @@ const SOCIAL_ICON: Record<string, { src: string; alt: string }> = {
   instagram: { src: "/icons/Instagram_Glyph_White.svg", alt: "Instagram" },
 };
 
+// An 8-bit/pixel-art heart, drawn as blocky <rect> cells on a 7x6 grid
+// rather than a smooth icon or emoji, per direct instruction.
+const PIXEL_HEART_CELLS = [
+  [1, 0], [2, 0], [4, 0], [5, 0],
+  [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1],
+  [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2], [6, 2],
+  [1, 3], [2, 3], [3, 3], [4, 3], [5, 3],
+  [2, 4], [3, 4], [4, 4],
+  [3, 5],
+];
+
+function PixelHeart() {
+  return (
+    <svg
+      width="14"
+      height="12"
+      viewBox="0 0 7 6"
+      aria-hidden="true"
+      style={{ display: "inline-block", verticalAlign: "-1px", margin: "0 2px" }}
+    >
+      {PIXEL_HEART_CELLS.map(([x, y]) => (
+        <rect key={`${x}-${y}`} x={x} y={y} width="1" height="1" fill="#dc2626" />
+      ))}
+    </svg>
+  );
+}
+
 export default function Footer() {
   const profile = getSiteProfile();
   const year = new Date().getFullYear();
@@ -31,7 +58,7 @@ export default function Footer() {
           <div>
             <h3>For Companies</h3>
             <ul>
-              <li><a href="/procedure">Placement Process</a></li>
+              <li><a href="/placement-procedure">Placement Process</a></li>
               <li><a href="/documents/brochures">Brochures</a></li>
               <li><a href="/documents/reports">Placement Reports</a></li>
               <li><a href="/recruiters/faq">F.A.Q.s</a></li>
@@ -47,6 +74,8 @@ export default function Footer() {
               <li><a href="https://iitg.ac.in/intern/auth/login/" target="_blank" rel="noreferrer">Internship Portal</a></li>
               <li><a href="https://iitg.ac.in/placements/auth/login/" target="_blank" rel="noreferrer">Placement Portal</a></li>
               <li><a href="https://iitg.ac.in/dday" target="_blank" rel="noreferrer">DDay Portal</a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=com.ccd.application" target="_blank" rel="noreferrer">CCD IITG App — Android</a></li>
+              <li><a href="https://apps.apple.com/app/ccd-iitg/id6770862333" target="_blank" rel="noreferrer">CCD IITG App — iOS</a></li>
             </ul>
           </div>
           <div>
@@ -72,7 +101,15 @@ export default function Footer() {
           </div>
         </div>
         <div className="legal">
-          © {year} {profile.copyrightHolder}
+          <span>© {year} {profile.copyrightHolder}</span>
+          <span>
+            Designed, Developed and Deployed with
+            <PixelHeart />
+            by{" "}
+            <a href="https://iitg.ac.in/dday/team" target="_blank" rel="noreferrer">
+              Technical Support, CCD
+            </a>
+          </span>
         </div>
       </div>
     </footer>

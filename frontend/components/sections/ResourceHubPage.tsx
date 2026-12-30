@@ -1,7 +1,8 @@
-import { ChevronRight, FileText, Download, Mail } from "lucide-react";
+import { ChevronRight, ExternalLink, Mail } from "lucide-react";
 import Header from "../layout/Header";
 import Footer from "../layout/Footer";
 import ToBeConfirmed from "../ui/ToBeConfirmed";
+import DocumentList from "../ui/DocumentList";
 import { getDocumentsByIds } from "../../lib/content";
 
 type HubContent = {
@@ -9,7 +10,12 @@ type HubContent = {
   updatedAt: string | null;
   updatedAtStatus: string;
   leadParagraph: string;
-  mainPoints: Array<{ title: string; body: string }>;
+  mainPoints: Array<{
+    title: string;
+    body: string;
+    href?: string;
+    links?: Array<{ label: string; href: string }>;
+  }>;
   procedureLink: { label: string; href: string };
   relatedDocumentIds: string[];
   relatedDocumentNote?: string;
@@ -31,26 +37,49 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
           <p className="type-lead" style={{ marginTop: 24 }}>
             {content.leadParagraph}
           </p>
-          {content.updatedAtStatus === "to be confirmed" && (
-            <div style={{ marginTop: 16 }}>
-              <ToBeConfirmed>Date of last update not published on the source site</ToBeConfirmed>
-            </div>
-          )}
+          <a href={content.procedureLink.href} className="procedure-callout">
+            <span className="procedure-callout-text">
+              <span className="type-h3 mb-0">{content.procedureLink.label}</span>
+              <span className="type-caption text-muted" style={{ display: "block", marginTop: 4 }}>
+                A step-by-step walkthrough, start to finish
+              </span>
+            </span>
+            <ChevronRight size={24} strokeWidth={1.75} className="procedure-callout-arrow" aria-hidden="true" />
+          </a>
         </div>
       </section>
 
       <section className="section section-band">
         <div className="container">
-          <div className="ruled-list">
+          <div className="resource-grid">
             {content.mainPoints.map((point, i) => (
-              <div className="row" key={point.title}>
-                <span className="n">{String(i + 1).padStart(2, "0")}</span>
-                <div>
-                  <h2 className="type-h3" style={{ marginBottom: 8 }}>
-                    {point.title}
-                  </h2>
-                  <p className="type-body">{point.body}</p>
-                </div>
+              <div className="resource-card" key={point.title}>
+                <span className="resource-card-n">{String(i + 1).padStart(2, "0")}</span>
+                {point.href ? (
+                  <a href={point.href} className="resource-row-link">
+                    <h2 className="type-h3 mb-0">{point.title}</h2>
+                    <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
+                  </a>
+                ) : (
+                  <h2 className="type-h3 mb-0">{point.title}</h2>
+                )}
+                <p className="type-body mt-3 resource-card-body">{point.body}</p>
+                {point.links && point.links.length > 0 && (
+                  <div className="resource-row-chips">
+                    {point.links.map((link) => (
+                      <a
+                        key={link.label}
+                        href={link.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="resource-row-chip"
+                      >
+                        {link.label}
+                        <ExternalLink size={16} strokeWidth={1.75} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
           </div>
@@ -59,52 +88,12 @@ export default function ResourceHubPage({ content }: { content: HubContent }) {
 
       <section className="section">
         <div className="container">
-          <a href={content.procedureLink.href} className="type-body">
-            {content.procedureLink.label}
-            <ChevronRight
-              size={20}
-              strokeWidth={1.5}
-              className="icon-interactive icon-inline"
-              style={{ marginLeft: 8, marginRight: 0 }}
-              aria-hidden="true"
-            />
-          </a>
-        </div>
-      </section>
-
-      <section className="section section-band">
-        <div className="container">
           <h2 className="type-h2" style={{ marginBottom: 32 }}>
             Related Documents
           </h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th>Period</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {docs.map((d) => (
-                <tr key={d.id}>
-                  <td>
-                    <span className="doc-row">
-                      <FileText size={20} strokeWidth={1.5} className="icon-muted" aria-hidden="true" />
-                      {d.title}
-                    </span>
-                  </td>
-                  <td className="tabular-nums">{d.periodLabel ?? "—"}</td>
-                  <td style={{ textAlign: "right" }}>
-                    <a href={d.fileAsset} className="doc-row" style={{ justifyContent: "flex-end" }}>
-                      <Download size={20} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
-                      Download
-                    </a>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <DocumentList
+            items={docs.map((d) => ({ id: d.id, title: d.title, href: d.fileAsset, meta: [d.periodLabel] }))}
+          />
           {content.relatedDocumentNote && (
             <div style={{ marginTop: 16 }}>
               <ToBeConfirmed>{content.relatedDocumentNote}</ToBeConfirmed>

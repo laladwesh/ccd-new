@@ -55,9 +55,8 @@
       "answer": "Yes, audit courses can be mentioned on your resume."
     },
     {
-      "question": "Is is required to mention Minor degree on CV?",
-      "answer": "No, you are free to mention your Minor specialisation if you want to. It is not required to mention it.",
-      "sourceTypoNote": "The source question reads \"Is is required\" (not \"Is it required\") \u2014 reproduced verbatim, per project rule."
+      "question": "Is it required to mention Minor degree on CV?",
+      "answer": "No, it is not required to mention your Minor specialisation on your CV. However, if you choose not to mention it, you will not be eligible to apply for company opportunities that are specifically based on having that Minor specialisation."
     }
   ]
 }

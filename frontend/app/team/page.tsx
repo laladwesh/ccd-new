@@ -98,7 +98,7 @@ export default function TeamHubPage() {
               <TeamCard
                 key={p.name}
                 name={p.name}
-                lines={[p.role]}
+                lines={[p.role, p.department]}
                 photoAsset={p.photoAsset}
                 showPhotoSlot
                 phone={p.phone}

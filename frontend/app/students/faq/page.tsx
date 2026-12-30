@@ -1,6 +1,5 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
-import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
 import { getFaq } from "../../../lib/content";
 
 export const metadata = {
@@ -36,13 +35,6 @@ export default function StudentsFaqPage() {
                 </p>
               </details>
             ))}
-          </div>
-          <div style={{ marginTop: 32 }}>
-            <ToBeConfirmed>
-              Q7&apos;s question text reproduces a typo in the source (&ldquo;Is is required&rdquo;), kept
-              verbatim. The CV Generator link is a third-party personal tool, not otherwise referenced on the
-              site — whether it is still endorsed is to be confirmed.
-            </ToBeConfirmed>
           </div>
         </div>
       </section>
