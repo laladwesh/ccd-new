@@ -117,6 +117,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Industry Conclave 2026 home-page callout — removed from the home page
+          per direct instruction, kept here commented (not deleted) so it can
+          be restored easily. The dedicated /events and
+          /events/industry-conclave-2026 pages are unaffected.
       {conclave && (
         <section className="section section-band">
           <div className="container event-entry">
@@ -139,6 +143,7 @@ export default function HomePage() {
           </div>
         </section>
       )}
+      */}
 
       <section className="section">
         <div className="container">
