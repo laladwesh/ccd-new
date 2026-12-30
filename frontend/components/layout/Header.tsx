@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { ChevronRight, Menu, X } from "lucide-react";
 import { getNavItems, getSiteProfile } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 export default function Header({ overlay = false }: { overlay?: boolean }) {
   const profile = getSiteProfile();
