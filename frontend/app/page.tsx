@@ -54,8 +54,30 @@ export default function HomePage() {
   const whyRecruit = getWhyRecruit();
   const messages = getMessages();
 
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: profile.centreName,
+    alternateName: "CCD",
+    parentOrganization: {
+      "@type": "CollegeOrUniversity",
+      name: profile.instituteName,
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: profile.address,
+    },
+    telephone: profile.phone,
+    email: profile.emails[0]?.address,
+    sameAs: profile.socialLinks.map((s) => s.url),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
       <Header overlay />
 
       <section className="hero-split">
