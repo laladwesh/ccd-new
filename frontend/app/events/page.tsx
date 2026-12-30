@@ -1,3 +1,9 @@
+// Events hub page disabled per direct instruction — kept here commented
+// (not deleted) so it can be restored easily. Its own route segment
+// pages (/events/industry-conclave-2026, /events/leadership-summit-2024)
+// and the nav entry (nav.json, now "active": false) are unaffected/also
+// turned off separately.
+/*
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
 import { getEvent } from "../../lib/content";
@@ -42,4 +48,9 @@ export default function EventsHubPage() {
       <Footer />
     </>
   );
+}
+*/
+
+export default function EventsHubPage() {
+  return null;
 }

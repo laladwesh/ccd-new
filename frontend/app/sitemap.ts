@@ -26,7 +26,7 @@ const routes = [
   "/documents/brochures",
   "/documents/reports",
   "/documents/policies",
-  "/events",
+  // "/events" hub page is disabled (blank page) — excluded from the sitemap.
   "/events/industry-conclave-2026",
   "/events/leadership-summit-2024",
   "/contact",
