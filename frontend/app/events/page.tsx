@@ -1,6 +1,7 @@
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
 import { getEvent } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 export const metadata = {
   title: "Events",
@@ -28,7 +29,7 @@ export default function EventsHubPage() {
             <div className="event-entry" key={e.id} style={{ marginBottom: 32 }}>
               <span className="type-label status">Archive Record</span>
               <h2 className="type-h2" style={{ marginTop: 16 }}>
-                <a href={`/events/${e.slug}`}>{e.title}</a>
+                <a href={withBase(`/events/${e.slug}`)}>{e.title}</a>
               </h2>
               <p className="type-caption" style={{ marginTop: 16 }}>
                 {e.dateDisplay} · {e.venue}

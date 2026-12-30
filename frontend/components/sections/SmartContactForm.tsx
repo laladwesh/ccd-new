@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import { withBase } from "../../lib/basePath";
 
 // Reuses the exact Bootstrap Studio "Smart Forms" integration the old site
 // already depends on — same recipient token, same subject, same field names
@@ -14,7 +15,7 @@ const RECIPIENT_TOKEN = "1d6d950439010aac8a3be063e752173c";
 export default function SmartContactForm() {
   return (
     <>
-      <Script src="/assets/js/smart-forms.min.js" strategy="afterInteractive" />
+      <Script src={withBase("/assets/js/smart-forms.min.js")} strategy="afterInteractive" />
       <form
         data-bss-recipient={RECIPIENT_TOKEN}
         data-bss-subject="Mail from CCD Website contact form"
