@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { Calendar, ChevronDown, ChevronRight } from "lucide-react";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
-import ToBeConfirmed from "../components/ui/ToBeConfirmed";
 import HeroCarousel from "../components/ui/HeroCarousel";
 import { getAnnouncements, getEvent, getMessages, getSiteProfile, getTeamByCategory, getWhyRecruit } from "../lib/content";
 import MessagesSection from "../components/sections/MessagesSection";
@@ -172,12 +171,6 @@ export default function HomePage() {
                           ))}
                         </div>
                       )}
-                      {topic.rankingFiguresStatus && (
-                        <div style={{ marginTop: 16 }}>
-                          <ToBeConfirmed>{topic.rankingFiguresStatus}</ToBeConfirmed>
-                        </div>
-                      )}
-
                       {topic.paragraphs?.map((p, pi) => (
                         <p className="type-body" key={pi} style={{ marginTop: pi === 0 ? 0 : 16 }}>{p}</p>
                       ))}
@@ -202,12 +195,6 @@ export default function HomePage() {
                           ))}
                         </div>
                       )}
-                      {topic.sourceNote && (
-                        <div style={{ marginTop: 16 }}>
-                          <ToBeConfirmed>{topic.sourceNote}</ToBeConfirmed>
-                        </div>
-                      )}
-
                       {topic.departments && (
                         <>
                           <p className="type-caption font-semibold text-muted mt-4">Departments</p>
@@ -217,11 +204,6 @@ export default function HomePage() {
                           <p className="type-caption font-semibold text-muted mt-4">Centres</p>
                           <div className="tag-list">{topic.centres!.map((c) => <span className="tag-chip" key={c}>{c}</span>)}</div>
                         </>
-                      )}
-                      {topic.countsStatus && (
-                        <div style={{ marginTop: 16 }}>
-                          <ToBeConfirmed>{topic.countsStatus}</ToBeConfirmed>
-                        </div>
                       )}
                     </div>
                   </details>

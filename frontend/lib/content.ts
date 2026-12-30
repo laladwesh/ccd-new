@@ -80,15 +80,12 @@ export type WhyRecruitTopic = {
   bodyText: string;
   modalTitle?: string;
   rankings?: Array<{ label: string; year: string; value: string }>;
-  rankingFiguresStatus?: string;
   paragraphs?: string[];
   subsections?: Array<{ heading: string; body: string }>;
   admissionRoutes?: Array<{ programme: string; route: string }>;
-  sourceNote?: string;
   departments?: string[];
   schools?: string[];
   centres?: string[];
-  countsStatus?: string;
 };
 
 export function getWhyRecruit(): WhyRecruitTopic[] {
