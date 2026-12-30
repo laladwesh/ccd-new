@@ -6,7 +6,8 @@ import ArchivePersonCard from "../../../components/ui/ArchivePersonCard";
 import { getTeamByCategory, groupBy } from "../../../lib/content";
 
 export const metadata = {
-  title: "Lead Student Coordinators — Centre for Career Development, IIT Guwahati",
+  title: "Lead Student Coordinators",
+  description: "Current and past Lead Student Coordinators of the Centre for Career Development, IIT Guwahati.",
 };
 
 const archiveOrder = ["25-26", "24-25", "23-24", "22-23", "21-22", "20-21"];

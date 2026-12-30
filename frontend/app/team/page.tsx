@@ -5,7 +5,9 @@ import TeamCard from "../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../lib/content";
 
 export const metadata = {
-  title: "Team — Centre for Career Development, IIT Guwahati",
+  title: "Team",
+  description:
+    "The people of the Centre for Career Development, IIT Guwahati — leadership, faculty and student coordinators, and administrative staff.",
 };
 
 const linkOnlySections = [

@@ -4,7 +4,9 @@ import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
-  title: "Policies & Forms — Centre for Career Development, IIT Guwahati",
+  title: "Policies & Forms",
+  description:
+    "Placement and internship policies, guidelines, and downloadable forms from the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function PoliciesPage() {

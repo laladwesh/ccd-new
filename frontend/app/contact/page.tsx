@@ -5,7 +5,9 @@ import SmartContactForm from "../../components/sections/SmartContactForm";
 import { getContact } from "../../lib/content";
 
 export const metadata = {
-  title: "Contact Us — Centre for Career Development, IIT Guwahati",
+  title: "Contact Us",
+  description:
+    "Contact the Centre for Career Development, IIT Guwahati — office address, phone, email contacts, and a message form for recruiters and students.",
 };
 
 export default function ContactPage() {

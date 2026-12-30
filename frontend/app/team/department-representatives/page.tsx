@@ -4,7 +4,8 @@ import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../../lib/content";
 
 export const metadata = {
-  title: "Department Representatives — Centre for Career Development, IIT Guwahati",
+  title: "Department Representatives",
+  description: "Department Placement Representatives of the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function DepartmentRepresentativesPage() {

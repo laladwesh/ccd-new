@@ -4,7 +4,9 @@ import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../../lib/content";
 
 export const metadata = {
-  title: "Faculty Coordinators — Centre for Career Development, IIT Guwahati",
+  title: "Faculty Coordinators",
+  description:
+    "Faculty Coordinators for Placement, Internship, and Training & Skilling at the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function FacultyCoordinatorsPage() {

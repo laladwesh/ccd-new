@@ -10,12 +10,16 @@ export default function ProcedureRedirectPage() {
   }, []);
 
   return (
-    <section className="section">
-      <div className="container">
-        <p className="type-body">
-          This page has moved to <a href="/placement-procedure">Placement Procedure</a>.
-        </p>
-      </div>
-    </section>
+    <>
+      <title>Redirecting… — Centre for Career Development, IIT Guwahati</title>
+      <meta name="robots" content="noindex, follow" />
+      <section className="section">
+        <div className="container">
+          <p className="type-body">
+            This page has moved to <a href="/placement-procedure">Placement Procedure</a>.
+          </p>
+        </div>
+      </section>
+    </>
   );
 }

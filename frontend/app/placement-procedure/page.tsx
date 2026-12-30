@@ -5,7 +5,9 @@ import Footer from "../../components/layout/Footer";
 import { getProcedureSteps } from "../../lib/content";
 
 export const metadata = {
-  title: "Placement Procedure — Centre for Career Development, IIT Guwahati",
+  title: "Placement Procedure",
+  description:
+    "Step-by-step placement procedure followed by the Centre for Career Development, IIT Guwahati, from registration to offer.",
 };
 
 const relatedLinks = [

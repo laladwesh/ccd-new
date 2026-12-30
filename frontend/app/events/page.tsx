@@ -3,7 +3,8 @@ import Footer from "../../components/layout/Footer";
 import { getEvent } from "../../lib/content";
 
 export const metadata = {
-  title: "Events — Centre for Career Development, IIT Guwahati",
+  title: "Events",
+  description: "Past placement and recruitment events hosted by the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function EventsHubPage() {

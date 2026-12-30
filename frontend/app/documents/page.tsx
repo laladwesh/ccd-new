@@ -3,7 +3,9 @@ import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
 
 export const metadata = {
-  title: "Documents — Centre for Career Development, IIT Guwahati",
+  title: "Documents",
+  description:
+    "Placement reports, brochures, and policy documents published by the Centre for Career Development, IIT Guwahati.",
 };
 
 const sections = [

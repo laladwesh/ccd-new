@@ -4,7 +4,8 @@ import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../../lib/content";
 
 export const metadata = {
-  title: "Leadership — Centre for Career Development, IIT Guwahati",
+  title: "Leadership",
+  description: "Head of Centre and former Heads of the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function LeadershipPage() {

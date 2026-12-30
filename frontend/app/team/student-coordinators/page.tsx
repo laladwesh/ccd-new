@@ -4,7 +4,8 @@ import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory, groupBy } from "../../../lib/content";
 
 export const metadata = {
-  title: "Student Coordinators — Centre for Career Development, IIT Guwahati",
+  title: "Student Coordinators",
+  description: "Student Coordinators of the Centre for Career Development, IIT Guwahati, by team and department.",
 };
 
 const groupOrder = ["Industry Liaison", "Logistics - Operations", "Logistics - Technical", "Training & Skilling"];

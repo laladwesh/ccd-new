@@ -5,7 +5,9 @@ import Footer from "../../../components/layout/Footer";
 import { getInternshipProcedureSteps } from "../../../lib/content";
 
 export const metadata = {
-  title: "Internship Procedure — Centre for Career Development, IIT Guwahati",
+  title: "Internship Procedure",
+  description:
+    "Step-by-step internship procedure followed by the Centre for Career Development, IIT Guwahati.",
 };
 
 const relatedLinks = [

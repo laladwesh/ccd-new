@@ -4,7 +4,9 @@ import TeamCard from "../../../components/ui/TeamCard";
 import { getEvent, getIndustryConclave2026Detail } from "../../../lib/content";
 
 export const metadata = {
-  title: "Industry Conclave 2026 — Centre for Career Development, IIT Guwahati",
+  title: "Industry Conclave 2026",
+  description:
+    "Recap of Industry Conclave 2026 at IIT Guwahati, bringing together industry leaders, recruiters, and academic experts for strategic dialogues.",
 };
 
 export default function IndustryConclave2026Page() {

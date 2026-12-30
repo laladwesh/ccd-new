@@ -40,9 +40,9 @@ const heroImages = [
 ];
 
 export const metadata = {
-  title: "Centre for Career Development — Indian Institute of Technology Guwahati",
+  title: { absolute: "Centre for Career Development — Indian Institute of Technology Guwahati" },
   description:
-    "Centre for Career Development (CCD), Indian Institute of Technology Guwahati — the Institute's placement cell.",
+    "Centre for Career Development (CCD) at IIT Guwahati centrally handles campus placements and internships — placement procedure, brochures, placement reports, FAQs, and contacts for recruiters and students.",
 };
 
 export default function HomePage() {

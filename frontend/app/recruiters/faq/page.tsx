@@ -3,7 +3,9 @@ import Footer from "../../../components/layout/Footer";
 import { getFaq } from "../../../lib/content";
 
 export const metadata = {
-  title: "F.A.Q. for Companies — Centre for Career Development, IIT Guwahati",
+  title: "F.A.Q. for Companies",
+  description:
+    "Frequently asked questions for companies recruiting at IIT Guwahati through the Centre for Career Development.",
 };
 
 export default function RecruitersFaqPage() {

@@ -4,7 +4,9 @@ import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
-  title: "Brochures — Centre for Career Development, IIT Guwahati",
+  title: "Brochures",
+  description:
+    "Download placement brochures, department and school brochures from the Centre for Career Development, IIT Guwahati.",
 };
 
 export default function BrochuresPage() {

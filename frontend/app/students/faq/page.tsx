@@ -3,7 +3,9 @@ import Footer from "../../../components/layout/Footer";
 import { getFaq } from "../../../lib/content";
 
 export const metadata = {
-  title: "F.A.Q. for Students — Centre for Career Development, IIT Guwahati",
+  title: "F.A.Q. for Students",
+  description:
+    "Frequently asked questions for students about placements and internships at IIT Guwahati's Centre for Career Development.",
 };
 
 export default function StudentsFaqPage() {

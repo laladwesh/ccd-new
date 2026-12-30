@@ -3,7 +3,9 @@ import Footer from "../../../components/layout/Footer";
 import { getEligibility } from "../../../lib/content";
 
 export const metadata = {
-  title: "Eligibility & Instructions — Centre for Career Development, IIT Guwahati",
+  title: "Eligibility & Instructions",
+  description:
+    "Eligibility criteria and instructions for students registering for placements and internships at IIT Guwahati.",
 };
 
 export default function EligibilityPage() {

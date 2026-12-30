@@ -3,7 +3,8 @@ import Footer from "../../../components/layout/Footer";
 import { getEvent } from "../../../lib/content";
 
 export const metadata = {
-  title: "Leadership Summit 2024 — Centre for Career Development, IIT Guwahati",
+  title: "Leadership Summit 2024",
+  description: "Recap of Leadership Summit 2024 at IIT Guwahati, hosted by the Centre for Career Development.",
 };
 
 export default function LeadershipSummit2024Page() {

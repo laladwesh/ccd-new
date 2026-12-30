@@ -4,7 +4,9 @@ import DocumentList from "../../../components/ui/DocumentList";
 import { getDocuments } from "../../../lib/content";
 
 export const metadata = {
-  title: "Placement Reports — Centre for Career Development, IIT Guwahati",
+  title: "Placement Reports",
+  description:
+    "Annual placement report PDFs published by the Centre for Career Development, IIT Guwahati, 2003–2026.",
 };
 
 export default function ReportsPage() {
