@@ -5,6 +5,7 @@ import Footer from "../components/layout/Footer";
 import HeroCarousel from "../components/ui/HeroCarousel";
 import { getAnnouncements, getEvent, getMessages, getSiteProfile, getTeamByCategory, getWhyRecruit } from "../lib/content";
 import MessagesSection from "../components/sections/MessagesSection";
+import { withBase } from "../lib/basePath";
 
 const EMAIL_PATTERN = /[\w.+-]+@[\w-]+\.[\w.-]+/g;
 
@@ -99,15 +100,15 @@ export default function HomePage() {
             Organizations.
           </p>
           <div className="hero-cta-row">
-            <a className="btn btn-secondary" href="/recruiters">
+            <a className="btn btn-secondary" href={withBase("/recruiters")}>
               For Recruiters
             </a>
-            <a className="btn btn-secondary" href="/students">
+            <a className="btn btn-secondary" href={withBase("/students")}>
               For Students
             </a>
           </div>
           <a
-            href="/placement-procedure"
+            href={withBase("/placement-procedure")}
             className="type-body inline-flex items-center gap-2 text-paper mt-6"
           >
             View the placement procedure
@@ -130,7 +131,7 @@ export default function HomePage() {
               {conclave.venue}
             </p>
             <p style={{ marginTop: 16 }}>
-              <a href={`/events/${conclave.slug}`} className="type-body" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+              <a href={withBase(`/events/${conclave.slug}`)} className="type-body" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                 View Conclave Recap &amp; Details
                 <ChevronRight size={20} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
               </a>

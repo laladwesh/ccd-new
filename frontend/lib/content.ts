@@ -4,7 +4,6 @@ import announcements from "../content/announcements.json";
 import events from "../content/events.json";
 import whyRecruit from "../content/why-recruit.json";
 import documents from "../content/documents.json";
-import instituteFacts from "../content/institute-facts.json";
 import recruitersPage from "../content/recruiters.json";
 import studentsPage from "../content/students.json";
 import team from "../content/team.json";
@@ -33,7 +32,6 @@ export type Announcement = {
   type: string;
   bodyText: string;
   date: string | null;
-  dateStatus: string;
   linkUrl: string | null;
   linkLabel?: string;
   contactEmail: string | null;
@@ -51,7 +49,6 @@ export type EventItem = {
   overviewText: string;
   homeSnippetTitle?: string;
   homeSnippetBody?: string;
-  twoDayWordingStatus?: string;
   heroImageAsset: string | null;
   registrationUrl: string | null;
 };
@@ -96,10 +93,6 @@ export function getDocuments(category: string) {
   return documents
     .filter((d) => d.category === category && d.active)
     .sort((a, b) => a.order - b.order);
-}
-
-export function getInstituteFacts() {
-  return instituteFacts;
 }
 
 export function getRecruitersPage() {

@@ -56,7 +56,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
         <div className="flex items-center justify-between gap-3 rounded-[20px] lg:rounded-full bg-paper px-4 py-3 lg:px-10 lg:py-0 shadow-[0_8px_24px_rgba(0,0,0,0.12)] min-h-16 lg:min-h-20">
           <Link href="/" className="flex items-center gap-3 lg:gap-4 min-w-0">
             <img
-              src={profile.logoAsset}
+              src={withBase(profile.logoAsset)}
               alt="Indian Institute of Technology Guwahati crest"
               className="h-9 w-9 sm:h-10 sm:w-10 lg:h-14 lg:w-14 object-contain shrink-0"
             />
@@ -82,7 +82,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
                 return (
                   <li key={item.href} className="group/nav relative flex self-stretch items-center">
                     <a
-                      href={item.href}
+                      href={withBase(item.href)}
                       aria-current={isActive ? "page" : undefined}
                       className={`group/link relative inline-block py-1 font-body font-semibold text-body tracking-wide no-underline transition-colors ${
                         isActive ? "text-forest" : "text-muted hover:text-ink"
@@ -100,7 +100,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
                         <ul className="list-none m-0 p-0">
                           {item.children.map((child) => (
                             <li key={child.href}>
-                              <a href={child.href} className="nav-dropdown-link">
+                              <a href={withBase(child.href)} className="nav-dropdown-link">
                                 {child.label}
                                 <ChevronRight size={16} strokeWidth={1.75} aria-hidden="true" />
                               </a>
@@ -114,7 +114,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
               })}
               <li>
                 <a
-                  href="/contact"
+                  href={withBase("/contact")}
                   aria-current={pathname === "/contact" ? "page" : undefined}
                   className={`group relative inline-block py-1 font-body font-semibold text-body tracking-wide no-underline transition-colors ${
                     pathname === "/contact" ? "text-forest" : "text-muted hover:text-ink"
@@ -143,7 +143,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
                 return (
                   <li key={item.href}>
                     <a
-                      href={item.href}
+                      href={withBase(item.href)}
                       aria-current={isActive ? "page" : undefined}
                       className={`flex items-center justify-between py-3.5 px-3 rounded-xl font-body font-semibold text-body no-underline transition-colors ${
                         isActive ? "text-forest bg-band" : "text-ink hover:bg-band"

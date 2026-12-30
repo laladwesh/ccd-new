@@ -7,8 +7,6 @@ import { getDocumentsByIds } from "../../lib/content";
 
 type HubContent = {
   title: string;
-  updatedAt: string | null;
-  updatedAtStatus: string;
   leadParagraph: string;
   mainPoints: Array<{
     title: string;

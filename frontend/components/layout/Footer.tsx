@@ -1,5 +1,6 @@
 import { Mail, Phone } from "lucide-react";
 import { getSiteProfile } from "../../lib/content";
+import { withBase } from "../../lib/basePath";
 
 // Social icons are the official LinkedIn and Instagram brand assets, not
 // from lucide-react (which ships no brand/social logos) — see REPORT.md
@@ -49,19 +50,19 @@ export default function Footer() {
           <div>
             <h3>CCD Team</h3>
             <ul>
-              <li><a href="/team/leadership">Head of Centre</a></li>
-              <li><a href="/team/faculty-coordinators">Faculty Coordinators</a></li>
-              <li><a href="/team/lead-student-coordinators">Student Coordinators</a></li>
-              <li><a href="/team#administrative-staff">Administrative Staff</a></li>
+              <li><a href={withBase("/team/leadership")}>Head of Centre</a></li>
+              <li><a href={withBase("/team/faculty-coordinators")}>Faculty Coordinators</a></li>
+              <li><a href={withBase("/team/lead-student-coordinators")}>Student Coordinators</a></li>
+              <li><a href={withBase("/team#administrative-staff")}>Administrative Staff</a></li>
             </ul>
           </div>
           <div>
             <h3>For Companies</h3>
             <ul>
-              <li><a href="/placement-procedure">Placement Process</a></li>
-              <li><a href="/documents/brochures">Brochures</a></li>
-              <li><a href="/documents/reports">Placement Reports</a></li>
-              <li><a href="/recruiters/faq">F.A.Q.s</a></li>
+              <li><a href={withBase("/placement-procedure")}>Placement Process</a></li>
+              <li><a href={withBase("/documents/brochures")}>Brochures</a></li>
+              <li><a href={withBase("/documents/reports")}>Placement Reports</a></li>
+              <li><a href={withBase("/recruiters/faq")}>F.A.Q.s</a></li>
               <li><a href="https://iitg.ac.in/intern/auth/login/recruiter" target="_blank" rel="noreferrer">Internship Portal</a></li>
               <li><a href="https://iitg.ac.in/placements/auth/login/recruiter" target="_blank" rel="noreferrer">Placement Portal</a></li>
             </ul>
@@ -69,8 +70,8 @@ export default function Footer() {
           <div>
             <h3>For Students</h3>
             <ul>
-              <li><a href="/students">Resume Builder &amp; Resources</a></li>
-              <li><a href="/students/faq">F.A.Q.s</a></li>
+              <li><a href={withBase("/students")}>Resume Builder &amp; Resources</a></li>
+              <li><a href={withBase("/students/faq")}>F.A.Q.s</a></li>
               <li><a href="https://iitg.ac.in/intern/auth/login/" target="_blank" rel="noreferrer">Internship Portal</a></li>
               <li><a href="https://iitg.ac.in/placements/auth/login/" target="_blank" rel="noreferrer">Placement Portal</a></li>
               <li><a href="https://iitg.ac.in/dday" target="_blank" rel="noreferrer">DDay Portal</a></li>
@@ -90,7 +91,7 @@ export default function Footer() {
                 if (!icon) return null;
                 return (
                   <a key={s.platform} href={s.url} aria-label={`CCD on ${icon.alt}`}>
-                    <img src={icon.src} alt="" width={20} height={20} aria-hidden="true" />
+                    <img src={withBase(icon.src)} alt="" width={20} height={20} aria-hidden="true" />
                   </a>
                 );
               })}

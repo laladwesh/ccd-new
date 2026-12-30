@@ -14,14 +14,5 @@
     { "address": "internship@iitg.ac.in", "purpose": "Internships" },
     { "address": "cdo.ccd@iitg.ac.in", "purpose": "Career Development Officer" },
     { "address": "ccd.techsupport@iitg.ac.in", "purpose": "Technical issues or queries" }
-  ],
-  "formFields": [
-    { "name": "company_name", "label": "Company Name", "type": "text", "required": true },
-    { "name": "name", "label": "Your Name", "type": "text", "required": true },
-    { "name": "designation", "label": "Your Designation", "type": "text", "required": true },
-    { "name": "phone", "label": "Your Phone Number", "type": "tel", "required": true },
-    { "name": "email", "label": "Your Email", "type": "email", "required": true },
-    { "name": "message", "label": "Message", "type": "textarea", "required": true }
-  ],
-  "formDestination": "placement@iitg.ac.in"
+  ]
 }
