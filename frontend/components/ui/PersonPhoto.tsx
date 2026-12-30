@@ -2,18 +2,8 @@ export default function PersonPhoto({ src, alt, size = 96 }: { src?: string; alt
   if (!src) {
     return (
       <div
-        className="type-caption"
-        style={{
-          width: size,
-          height: size,
-          border: "1px solid var(--color-rule)",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          textAlign: "center",
-          color: "var(--color-muted)",
-          padding: 8,
-        }}
+        className="type-caption flex items-center justify-center text-center rounded-full border border-rule text-muted bg-band shrink-0"
+        style={{ width: size, height: size, padding: 8 }}
       >
         Photo to be supplied
       </div>
@@ -25,7 +15,8 @@ export default function PersonPhoto({ src, alt, size = 96 }: { src?: string; alt
       alt={alt}
       width={size}
       height={size}
-      style={{ width: size, height: size, objectFit: "cover" }}
+      className="rounded-full object-cover ring-1 ring-rule shrink-0"
+      style={{ width: size, height: size }}
     />
   );
 }

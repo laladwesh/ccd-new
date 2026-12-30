@@ -1,0 +1,25 @@
+# dependencies (any subproject: frontend/, backend/)
+**/node_modules/
+
+# build output
+frontend/.next/
+frontend/out/
+backend/dist/
+
+# env files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

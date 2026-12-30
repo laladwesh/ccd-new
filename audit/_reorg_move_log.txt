@@ -1,0 +1,33 @@
+index.html -> archive/legacy-html/index.html
+for_companies.html -> archive/legacy-html/for_companies.html
+for_students.html -> archive/legacy-html/for_students.html
+ccd_team.html -> archive/legacy-html/ccd_team.html
+contact_us.html -> archive/legacy-html/contact_us.html
+head_ccd.html -> archive/legacy-html/head_ccd.html
+faculty_coordinators.html -> archive/legacy-html/faculty_coordinators.html
+lead_student_coordinators.html -> archive/legacy-html/lead_student_coordinators.html
+student_coordinators.html -> archive/legacy-html/student_coordinators.html
+department_representatives.html -> archive/legacy-html/department_representatives.html
+reports.html -> archive/legacy-html/reports.html
+brochures.html -> archive/legacy-html/brochures.html
+policies.html -> archive/legacy-html/policies.html
+faq_companies.html -> archive/legacy-html/faq_companies.html
+faq_students.html -> archive/legacy-html/faq_students.html
+eligibility.html -> archive/legacy-html/eligibility.html
+industry_conclave.html -> archive/legacy-html/industry_conclave.html
+leadership_summit.html -> archive/legacy-html/leadership_summit.html
+assets/bootstrap/* -> archive/legacy-assets/bootstrap/
+assets/css/* -> archive/legacy-assets/css/
+assets/fonts/* -> archive/legacy-assets/fonts/
+assets/js/* -> archive/legacy-assets/js/
+images/ -> archive/legacy-assets/leadership-summit-images/
+manifest.json -> archive/legacy-html/manifest.json
+sitemap.xml -> archive/legacy-html/sitemap.xml
+assets/bootstrap/.DS_Store -> archive/legacy-assets/bootstrap/.DS_Store (junk file, not sensitive)
+screenshots/ -> planning/screenshots/ (session work product, not legacy)
+assets/ (docs/, img/) -> frontend/public/assets/ (no JSON path changes needed — Next.js public/ serves at root, paths already matched)
+frontend/app/specimen/ -> frontend/dev-only/specimen/ (out of Next.js route tree, so it no longer builds into frontend/out/)
+frontend/app/specimen-b/ -> frontend/dev-only/specimen-b/ (same reason)
+frontend/public/icons/LI-In-Bug.png -> archive/unused/icons/LI-In-Bug.png (unused LinkedIn blue variant, not deleted)
+frontend/public/icons/Instagram_Glyph_Black.svg -> archive/unused/icons/Instagram_Glyph_Black.svg (unused Instagram black variant, not deleted)
+2026-12-28: frontend/content/messages.json -> archive/pending-approval/messages.json (Director/Head messages taken off public pages pending written approval; getMessages() and its JSX removed from frontend/app/page.tsx and frontend/lib/content.ts)

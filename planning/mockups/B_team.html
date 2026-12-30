@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction B — Team</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style-B.css">
+<style>
+  .pagehead{padding:var(--sp-64) 0 var(--sp-48)}
+  .group{margin-bottom:var(--sp-64)}
+  .group-head{display:flex;align-items:baseline;gap:var(--sp-16);margin-bottom:var(--sp-32)}
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-48) var(--sp-32)}
+  .person{border-top:1px solid var(--color-border);padding-top:var(--sp-16)}
+  .avatar{width:44px;height:44px;border-radius:50%;background:var(--color-surface);border:1px solid var(--color-border);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-style:italic;color:var(--color-navy);font-size:var(--fs-body);margin-bottom:var(--sp-16)}
+  .consent-note{margin-top:var(--sp-32);color:var(--color-text-secondary)}
+
+  @media (max-width:768px){
+    .site-header .container{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .site-header nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .people{grid-template-columns:1fr 1fr;gap:var(--sp-24) var(--sp-16)}
+  }
+</style>
+</head>
+<body>
+  <header class="site-header"><div class="container">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><span>Centre for Career Development</span></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">Recruiters</a></li><li><a href="#">Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+  <div class="container">
+    <div class="pagehead"><h1 class="type-h1">The Team</h1></div>
+
+    <div class="group">
+      <div class="group-head"><span class="type-caption">Head of Centre</span></div>
+      <div class="people">
+        <div class="person"><div class="avatar">JJ</div><div class="type-body" style="font-weight:600">Dr. John Jose</div><div class="type-small">Head of Centre, CCD</div></div>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><span class="type-caption">Overall Faculty Coordinators</span></div>
+      <div class="people">
+        <div class="person"><div class="avatar">RT</div><div class="type-body" style="font-weight:600">Dr. Rajkumar P. Thummer</div><div class="type-small">Faculty Coordinator</div></div>
+        <div class="person"><div class="avatar">BP</div><div class="type-body" style="font-weight:600">Dr. Biranchi Panda</div><div class="type-small">Faculty Coordinator</div></div>
+        <div class="person"><div class="avatar">AS</div><div class="type-body" style="font-weight:600">Dr. Aariya Sen</div><div class="type-small">Faculty Coordinator</div></div>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head"><span class="type-caption">Placement &amp; Training Officers</span></div>
+      <div class="people">
+        <div class="person"><div class="avatar">AG</div><div class="type-body" style="font-weight:600">Ms. Akangshita Goswami</div><div class="type-small">Career Development Officer</div></div>
+        <div class="person"><div class="avatar">VJ</div><div class="type-body" style="font-weight:600">Mr. Vishesh Jindal</div><div class="type-small">Placement &amp; Training Officer</div></div>
+      </div>
+    </div>
+    <p class="type-small consent-note">Photos and direct contact details appear only once consent is confirmed with each individual.</p>
+  </div>
+  <footer class="observatory" style="margin-top:var(--sp-32)"><div class="container">© 2026 Centre for Career Development, Indian Institute of Technology Guwahati</div></footer>
+</body>
+</html>

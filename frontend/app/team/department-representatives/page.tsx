@@ -1,6 +1,7 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
+import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../../lib/content";
 
 export const metadata = {
@@ -26,24 +27,15 @@ export default function DepartmentRepresentativesPage() {
 
       <section className="section section-band">
         <div className="container">
-          <table>
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th className="hidden sm:table-cell">Programme</th>
-                <th>Specialisation</th>
-              </tr>
-            </thead>
-            <tbody>
-              {reps.map((p, i) => (
-                <tr key={`${p.name}-${i}`}>
-                  <td>{p.name}</td>
-                  <td className="hidden sm:table-cell">{p.programme}</td>
-                  <td>{p.specialisation ?? "—"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <div className="team-card-grid">
+            {reps.map((p, i) => (
+              <TeamCard
+                key={`${p.name}-${i}`}
+                name={p.name}
+                lines={[p.programme, p.specialisation ?? "—"]}
+              />
+            ))}
+          </div>
           <div className="mt-4">
             <ToBeConfirmed>
               Rows for &ldquo;Samual&rdquo; and &ldquo;Gaurav&rdquo; show a first name only in the source — their

@@ -5,7 +5,11 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Head of Centre, CCD / Professor (Dept. of CSE)",
-    "photoAsset": "/assets/img/Faculty Heads/john_jose.jpg"
+    "photoAsset": "/assets/img/Faculty Heads/john_jose.jpg",
+    "phone": "+91-361-258-2171/3201",
+    "email": "hocccd@iitg.ac.in",
+    "homepage": "https://www.iitg.ac.in/johnjose/",
+    "linkedin": "https://www.linkedin.com/in/john-jose-bb8431106/"
   },
   {
     "name": "Dr. Lalit Mohan Pandey",
@@ -86,7 +90,12 @@
     "consentStatus": "unconfirmed",
     "role": "Faculty Coordinator for Placement / Associate Professor (Dept. of BSBE)",
     "coordinatorId": "fc1",
-    "openItem": "Email to be confirmed. The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page."
+    "openItem": "The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page.",
+    "phone": "+91 70868 67025",
+    "email": "fc1ccd@iitg.ac.in",
+    "homepage": "https://www.iitg.ac.in/biotech/faculty_profile.php?fname=Rajkumar&lname=P.%20Thummer&iitg=1140&mail=rthu@iitg.ac.in",
+    "linkedin": "https://www.linkedin.com/in/rajkumar-thummer-6b24366/",
+    "photoAsset": "/assets/img/Faculty Heads/thummer.jpg"
   },
   {
     "name": "Dr. Biranchi Panda",
@@ -95,7 +104,12 @@
     "consentStatus": "unconfirmed",
     "role": "Faculty Coordinator for Internship / Associate Professor (Dept. of Mechanical Engineering)",
     "coordinatorId": "fc2",
-    "openItem": "Email to be confirmed. The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page. This person also appears as a Department Faculty Coordinator for two departments on this page — role/department assignment to be confirmed."
+    "openItem": "The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page. This person also appears as a Department Faculty Coordinator for two departments on this page — role/department assignment to be confirmed.",
+    "phone": "+91 96330 37489",
+    "email": "fc2ccd@iitg.ac.in",
+    "homepage": "https://www.iitg.ac.in/mech/faculty/pandabiranchi/",
+    "linkedin": "https://www.linkedin.com/in/biranchi-panda-067ba437/",
+    "photoAsset": "/assets/img/Faculty Heads/panda.jpg"
   },
   {
     "name": "Dr. Aariya Sen",
@@ -104,7 +118,12 @@
     "consentStatus": "unconfirmed",
     "role": "Faculty Coordinator for Training and Skilling / Assistant Professor (School of Business)",
     "coordinatorId": "fc3",
-    "openItem": "Email to be confirmed (the source page's email link text and underlying address do not match). The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page."
+    "openItem": "The source page's mailto href literally reads fc2ccd@iitg.ac.in while the visible link text reads fc3ccd@iitg.ac.in — fc3ccd@iitg.ac.in is shown here as the correct address, per CCD confirmation. The fc1/fc2/fc3 label-to-person mapping was confirmed by CCD on 2026-12-28 (fc1 = Thummer, fc2 = Panda, fc3 = Aariya Sen); the conflicting mapping shown on the Industry Conclave page is therefore the one in error, not this page.",
+    "phone": "+91 82819 52268",
+    "email": "fc3ccd@iitg.ac.in",
+    "homepage": "https://www.iitg.ac.in/sob/faculty_profile.php?id=YWFyaXlhc2Vu",
+    "linkedin": "https://www.linkedin.com/in/aariyasen/",
+    "photoAsset": "https://iitg.ac.in/storage/faculty/8968Aariya-Sen.jpg"
   },
   {
     "name": "Prof. Nitin Chaudhary",
@@ -274,7 +293,10 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Career Development Officer",
-    "photoAsset": "/assets/img/TPO/CDO.jpeg"
+    "photoAsset": "/assets/img/TPO/CDO.jpeg",
+    "phone": "+91 91014 67789 / +91-361-258-2174",
+    "email": "cdo.ccd@iitg.ac.in",
+    "linkedin": "https://www.linkedin.com/in/akangkshita-goswami-a0a962207"
   },
   {
     "name": "Mr. Vishesh Jindal",
@@ -282,7 +304,10 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Personality Development Trainer",
-    "photoAsset": "/assets/img/TPO/pdt.png"
+    "photoAsset": "/assets/img/TPO/pdt.png",
+    "phone": "+91 7897895420",
+    "email": "pdt.ccd@iitg.ac.in",
+    "linkedin": "https://www.linkedin.com/in/vishesh-jindal-02425b299/"
   },
   {
     "name": "Hitesh Arjunbhai Ramrakhiyani",
@@ -292,7 +317,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Hitesh.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9033551761",
+    "linkedin": "https://www.linkedin.com/in/hitesh-arjunbhai-ramrakhiyani-121882200/"
   },
   {
     "name": "Kumud Malik",
@@ -302,7 +329,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Kumud.jpeg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9588212326",
+    "linkedin": "https://www.linkedin.com/in/kumud-m-5004a0224/"
   },
   {
     "name": "Chandrashekhar Rao",
@@ -312,7 +341,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Chandrashekhar.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "7222940112",
+    "linkedin": "https://www.linkedin.com/in/ch-chandrashekhar-rao-2232511b5"
   },
   {
     "name": "Rishav Bharti",
@@ -322,7 +353,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Rishav.PNG",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "8529098807",
+    "linkedin": "https://www.linkedin.com/in/rishav-bharti-36441637b"
   },
   {
     "name": "Aadit Siroya",
@@ -332,7 +365,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Aadit.jpg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "8879822258",
+    "linkedin": "https://www.linkedin.com/in/aadit-siroya-abab7a2a4"
   },
   {
     "name": "Ravit Chatrath",
@@ -342,7 +377,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Ravit.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "7454063847",
+    "linkedin": "https://www.linkedin.com/in/ravit-chatrath"
   },
   {
     "name": "Saksham Kumar Bansal",
@@ -352,7 +389,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Saksham.jpeg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9878692965",
+    "linkedin": "https://www.linkedin.com/in/bansalsaksham231/"
   },
   {
     "name": "Shivam",
@@ -362,7 +401,9 @@
     "role": "Lead Student Coordinator",
     "department": "Industry Liaison",
     "photoAsset": "/assets/img/LSC26-27/Shivam.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9279439406",
+    "linkedin": "https://www.linkedin.com/in/shivam-umaru/"
   },
   {
     "name": "Nena Thokchom",
@@ -372,7 +413,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/Nena.jpeg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9863479499",
+    "linkedin": "https://www.linkedin.com/in/nena-thokchom-4a132a213"
   },
   {
     "name": "Abhishek Anand",
@@ -382,7 +425,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/AA.jpg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9386364468",
+    "linkedin": "https://www.linkedin.com/in/abhishek772001"
   },
   {
     "name": "Krupakar Reddy Akiti",
@@ -392,7 +437,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/Krupakar.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9110572643",
+    "linkedin": "https://www.linkedin.com/in/krupakar-reddy-akiti-699386230"
   },
   {
     "name": "Abhinav Soni",
@@ -402,7 +449,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/Abhinav.jpg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "8319316263",
+    "linkedin": "https://www.linkedin.com/in/abhinav-soni-4484b429a"
   },
   {
     "name": "Gaurav Anand",
@@ -412,7 +461,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/Gaurav.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "8865011121",
+    "linkedin": "https://www.linkedin.com/in/gaurav-anand-26b380296"
   },
   {
     "name": "Avinash Gupta",
@@ -422,7 +473,9 @@
     "role": "Lead Student Coordinator",
     "department": "Logistics Support",
     "photoAsset": "/assets/img/LSC26-27/Avinash.jpeg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "9838368756",
+    "linkedin": "https://www.linkedin.com/in/avinash-gupta-58171828a/"
   },
   {
     "name": "Rahul Raj",
@@ -432,7 +485,9 @@
     "role": "Lead Student Coordinator",
     "department": "Training & Skilling",
     "photoAsset": "/assets/img/LSC26-27/Rahul.JPG",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "8877083918",
+    "linkedin": "https://www.linkedin.com/in/rahul-raj-2578a331b/"
   },
   {
     "name": "Ishika Mandal",
@@ -442,7 +497,8 @@
     "role": "Lead Student Coordinator",
     "department": "Training & Skilling",
     "photoAsset": "/assets/img/LSC26-27/Ishika.jpg",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "6295994207"
   },
   {
     "name": "Pratyush Kumar Jha",
@@ -452,7 +508,9 @@
     "role": "Lead Student Coordinator",
     "department": "Training & Skilling",
     "photoAsset": "/assets/img/LSC26-27/Pratyush.png",
-    "cohortYear": "26-27"
+    "cohortYear": "26-27",
+    "phone": "7549976158",
+    "linkedin": "https://www.linkedin.com/in/pratyush-kumar-jha-39050a2aa/"
   },
   {
     "name": "Mayank Agrawal",
@@ -1880,7 +1938,9 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Superintendent",
-    "photoAsset": "/assets/img/Administrative Staff/bablu_das.jpg"
+    "photoAsset": "/assets/img/Administrative Staff/bablu_das.jpg",
+    "phone": "+91-361-258-2175",
+    "email": "bablu@iitg.ac.in"
   },
   {
     "name": "Rupinder Singh",
@@ -1888,7 +1948,9 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Superintendent",
-    "photoAsset": "/assets/img/Administrative Staff/rupinder.jpeg"
+    "photoAsset": "/assets/img/Administrative Staff/rupinder.jpeg",
+    "phone": "+91-361-258-2175",
+    "email": "rupinder@iitg.ac.in"
   },
   {
     "name": "Durga Sarma",
@@ -1896,7 +1958,9 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Senior Attendant",
-    "photoAsset": "/assets/img/Administrative Staff/durga.jpeg"
+    "photoAsset": "/assets/img/Administrative Staff/durga.jpeg",
+    "phone": "+91-361-258-2172",
+    "email": "durga.s@iitg.ac.in"
   },
   {
     "name": "Abhinab Jyoti Boruah",
@@ -1904,7 +1968,9 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Technical Staff",
-    "photoAsset": "/assets/img/Administrative Staff/abhinab.jpg"
+    "photoAsset": "/assets/img/Administrative Staff/abhinab.jpg",
+    "phone": "+91-690-080-6405",
+    "email": "abhinab19@rnd.iitg.ac.in"
   },
   {
     "name": "Perkyson Shadap",
@@ -1912,6 +1978,8 @@
     "active": true,
     "consentStatus": "unconfirmed",
     "role": "Technical Staff",
-    "photoAsset": "/assets/img/Administrative Staff/perkyson.jpg"
+    "photoAsset": "/assets/img/Administrative Staff/perkyson.jpg",
+    "phone": "+91-813-380-3720",
+    "email": "pshadap@rnd.iitg.ac.in"
   }
 ]

@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@600&family=Public+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --color-primary: #16233A;
+  --color-ink: #1B1F27;
+  --color-muted: #5E6573;
+  --color-paper: #FFFFFF;
+  --color-band: #F5F1EA;
+  --color-rule: #DCD6CC;
+  --color-accent: #9A7440;
+  --font-heading: "Newsreader", Georgia, serif;
+  --font-body: "Public Sans", Arial, sans-serif;
+  --space-8: 8px; --space-16: 16px; --space-24: 24px; --space-32: 32px; --space-48: 48px; --space-64: 64px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-paper); font-family: var(--font-body); color: var(--color-ink); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+.site-header {
+  background: var(--color-paper);
+  border-bottom: 1px solid var(--color-rule);
+}
+.site-header .bar {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand { display: flex; align-items: center; gap: 16px; }
+.brand .crest { width: 36px; height: 36px; border-radius: 50%; background: var(--color-primary); }
+.brand .name { font-family: var(--font-heading); font-weight: 600; font-size: 17px; color: var(--color-primary); }
+nav.links { display: flex; align-items: center; gap: 32px; }
+nav.links a { font-family: var(--font-body); font-weight: 600; font-size: 14px; color: var(--color-ink); text-decoration: none; }
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 24px;
+  background: var(--color-primary); color: #fff;
+  font-family: var(--font-body); font-weight: 600; font-size: 14px;
+  text-decoration: none; border-radius: 2px;
+}
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 24px;
+  background: transparent; color: #fff; border: 1px solid #fff;
+  font-family: var(--font-body); font-weight: 600; font-size: 14px;
+  text-decoration: none; border-radius: 2px;
+}
+
+@media (max-width: 480px) {
+  .site-header .bar { flex-direction: column; align-items: flex-start; gap: 16px; padding: 16px 0; min-height: auto; }
+  nav.links { flex-direction: column; align-items: flex-start; gap: 12px; width: 100%; }
+  .btn-primary { width: 100%; }
+}

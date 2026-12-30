@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A — Documents</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style-A.css">
+<style>
+  .masthead-strip{background:var(--color-navy-strong);color:#dfe6f0;font-size:var(--fs-caption)}
+  .masthead-strip .container{display:flex;justify-content:space-between;height:36px;align-items:center}
+  .masthead-strip a{color:#fff;text-decoration:none;margin-left:var(--sp-24)}
+  .pagehead{padding:var(--sp-48) 0 var(--sp-32)}
+  .pagehead .crumb{margin-bottom:var(--sp-12)}
+  .tab-row{display:flex;gap:var(--sp-32);border-bottom:1px solid var(--color-border);margin-bottom:var(--sp-8)}
+  .tab-row a{text-decoration:none;padding-bottom:var(--sp-12);display:inline-block;border-bottom:2px solid transparent}
+  .tab-row a.active{border-bottom-color:var(--color-gold);color:var(--color-navy)}
+  .section{padding:0 0 var(--sp-64)}
+  table.register td.title{font-weight:600;color:var(--color-navy)}
+  table.register td.num{text-align:right;font-family:var(--font-heading);color:var(--color-gold)}
+
+  @media (max-width:768px){
+    .masthead .main{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .masthead nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .tab-row{flex-wrap:wrap;gap:var(--sp-16)}
+    table.register{font-size:var(--fs-small)}
+    table.register th:nth-child(3),table.register td:nth-child(3){display:none}
+  }
+</style>
+</head>
+<body>
+  <div class="masthead-strip"><div class="container">
+    <span>Tel: +91-361-258-2175 &nbsp;&nbsp; ccd@iitg.ac.in</span>
+    <span><a href="#">Recruiter Portal</a><a href="#">Student Portal</a></span>
+  </div></div>
+  <header class="masthead"><div class="container main">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><div><div class="type-label" style="color:var(--color-text-secondary)">IIT Guwahati</div><div class="type-h3">Centre for Career Development</div></div></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">For Recruiters</a></li><li><a href="#">For Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+
+  <div class="container">
+    <div class="pagehead">
+      <div class="type-caption crumb">Home / Documents</div>
+      <h1 class="type-h1">Register of Documents</h1>
+    </div>
+    <div class="section">
+      <div class="tab-row">
+        <a class="active type-label">All (8)</a>
+        <a class="type-label" style="color:var(--color-text-secondary)">Reports (2)</a>
+        <a class="type-label" style="color:var(--color-text-secondary)">Brochures (2)</a>
+        <a class="type-label" style="color:var(--color-text-secondary)">Policies (2)</a>
+        <a class="type-label" style="color:var(--color-text-secondary)">Forms (2)</a>
+      </div>
+      <table class="register">
+        <thead><tr><th style="width:52%">Title</th><th>Category</th><th>Period</th><th style="text-align:right">Ref.</th></tr></thead>
+        <tbody>
+          <tr><td class="title type-body">Placement Report 2025 – 2026</td><td class="type-small">Report</td><td class="type-small">2025–26</td><td class="num">01</td></tr>
+          <tr><td class="title type-body">Placement Report 2024 – 2025</td><td class="type-small">Report</td><td class="type-small">2024–25</td><td class="num">02</td></tr>
+          <tr><td class="title type-body">Overall Brochure 2027</td><td class="type-small">Brochure</td><td class="type-small">2027</td><td class="num">03</td></tr>
+          <tr><td class="title type-body">Department Brochure — Computer Science &amp; Engineering</td><td class="type-small">Brochure</td><td class="type-small">2026</td><td class="num">04</td></tr>
+          <tr><td class="title type-body">Internship Policies 25–26</td><td class="type-small">Policy</td><td class="type-small">2025–26</td><td class="num">05</td></tr>
+          <tr><td class="title type-body">Placement Policies 25–26</td><td class="type-small">Policy</td><td class="type-small">2025–26</td><td class="num">06</td></tr>
+          <tr><td class="title type-body">Job Application Form (JAF)</td><td class="type-small">Form</td><td class="type-small">—</td><td class="num">07</td></tr>
+          <tr><td class="title type-body">Internship NOC</td><td class="type-small">Form</td><td class="type-small">—</td><td class="num">08</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer class="registrar"><div class="container"><h3 class="type-h3">Centre for Career Development</h3></div></footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction B — Event</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style-B.css">
+<style>
+  .event-hero{position:relative;height:420px;background:linear-gradient(to top,rgba(11,37,69,.9),rgba(11,37,69,.15)),url('../../assets/img/talk_image.jpg') center/cover;display:flex;align-items:flex-end}
+  .event-hero .inner{padding:var(--sp-48) 0;color:#fff}
+  .event-hero .type-caption{color:var(--color-gold)}
+  .event-hero .type-display{color:#fff;font-size:4rem}
+  .event-body{display:grid;grid-template-columns:7fr 5fr;gap:var(--sp-64);padding:var(--sp-64) 0}
+  .sched{display:flex;gap:var(--sp-24);padding:var(--sp-16) 0;border-top:1px solid var(--color-border)}
+  .sched:first-of-type{border-top:none}
+  .sched .time{font-family:var(--font-heading);font-style:italic;color:var(--color-gold);width:70px;flex-shrink:0}
+
+  @media (max-width:768px){
+    .site-header .container{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .site-header nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .event-hero .type-display{font-size:2.75rem}
+    .event-body{grid-template-columns:1fr;gap:var(--sp-32)}
+  }
+</style>
+</head>
+<body>
+  <header class="site-header"><div class="container">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><span>Centre for Career Development</span></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">Recruiters</a></li><li><a href="#">Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+
+  <div class="event-hero"><div class="container inner">
+    <div class="type-caption">Archive Record · 11 May 2026</div>
+    <h1 class="type-display">Industry Conclave</h1>
+  </div></div>
+
+  <div class="container">
+    <div class="event-body">
+      <div>
+        <p class="type-body-lg">Industry Conclave 2026 was a high-impact, two-day engagement platform that enabled organizations to connect with exceptional talent at the Institute, strengthen their campus presence, and build strategic partnerships.</p>
+        <h2 class="type-h2" style="margin:var(--sp-48) 0 var(--sp-24)">Schedule</h2>
+        <div class="sched"><span class="type-label time">09:00</span><span class="type-body">Registration &amp; Welcome Address</span></div>
+        <div class="sched"><span class="type-label time">10:30</span><span class="type-body">Panel Discussion — Talent &amp; Innovation</span></div>
+        <div class="sched"><span class="type-label time">14:00</span><span class="type-body">Breakout Sessions with Departments</span></div>
+        <div class="sched"><span class="type-label time">16:30</span><span class="type-body">Closing Remarks</span></div>
+      </div>
+      <div>
+        <p class="pull">Bringing together industry leaders, domain experts and the Institute's brightest students.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="observatory"><div class="container">© 2026 Centre for Career Development, Indian Institute of Technology Guwahati</div></footer>
+</body>
+</html>

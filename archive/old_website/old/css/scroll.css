@@ -1,0 +1,38 @@
+@media (min-width: 729px) {
+.scroll-img {
+  width: 100%;
+display:none;
+  height: 142px;
+  overflow: hidden;
+  font-size: 0;
+  border-left:0px;
+  border-right:0px;
+}
+}
+@media (max-width: 729px) {
+.scroll-img {
+display:none;
+  border: 1px solid rgb(202, 202, 202);
+  width: 100%;
+  height: 142px;
+  overflow: hidden;
+  font-size: 0;
+}
+}
+.scroll-img ul {
+  width: 700px;
+  height: auto;
+  margin: 0;
+}
+.scroll-img ul li {
+  display: inline-block;
+  margin: 10px 0 10px 10px;
+}
+#demo4.scroll-img ul,
+#Recruiters.scroll-img ul {
+  width: 1500px;
+}
+#Recruiters-btn {
+  width: 680px;
+  padding-top: 10px;
+}

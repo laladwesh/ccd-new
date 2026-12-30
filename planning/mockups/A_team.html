@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A — Team</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style-A.css">
+<style>
+  .masthead-strip{background:var(--color-navy-strong);color:#dfe6f0;font-size:var(--fs-caption)}
+  .masthead-strip .container{display:flex;justify-content:space-between;height:36px;align-items:center}
+  .masthead-strip a{color:#fff;text-decoration:none;margin-left:var(--sp-24)}
+  .pagehead{padding:var(--sp-48) 0 var(--sp-32)}
+  .pagehead .crumb{margin-bottom:var(--sp-12)}
+  .roster-group{padding:var(--sp-32) 0;border-top:1px solid var(--color-border)}
+  .roster-group:first-child{border-top:none}
+  .roster-group .label{margin-bottom:var(--sp-24)}
+  .roster-row{display:grid;grid-template-columns:48px 1fr 1fr;align-items:center;gap:var(--sp-16);padding:var(--sp-12) 0;border-top:1px solid var(--color-border)}
+  .roster-row:first-of-type{border-top:none}
+  .avatar{width:36px;height:36px;border-radius:50%;background:var(--color-surface);border:1px solid var(--color-border);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);color:var(--color-navy);font-size:var(--fs-small);font-weight:700}
+  .consent-note{margin-top:var(--sp-48);padding:var(--sp-16);background:var(--color-surface);border-radius:var(--radius)}
+
+  @media (max-width:768px){
+    .masthead .main{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .masthead nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .roster-row{grid-template-columns:36px 1fr;grid-template-rows:auto auto;row-gap:var(--sp-4)}
+    .roster-row span:nth-child(3){grid-column:2}
+  }
+</style>
+</head>
+<body>
+  <div class="masthead-strip"><div class="container">
+    <span>Tel: +91-361-258-2175 &nbsp;&nbsp; ccd@iitg.ac.in</span>
+    <span><a href="#">Recruiter Portal</a><a href="#">Student Portal</a></span>
+  </div></div>
+  <header class="masthead"><div class="container main">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><div><div class="type-label" style="color:var(--color-text-secondary)">IIT Guwahati</div><div class="type-h3">Centre for Career Development</div></div></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">For Recruiters</a></li><li><a href="#">For Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+
+  <div class="container">
+    <div class="pagehead">
+      <div class="type-caption crumb">Home / Team</div>
+      <h1 class="type-h1">Placement Team</h1>
+    </div>
+
+    <div class="roster-group">
+      <div class="type-caption label">Head of Centre</div>
+      <div class="roster-row"><span class="avatar">JJ</span><span class="type-body" style="font-weight:600">Dr. John Jose</span><span class="type-small">Head of Centre, CCD</span></div>
+    </div>
+
+    <div class="roster-group">
+      <div class="type-caption label">Overall Faculty Coordinators</div>
+      <div class="roster-row"><span class="avatar">RT</span><span class="type-body" style="font-weight:600">Dr. Rajkumar P. Thummer</span><span class="type-small">Faculty Coordinator</span></div>
+      <div class="roster-row"><span class="avatar">BP</span><span class="type-body" style="font-weight:600">Dr. Biranchi Panda</span><span class="type-small">Faculty Coordinator</span></div>
+      <div class="roster-row"><span class="avatar">AS</span><span class="type-body" style="font-weight:600">Dr. Aariya Sen</span><span class="type-small">Faculty Coordinator</span></div>
+    </div>
+
+    <div class="roster-group">
+      <div class="type-caption label">Placement &amp; Training Officers</div>
+      <div class="roster-row"><span class="avatar">AG</span><span class="type-body" style="font-weight:600">Ms. Akangshita Goswami</span><span class="type-small">Career Development Officer</span></div>
+      <div class="roster-row"><span class="avatar">VJ</span><span class="type-body" style="font-weight:600">Mr. Vishesh Jindal</span><span class="type-small">Placement &amp; Training Officer</span></div>
+    </div>
+
+    <div class="consent-note">
+      <span class="type-small">Photos and direct contact details are shown only once consent is confirmed with each individual — see <code>planning/02-content-model.md</code>.</span>
+    </div>
+  </div>
+
+  <footer class="registrar" style="margin-top:var(--sp-64)"><div class="container"><h3 class="type-h3">Centre for Career Development</h3></div></footer>
+</body>
+</html>

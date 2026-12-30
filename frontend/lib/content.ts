@@ -139,6 +139,10 @@ export type TeamMember = {
   consentStatus: "unconfirmed" | "confirmed" | "declined";
   active: boolean;
   openItem?: string;
+  phone?: string;
+  email?: string;
+  homepage?: string;
+  linkedin?: string;
 };
 
 export function getTeamByCategory(category: TeamCategory): TeamMember[] {

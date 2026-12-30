@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A — Event</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style-A.css">
+<style>
+  .masthead-strip{background:var(--color-navy-strong);color:#dfe6f0;font-size:var(--fs-caption)}
+  .masthead-strip .container{display:flex;justify-content:space-between;height:36px;align-items:center}
+  .masthead-strip a{color:#fff;text-decoration:none;margin-left:var(--sp-24)}
+  .pagehead{padding:var(--sp-48) 0 var(--sp-32)}
+  .pagehead .crumb{margin-bottom:var(--sp-12)}
+  .event-grid{display:grid;grid-template-columns:7fr 5fr;gap:var(--sp-64);padding-bottom:var(--sp-64)}
+  .archive-badge{display:inline-block;border:1px solid var(--color-border);color:var(--color-text-secondary);padding:var(--sp-4) var(--sp-12);border-radius:var(--radius);margin-bottom:var(--sp-16)}
+  .schedule-row{display:grid;grid-template-columns:120px 1fr;gap:var(--sp-16);padding:var(--sp-16) 0;border-top:1px solid var(--color-border)}
+  .schedule-row:first-child{border-top:none}
+
+  @media (max-width:768px){
+    .masthead .main{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .masthead nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .event-grid{grid-template-columns:1fr;gap:var(--sp-32)}
+  }
+</style>
+</head>
+<body>
+  <div class="masthead-strip"><div class="container">
+    <span>Tel: +91-361-258-2175 &nbsp;&nbsp; ccd@iitg.ac.in</span>
+    <span><a href="#">Recruiter Portal</a><a href="#">Student Portal</a></span>
+  </div></div>
+  <header class="masthead"><div class="container main">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><div><div class="type-label" style="color:var(--color-text-secondary)">IIT Guwahati</div><div class="type-h3">Centre for Career Development</div></div></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">For Recruiters</a></li><li><a href="#">For Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+
+  <div class="container">
+    <div class="pagehead">
+      <div class="type-caption crumb">Home / Events / Industry Conclave 2026</div>
+      <span class="type-label archive-badge">Archive Record</span>
+      <h1 class="type-h1">Industry Conclave 2026</h1>
+    </div>
+    <div class="event-grid">
+      <div>
+        <p class="type-body-lg">Industry Conclave 2026 was a high-impact, two-day engagement platform that enabled organizations to connect with exceptional talent at the Institute, strengthen their campus presence, and build strategic partnerships.</p>
+        <hr class="rule" style="margin:var(--sp-32) 0">
+        <h2 class="type-h2" style="margin-bottom:var(--sp-24)">Schedule</h2>
+        <div class="schedule-row"><span class="type-label">09:00</span><span class="type-body">Registration &amp; Welcome Address</span></div>
+        <div class="schedule-row"><span class="type-label">10:30</span><span class="type-body">Panel Discussion — Talent &amp; Innovation</span></div>
+        <div class="schedule-row"><span class="type-label">14:00</span><span class="type-body">Breakout Sessions with Departments</span></div>
+        <div class="schedule-row"><span class="type-label">16:30</span><span class="type-body">Closing Remarks</span></div>
+      </div>
+      <div class="fact-box" style="align-self:start">
+        <div class="row"><span class="k">Date</span><span class="v">11 May 2026</span></div>
+        <div class="row"><span class="k">Venue</span><span class="v">IIT Guwahati</span></div>
+        <div class="row"><span class="k">Status</span><span class="v">Concluded</span></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="registrar"><div class="container"><h3 class="type-h3">Centre for Career Development</h3></div></footer>
+</body>
+</html>

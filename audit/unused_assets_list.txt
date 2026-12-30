@@ -1,0 +1,94 @@
+assets/css/for_students.html
+assets/css/styles.min.css
+assets/docs/brochures/Overall-Brochure-2025.pdf
+assets/docs/brochures/dept/CDMR.pdf
+assets/docs/brochures/dept/CSE.pdf
+assets/docs/brochures/dept/DB Biosciences and Bioengineering.pdf
+assets/docs/brochures/dept/DB Centre for Intelligence Cyber-Physical-System.pdf
+assets/docs/brochures/dept/DB Chemical .pdf
+assets/docs/brochures/dept/DB Data Science.pdf
+assets/docs/brochures/dept/DB Energy.pdf
+assets/docs/brochures/dept/DB Health Science.pdf
+assets/docs/brochures/dept/DB MS(R) E-Mobility.pdf
+assets/docs/brochures/dept/DB Mathematics.pdf
+assets/docs/brochures/dept/DB Mechanical.pdf
+assets/docs/brochures/dept/DB Robotics and AI.pdf
+assets/docs/brochures/dept/DB School of Business New.pdf
+assets/docs/brochures/dept/DB School of Business Old.pdf
+assets/docs/brochures/dept/DB School of Business.pdf
+assets/docs/brochures/dept/DB School of Data Science and Artificial Intelligence.pdf
+assets/docs/brochures/dept/DB School of Energy Science and Engineering.pdf
+assets/docs/brochures/dept/DB School of Health Sciences and Technology.pdf
+assets/docs/brochures/dept/EEE.pdf
+assets/docs/brochures/dept/Mehta_Data_Science_DB.pdf
+assets/docs/brochures/dept/dsai_brochure.pdf
+assets/docs/brochures/dept/health science.pdf
+assets/docs/brochures/dept/hss/hss_placement.pdf
+assets/docs/brochures/dept/hss/stud_dev_std.pdf
+assets/docs/brochures/dept/hss/stud_lib_arts.pdf
+assets/docs/brochures/dept_26/hss/hss_placement.pdf
+assets/docs/brochures/dept_26/hss/stud_dev_std.pdf
+assets/docs/brochures/dept_26/hss/stud_lib_arts.pdf
+assets/docs/brochures/profile/ML.pdf
+assets/docs/policies/AIPC.pdf
+assets/fonts/FontAwesome.otf
+assets/img/APCS-24/Amal_1.jpg
+assets/img/APCS-24/Anshuman Singh.png
+assets/img/APCS-24/Bibhuti_.jpg
+assets/img/APCS-24/DivyanshMishra.JPG
+assets/img/APCS-24/Durga.jpg
+assets/img/APCS-24/LeenaPawar.jpeg
+assets/img/APCS-24/Mahee.jpg
+assets/img/APCS-24/Mayank.jpg
+assets/img/APCS-24/Megh.jpeg
+assets/img/APCS-24/Rajat.jpg.jpg
+assets/img/APCS-24/Sai_Yalgam.jpg
+assets/img/APCS-24/Suman .jpg
+assets/img/APCS-24/Vansh.jpg
+assets/img/APCS-24/Vipin kumar.png
+assets/img/APCS-24/Vishnu.jpg
+assets/img/APCS-24/pooja.jpg
+assets/img/Administrative Staff/manash.jpg
+assets/img/Administrative Staff/nripen.png
+assets/img/Faculty Heads/Vivek Padmanabha.jpg
+assets/img/Faculty Heads/indrani_kar.jpg
+assets/img/Faculty Heads/lalit_mohan_pandey.jpg
+assets/img/LSC25-26/Bhargavi.png
+assets/img/LSC25-26/Himank.jpg
+assets/img/LSC25-26/Soumya.jpg
+assets/img/LSC26-27/Arun.png
+assets/img/LSC26-27/Gaurav.jpg
+assets/img/LSC26-27/Rahul.JPG
+assets/img/LSC26-27/Rishav.PNG
+assets/img/LSC26-27/rao.jpeg
+assets/img/OPC23-24/Ankush.jpg
+assets/img/OPC23-24/IMG_0458.jpg
+assets/img/OPC23-24/Rethyam.jpeg
+assets/img/OPC23-24/Samarth.jpg
+assets/img/OPC23-24/Shubham.jpg
+assets/img/OPC23-24/TPO/Munish Sharma.jpeg
+assets/img/OPC23-24/nitya-removebg-preview.png
+assets/img/OPC23-24/pankaj.jpg
+assets/img/OPC23-24/prakhar2.jpg
+assets/img/OPC23-24/rethyam_in_suite.jpeg
+assets/img/OPC24-25/makrand.jpg
+assets/img/TPO/Munish Sharma.jpeg
+assets/img/TPO/Pranamika S. Kakati.jpeg
+assets/img/ajeev-ahuja.jpeg
+assets/img/pk_iyer.jpg
+assets/img/products/2.jpg
+assets/img/products/3.jpg
+assets/img/team/avatar1.jpg
+assets/img/team/avatar2.jpg
+assets/img/team/avatar3.jpg
+assets/img/team/avatar4.jpg
+assets/img/team/avatar5.jpg
+assets/img/team/avatar6.jpg
+assets/js/script.min.js
+assets/js/smart-forms.min.min.js
+images/Vivek_Padmanabha.jpg
+images/foot.png
+images/footer.png
+images/iitg-bg.png
+images/indrani_kar.jpg
+images/lalit_mohan_pandey.jpg

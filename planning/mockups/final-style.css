@@ -1,0 +1,154 @@
+/* ===================================================================
+   CCD PLACEMENT CELL — FINAL DIRECTION (single direction, per brief)
+   Formal, restrained. No cards, no centred hero, no icon tiles,
+   no pills, no shadows, no gradients.
+=================================================================== */
+
+:root{
+  /* ---- Colour tokens (placeholder until official IITG brand values confirmed) ----
+     Contrast verified (WCAG 2.1), see planning/08-final-decisions.md for the full table:
+     ink on paper 15.58:1 · slate on paper 5.71:1 · forest(navy) on paper 11.24:1
+     paper on forest 11.24:1 · ink on band 14.04:1 · slate on band 5.15:1
+     accent on paper 4.45:1 (below 4.5 — large text/UI/non-text only, never body copy)
+     footer-secondary on forest 6.25:1 (dedicated token so footer secondary text stays AA) */
+  --navy:   #23412F;  /* "forest" — header, footer, primary buttons, headings */
+  --ink:    #1C2620;  /* body text */
+  --slate:  #5B6A60;  /* secondary text, captions, metadata (on paper/band only) */
+  --paper:  #FFFFFF;  /* page background */
+  --offwhite:#F5F3EC; /* "band" — alternating section backgrounds only */
+  --rule:   #D8DDD5;  /* dividers, table borders (decorative, not text) */
+  --gold:   #8F7438;  /* "accent olive-gold" — lines, focus rings, icons, large text only */
+  --footer-secondary: #B9C4BB; /* secondary text ON the forest footer — slate fails there (1.97:1); this is 6.25:1 */
+  --footer-muted: #9FAEA4;     /* dimmest footer text (copyright line) — 4.85:1 on forest, still AA */
+
+  /* ---- Font families ---- */
+  --font-heading: 'Source Serif 4', Georgia, serif;   /* weight 600 only */
+  --font-body:    'Source Sans 3', -apple-system, sans-serif; /* 400 and 600 only */
+
+  /* ---- Type scale (ratio 1.25), named tokens, px values per brief ---- */
+  --fs-caption: 14px;  /* caption / label */
+  --fs-body:    17px;  /* body, desktop minimum */
+  --fs-body-mobile: 16px;
+  --fs-lead:    21px;  /* lead paragraph */
+  --fs-h3:      26px;
+  --fs-h2:      33px;
+  --fs-h1:      41px;
+  --fs-display: 52px;  /* home only */
+
+  /* ---- Spacing scale (px) — only these values used anywhere ---- */
+  --sp-8:8px; --sp-16:16px; --sp-24:24px; --sp-32:32px;
+  --sp-48:48px; --sp-64:64px; --sp-96:96px;
+
+  /* ---- Grid ---- */
+  --container-max: 1200px;
+  --gutter: var(--sp-24);
+  --radius: 4px;
+}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-font-smoothing:antialiased}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-body);font-weight:400;
+  font-size:var(--fs-body);line-height:1.6;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:var(--navy);text-decoration:underline}
+a:hover{color:#1A3425}
+a:visited{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.container{max-width:var(--container-max);margin:0 auto;padding:0 var(--sp-24)}
+
+/* ---- Type styles: left-aligned always, max 2 weights (400/600) ---- */
+h1,h2,h3{font-family:var(--font-heading);font-weight:600;line-height:1.2;letter-spacing:0;color:var(--navy);margin:0;text-align:left}
+.type-display{font-family:var(--font-heading);font-weight:600;font-size:var(--fs-display);line-height:1.2;color:var(--navy);margin:0;text-align:left}
+h1{font-size:var(--fs-h1)}
+h2{font-size:var(--fs-h2)}
+h3{font-size:var(--fs-h3)}
+.lead{font-family:var(--font-body);font-weight:400;font-size:var(--fs-lead);line-height:1.6;color:var(--ink);margin:0;max-width:70ch}
+p{font-family:var(--font-body);font-weight:400;font-size:var(--fs-body);line-height:1.6;color:var(--ink);margin:0;max-width:72ch}
+.caption{font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.meta{font-family:var(--font-body);font-weight:400;font-size:var(--fs-caption);color:var(--slate)}
+
+@media (max-width:768px){
+  body{font-size:var(--fs-body-mobile)}
+  p,.lead{font-size:var(--fs-body-mobile)}
+  .type-display{font-size:33px}
+  h1{font-size:26px}
+  h2{font-size:21px}
+  h3{font-size:17px}
+}
+
+/* ---- Section bands ---- */
+.section{padding:var(--sp-64) 0}
+.section-band{background:var(--offwhite)}
+@media (max-width:768px){ .section{padding:var(--sp-48) 0} }
+
+/* ---- Header: crest+name left, nav+one button right, 72px ---- */
+.site-header{height:72px;border-bottom:1px solid var(--rule);background:var(--paper)}
+.site-header .container{height:72px;display:flex;align-items:center;justify-content:space-between}
+.site-header .brand{display:flex;align-items:center;gap:var(--sp-16)}
+.site-header .brand img{height:40px}
+.site-header .brand .name{font-family:var(--font-heading);font-weight:600;font-size:17px;color:var(--navy)}
+.site-header nav{display:flex;align-items:center;gap:var(--sp-32)}
+.site-header nav ul{list-style:none;display:flex;gap:var(--sp-24);margin:0;padding:0}
+.site-header nav a{font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);color:var(--ink);text-decoration:none}
+.site-header nav a:hover{text-decoration:underline}
+
+/* ---- Buttons: rectangular, 4px radius, 44px min height ---- */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 var(--sp-24);border-radius:var(--radius);font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);text-decoration:none;letter-spacing:.02em;border:1px solid transparent}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:#0E1E38}
+.btn-secondary{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-secondary:hover{background:var(--offwhite)}
+.btn-primary:visited{color:#fff}
+.btn-secondary:visited{color:var(--navy)}
+.site-header nav a.btn-primary,.site-header nav a.btn-primary:visited{color:#fff}
+.site-header nav a.btn-secondary,.site-header nav a.btn-secondary:visited{color:var(--navy)}
+
+/* ---- Ruled list (replaces cards everywhere) ---- */
+.ruled-list .row{display:grid;grid-template-columns:40px 1fr;gap:var(--sp-24);padding:var(--sp-24) 0;border-top:1px solid var(--rule)}
+.ruled-list .row:first-child{border-top:none}
+.ruled-list .row .n{font-family:var(--font-heading);font-weight:600;color:var(--slate);font-size:var(--fs-body)}
+.ruled-list .row p{margin-top:var(--sp-8)}
+
+/* ---- Tables: used for all numeric/dated/structured data ---- */
+table{width:100%;border-collapse:collapse}
+table caption{text-align:left;font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--slate);padding-bottom:var(--sp-16)}
+table th{text-align:left;font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);letter-spacing:.04em;text-transform:uppercase;color:var(--slate);padding:var(--sp-16) var(--sp-16) var(--sp-16) 0;border-bottom:1px solid var(--navy)}
+table td{font-family:var(--font-body);font-weight:400;font-size:var(--fs-body);color:var(--ink);padding:var(--sp-16) var(--sp-16) var(--sp-16) 0;border-bottom:1px solid var(--rule);vertical-align:top}
+table td:last-child,table th:last-child{padding-right:0}
+table a{font-weight:600}
+
+/* ---- Dated list (announcements) ---- */
+.dated-list .entry{display:grid;grid-template-columns:140px 1fr;gap:var(--sp-24);padding:var(--sp-24) 0;border-top:1px solid var(--rule)}
+.dated-list .entry:first-child{border-top:none}
+.dated-list .entry .date{font-family:var(--font-body);font-weight:600;font-size:var(--fs-caption);color:var(--slate)}
+
+/* ---- Footer: navy, 4 columns ---- */
+.site-footer{background:var(--navy);color:var(--footer-secondary);padding:var(--sp-64) 0 var(--sp-32)}
+.site-footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-32)}
+.site-footer h3{color:#fff;font-size:var(--fs-caption);letter-spacing:.04em;text-transform:uppercase;font-weight:600;margin-bottom:var(--sp-16);font-family:var(--font-body)}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:var(--sp-8);font-size:var(--fs-caption)}
+.site-footer a{color:var(--footer-secondary)}
+.site-footer .legal{border-top:1px solid #3C5F43;margin-top:var(--sp-48);padding-top:var(--sp-24);font-size:var(--fs-caption);color:var(--footer-muted)}
+
+@media (max-width:768px){
+  .site-footer .cols{grid-template-columns:1fr 1fr;gap:var(--sp-32) var(--sp-16)}
+  .site-header{height:auto}
+  .site-header .container{height:auto;flex-direction:column;align-items:flex-start;gap:var(--sp-16);padding-top:var(--sp-16);padding-bottom:var(--sp-16)}
+  .site-header nav{width:100%;flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+  .site-header nav ul{flex-direction:column;align-items:flex-start;gap:var(--sp-8);width:100%}
+  .site-header .btn-primary{width:100%;text-align:center}
+}
+@media (max-width:480px){
+  .dated-list .entry,.ruled-list .row{grid-template-columns:1fr}
+  .site-footer .cols{grid-template-columns:1fr}
+}
+
+/* single-use accent rule (the one gold element per screen) */
+.accent-rule{border:none;border-top:2px solid var(--gold);width:56px}

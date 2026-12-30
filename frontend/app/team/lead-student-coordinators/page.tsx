@@ -1,7 +1,7 @@
 import Header from "../../../components/layout/Header";
 import Footer from "../../../components/layout/Footer";
 import ToBeConfirmed from "../../../components/ui/ToBeConfirmed";
-import PersonPhoto from "../../../components/ui/PersonPhoto";
+import TeamCard from "../../../components/ui/TeamCard";
 import { getTeamByCategory, groupBy } from "../../../lib/content";
 
 export const metadata = {
@@ -25,7 +25,7 @@ export default function LeadStudentCoordinatorsPage() {
       <section className="section">
         <div className="container">
           <p className="type-caption">Home / Team / Lead Student Coordinators</p>
-          <h1 className="type-h1" style={{ marginTop: 16 }}>
+          <h1 className="type-h1 mt-4">
             Lead Student Coordinators
           </h1>
         </div>
@@ -33,21 +33,17 @@ export default function LeadStudentCoordinatorsPage() {
 
       <section className="section section-band">
         <div className="container">
-          <p className="type-caption" style={{ marginBottom: 32 }}>
+          <p className="type-caption mb-8">
             Current cohort, 2026–27
           </p>
           {Object.entries(currentByGroup).map(([group, members]) => (
-            <div key={group} style={{ marginBottom: 48 }}>
-              <h2 className="type-h3" style={{ marginBottom: 16 }}>
+            <div key={group} className="mb-12">
+              <h2 className="type-h3 mb-4">
                 {group}
               </h2>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: 24 }}>
+              <div className="team-card-grid">
                 {members.map((p) => (
-                  <div key={p.name}>
-                    <PersonPhoto src={p.photoAsset} alt={p.name} />
-                    <p className="type-caption" style={{ marginTop: 8, fontWeight: 600 }}>{p.name}</p>
-                    <p className="type-caption" style={{ color: "var(--color-muted)" }}>{p.role}</p>
-                  </div>
+                  <TeamCard key={p.name} name={p.name} lines={[p.role]} photoAsset={p.photoAsset} showPhotoSlot />
                 ))}
               </div>
             </div>
@@ -57,10 +53,10 @@ export default function LeadStudentCoordinatorsPage() {
 
       <section className="section">
         <div className="container">
-          <h2 className="type-h2" style={{ marginBottom: 16 }}>
+          <h2 className="type-h2 mb-4">
             Previous Lead Student Coordinators
           </h2>
-          <p className="type-body" style={{ marginBottom: 32 }}>
+          <p className="type-body mb-8">
             Past cohorts, 2020–2026, shown by year.
           </p>
           {archiveOrder.map((year) => {
@@ -68,21 +64,17 @@ export default function LeadStudentCoordinatorsPage() {
             if (!members) return null;
             const flagged = members.find((m) => m.openItem);
             return (
-              <div key={year} style={{ marginBottom: 48 }}>
-                <h3 className="type-h3" style={{ marginBottom: 16 }}>
+              <div key={year} className="mb-12">
+                <h3 className="type-h3 mb-4">
                   {year}
                 </h3>
-                <table>
-                  <tbody>
-                    {members.map((p) => (
-                      <tr key={p.name}>
-                        <td>{p.name}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+                <div className="team-card-grid">
+                  {members.map((p) => (
+                    <TeamCard key={p.name} name={p.name} />
+                  ))}
+                </div>
                 {flagged && (
-                  <div style={{ marginTop: 16 }}>
+                  <div className="mt-4">
                     <ToBeConfirmed>{flagged.openItem}</ToBeConfirmed>
                   </div>
                 )}

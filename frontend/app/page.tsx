@@ -14,6 +14,8 @@ const heroImages = [
   { src: "/assets/img/home-carousel/slide-06.jpg", alt: "IIT Guwahati hostel buildings" },
   { src: "/assets/img/home-carousel/slide-07.jpg", alt: "IIT Guwahati main building at sunset" },
   { src: "/assets/img/home-carousel/slide-08.jpg", alt: "Aerial view of IIT Guwahati hostel blocks" },
+  { src: "/assets/img/home-carousel/slide-09.jpg", alt: "Aerial view of IIT Guwahati hostels and campus" },
+  { src: "/assets/img/home-carousel/slide-10.jpg", alt: "Aerial view of IIT Guwahati hostels at sunrise" },
 ];
 
 export const metadata = {
@@ -39,7 +41,7 @@ export default function HomePage() {
         <div className="hero-scrim" />
         <div className="hero-panel">
           <p className="type-caption hero-eyebrow">
-            Placement Cell, {profile.instituteName}
+            {profile.instituteName}
           </p>
           <h1 className="type-display">{profile.centreName}</h1>
           <hr className="accent-rule mt-6" />
@@ -48,7 +50,10 @@ export default function HomePage() {
             handles all aspects of campus placements for the graduating
             students of all Departments. CCD is well equipped with
             excellent infrastructure to support each and every stage of
-            the placement processes.
+            the placement processes. CCD staff members assist in arranging
+            Pre-Placement Talks, Written Tests, Group Discussions, and
+            Interviews etc. are made as per the requirements of the
+            Organizations.
           </p>
           <div className="hero-cta-row">
             <a className="btn btn-secondary" href="/recruiters">
@@ -58,15 +63,16 @@ export default function HomePage() {
               For Students
             </a>
           </div>
-          <p className="mt-6">
-            <a
-              href="/procedure"
-              className="type-body inline-flex items-center gap-2 text-footer-secondary"
-            >
-              View the placement procedure
-              <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
-            </a>
-          </p>
+        </div>
+
+        <div className="absolute left-6 md:left-12 bottom-4 z-[2] flex items-center h-14">
+          <a
+            href="/procedure"
+            className="type-body inline-flex items-center gap-2 text-footer-secondary"
+          >
+            View the placement procedure
+            <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
+          </a>
         </div>
       </section>
 

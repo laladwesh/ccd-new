@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { sourceSerif, plexSans } from "./fonts";
-import { newsreader, publicSans } from "./fonts-b";
+import { sora } from "./fonts-d";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${sourceSerif.variable} ${plexSans.variable} ${newsreader.variable} ${publicSans.variable}`}
+      className={`${sourceSerif.variable} ${plexSans.variable} ${sora.variable}`}
     >
       <body>{children}</body>
     </html>

@@ -1,7 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import Header from "../../components/layout/Header";
 import Footer from "../../components/layout/Footer";
-import PersonPhoto from "../../components/ui/PersonPhoto";
+import TeamCard from "../../components/ui/TeamCard";
 import { getTeamByCategory } from "../../lib/content";
 
 export const metadata = {
@@ -35,7 +35,8 @@ export default function TeamHubPage() {
       <section className="section">
         <div className="container">
           <h1 className="type-h1">Team</h1>
-          <p className="type-lead" style={{ marginTop: 24 }}>
+          <hr className="accent-rule mt-6" />
+          <p className="type-lead mt-6">
             The people of the Centre for Career Development, IIT Guwahati.
           </p>
         </div>
@@ -43,60 +44,66 @@ export default function TeamHubPage() {
 
       <section className="section section-band">
         <div className="container">
-          <a href="/team/leadership" className="type-h2" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginBottom: 32 }}>
+          <a href="/team/leadership" className="section-link type-h2">
             Head of Centre
-            <ChevronRight size={24} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
+            <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
-          <div style={{ display: "flex", gap: 24, alignItems: "flex-start" }}>
-            <PersonPhoto src={head.photoAsset} alt={head.name} />
-            <div>
-              <p className="type-body" style={{ fontWeight: 600 }}>{head.name}</p>
-              <p className="type-body">{head.role}</p>
-            </div>
+          <div className="team-card-grid">
+            <TeamCard
+              name={head.name}
+              lines={[head.role]}
+              photoAsset={head.photoAsset}
+              showPhotoSlot
+              email={head.email}
+              phone={head.phone}
+              homepage={head.homepage}
+              linkedin={head.linkedin}
+            />
           </div>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-          <a href="/team/faculty-coordinators" className="type-h2" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginBottom: 32 }}>
+          <a href="/team/faculty-coordinators" className="section-link type-h2">
             Faculty Coordinators
-            <ChevronRight size={24} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
+            <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
-          <table>
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th>Role</th>
-                <th>Email</th>
-              </tr>
-            </thead>
-            <tbody>
-              {facultyCoordinators.map((p, i) => (
-                <tr key={`${p.name}-${i}`}>
-                  <td>{p.name}</td>
-                  <td>{p.role}</td>
-                  <td className="type-caption">Email to be confirmed</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <div className="team-card-grid">
+            {facultyCoordinators.map((p, i) => (
+              <TeamCard
+                key={`${p.name}-${i}`}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot={!!p.photoAsset}
+                email={p.email}
+                phone={p.phone}
+                homepage={p.homepage}
+                linkedin={p.linkedin}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="section section-band">
         <div className="container">
-          <a href="/team/lead-student-coordinators" className="type-h2" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginBottom: 32 }}>
+          <a href="/team/lead-student-coordinators" className="section-link type-h2">
             Lead Student Coordinators 2026–27
-            <ChevronRight size={24} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
+            <ChevronRight size={24} strokeWidth={1.5} aria-hidden="true" />
           </a>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: 24 }}>
+          <div className="team-card-grid">
             {lscCurrent.map((p) => (
-              <div key={p.name}>
-                <PersonPhoto src={p.photoAsset} alt={p.name} />
-                <p className="type-caption" style={{ marginTop: 8, fontWeight: 600 }}>{p.name}</p>
-                <p className="type-caption" style={{ color: "var(--color-muted)" }}>{p.role}</p>
-              </div>
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                phone={p.phone}
+                linkedin={p.linkedin}
+              />
             ))}
           </div>
         </div>
@@ -109,11 +116,11 @@ export default function TeamHubPage() {
               <div className="row" key={s.href}>
                 <span className="n">{String(i + 1).padStart(2, "0")}</span>
                 <div>
-                  <a href={s.href} className="type-h3" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+                  <a href={s.href} className="section-link type-h3 mb-0">
                     {s.label}
-                    <ChevronRight size={20} strokeWidth={1.5} className="icon-interactive" aria-hidden="true" />
+                    <ChevronRight size={20} strokeWidth={1.5} aria-hidden="true" />
                   </a>
-                  <p className="type-body" style={{ marginTop: 8 }}>
+                  <p className="type-body mt-2">
                     {s.description}
                   </p>
                 </div>
@@ -125,16 +132,21 @@ export default function TeamHubPage() {
 
       <section className="section section-band">
         <div className="container">
-          <h2 className="type-h2" style={{ marginBottom: 32 }}>
+          <h2 className="type-h2 mb-8">
             Placement &amp; Training Officers
           </h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: 24 }}>
+          <div className="team-card-grid">
             {ptos.map((p) => (
-              <div key={p.name}>
-                <PersonPhoto src={p.photoAsset} alt={p.name} />
-                <p className="type-caption" style={{ marginTop: 8, fontWeight: 600 }}>{p.name}</p>
-                <p className="type-caption" style={{ color: "var(--color-muted)" }}>{p.role}</p>
-              </div>
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                email={p.email}
+                phone={p.phone}
+                linkedin={p.linkedin}
+              />
             ))}
           </div>
         </div>
@@ -142,16 +154,33 @@ export default function TeamHubPage() {
 
       <section className="section" id="administrative-staff">
         <div className="container">
-          <h2 className="type-h2" style={{ marginBottom: 32 }}>
+          <h2 className="type-h2 mb-8">
             Administrative Staff
           </h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: 24 }}>
-            {adminStaff.map((p) => (
-              <div key={p.name}>
-                <PersonPhoto src={p.photoAsset} alt={p.name} />
-                <p className="type-caption" style={{ marginTop: 8, fontWeight: 600 }}>{p.name}</p>
-                <p className="type-caption" style={{ color: "var(--color-muted)" }}>{p.role}</p>
-              </div>
+          <div className="team-card-grid team-card-grid--loose">
+            {adminStaff.filter((p) => p.role !== "Technical Staff").map((p) => (
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                email={p.email}
+                phone={p.phone}
+              />
+            ))}
+          </div>
+          <div className="team-card-grid team-card-grid--loose mt-8">
+            {adminStaff.filter((p) => p.role === "Technical Staff").map((p) => (
+              <TeamCard
+                key={p.name}
+                name={p.name}
+                lines={[p.role]}
+                photoAsset={p.photoAsset}
+                showPhotoSlot
+                email={p.email}
+                phone={p.phone}
+              />
             ))}
           </div>
         </div>

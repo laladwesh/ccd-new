@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CCD — Type Specimen</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="final-style.css">
+<style>
+  .wrap{max-width:1000px;margin:0 auto;padding:var(--sp-64) var(--sp-24)}
+  .row{display:grid;grid-template-columns:200px 1fr;gap:var(--sp-24);align-items:baseline;padding:var(--sp-16) 0;border-top:1px solid var(--rule)}
+  .row:first-of-type{border-top:none}
+  .meta{line-height:1.5}
+  .swatch-row{display:flex;gap:var(--sp-16);margin-top:var(--sp-24)}
+  .sw{width:130px}
+  .sw .chip{height:56px;border-radius:var(--radius);border:1px solid var(--rule)}
+  .sp-row{display:flex;align-items:center;gap:var(--sp-16);margin:var(--sp-8) 0}
+  .sp-row .bar{background:var(--navy);height:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="caption">CCD Placement Cell — Type Specimen — One Direction</p>
+  <h1 style="margin:var(--sp-16) 0 var(--sp-48)">Type Scale (ratio 1.25)</h1>
+
+  <div class="row"><div class="meta type-small">type-display<br>Source Serif 4 / 600<br>52px / 1.2 / 0</div><div class="type-display">Career Development</div></div>
+  <div class="row"><div class="meta">h1<br>Source Serif 4 / 600<br>41px / 1.2</div><h1 style="font-size:41px">Centre for Career Development</h1></div>
+  <div class="row"><div class="meta">h2<br>Source Serif 4 / 600<br>33px / 1.2</div><h2 style="font-size:33px">Why Recruit From the Institute</h2></div>
+  <div class="row"><div class="meta">h3<br>Source Serif 4 / 600<br>26px / 1.2</div><h3 style="font-size:26px">Rankings</h3></div>
+  <div class="row"><div class="meta">lead<br>Source Sans 3 / 400<br>21px / 1.6</div><p class="lead">CCD centrally coordinates campus placements and internships for graduating students across all departments.</p></div>
+  <div class="row"><div class="meta">body (minimum)<br>Source Sans 3 / 400<br>17px / 1.6</div><p>Ranked 8th nationally in the NIRF Engineering 2025 rankings, the Institute maintains sustained academic investment across its departments.</p></div>
+  <div class="row"><div class="meta">caption / label<br>Source Sans 3 / 600, upper<br>14px / 1.4 / +0.08em</div><p class="caption">Placement Reports</p></div>
+
+  <h2 style="margin:var(--sp-64) 0 var(--sp-24)">Colour Tokens</h2>
+  <div class="swatch-row">
+    <div class="sw"><div class="chip" style="background:#23412F"></div><p class="meta" style="margin-top:var(--sp-8)">forest<br>#23412F<br>11.24:1 on paper</p></div>
+    <div class="sw"><div class="chip" style="background:#1C2620"></div><p class="meta" style="margin-top:var(--sp-8)">ink<br>#1C2620<br>15.58:1 on paper</p></div>
+    <div class="sw"><div class="chip" style="background:#5B6A60"></div><p class="meta" style="margin-top:var(--sp-8)">muted<br>#5B6A60<br>5.71:1 on paper</p></div>
+    <div class="sw"><div class="chip" style="background:#F5F3EC"></div><p class="meta" style="margin-top:var(--sp-8)">band<br>#F5F3EC<br>(background only)</p></div>
+    <div class="sw"><div class="chip" style="background:#D8DDD5"></div><p class="meta" style="margin-top:var(--sp-8)">rule<br>#D8DDD5<br>(non-text border)</p></div>
+    <div class="sw"><div class="chip" style="background:#8F7438"></div><p class="meta" style="margin-top:var(--sp-8)">accent olive-gold<br>#8F7438<br>4.45:1 — large/UI only</p></div>
+  </div>
+  <table style="margin-top:var(--sp-32)">
+    <caption>Contrast ratios (WCAG 2.1), every pairing actually used</caption>
+    <thead><tr><th>Pairing</th><th>Ratio</th><th>AA normal text (≥4.5)</th><th>AA large text / UI (≥3.0)</th></tr></thead>
+    <tbody>
+      <tr><td>ink on paper</td><td>15.58:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>muted on paper</td><td>5.71:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>forest on paper (headings, links)</td><td>11.24:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>paper on forest (footer, buttons)</td><td>11.24:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>ink on band</td><td>14.04:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>muted on band</td><td>5.15:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>forest on band</td><td>10.12:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>accent on paper</td><td>4.45:1</td><td>Fail — not used for body/small text</td><td>Pass</td></tr>
+      <tr><td>accent on band</td><td>4.00:1</td><td>Fail — not used for body/small text</td><td>Pass</td></tr>
+      <tr><td>footer-secondary (#B9C4BB) on forest</td><td>6.25:1</td><td>Pass</td><td>Pass</td></tr>
+      <tr><td>footer-muted (#9FAEA4) on forest — copyright line</td><td>4.85:1</td><td>Pass</td><td>Pass</td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="margin:var(--sp-64) 0 var(--sp-24)">Spacing Scale (px)</h2>
+  <div class="sp-row"><span class="meta" style="width:30px">8</span><span class="bar" style="width:8px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">16</span><span class="bar" style="width:16px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">24</span><span class="bar" style="width:24px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">32</span><span class="bar" style="width:32px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">48</span><span class="bar" style="width:48px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">64</span><span class="bar" style="width:64px"></span></div>
+  <div class="sp-row"><span class="meta" style="width:30px">96</span><span class="bar" style="width:96px"></span></div>
+
+  <h2 style="margin:var(--sp-64) 0 var(--sp-24)">Buttons</h2>
+  <div style="display:flex;gap:var(--sp-16)">
+    <a class="btn btn-primary">Contact the Cell</a>
+    <a class="btn btn-secondary">View Documents</a>
+  </div>
+
+  <h2 style="margin:var(--sp-64) 0 var(--sp-24)">Table Style</h2>
+  <table>
+    <thead><tr><th>Title</th><th>Category</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Placement Policies 25–26</td><td>Policy</td><td>2025</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Internship Policies 25–26</td><td>Policy</td><td>2025</td><td><a href="#">Download</a></td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

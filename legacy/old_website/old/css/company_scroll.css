@@ -1,0 +1,20 @@
+.scroll-img {
+  width: 100%;
+display:none;
+  height: 142px;
+  overflow: hidden;
+  font-size: 0;
+}
+.scroll-img ul {
+  width: 700px;
+  height: 600px;
+  margin: 0;
+}
+.scroll-img ul li {
+  display: inline-block;
+  margin: 10px 0 10px 10px;
+}
+#Recruiters-btn {
+  width: 680px;
+  padding-top: 10px;
+}

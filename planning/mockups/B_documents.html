@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction B — Documents</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style-B.css">
+<style>
+  .pagehead{padding:var(--sp-64) 0 var(--sp-48);display:flex;justify-content:space-between;align-items:flex-end}
+  .tabs{display:flex;gap:var(--sp-32);margin-bottom:var(--sp-24)}
+  .tabs a{text-decoration:none;font-size:var(--fs-label);letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-secondary);padding-bottom:var(--sp-8);border-bottom:1px solid transparent}
+  .tabs a.active{color:var(--color-text);border-bottom-color:var(--color-gold)}
+
+  @media (max-width:768px){
+    .site-header .container{flex-direction:column;align-items:flex-start;gap:var(--sp-16)}
+    .site-header nav ul{flex-wrap:wrap;gap:var(--sp-16)}
+    .tabs{flex-wrap:wrap;gap:var(--sp-16)}
+    .index-table{font-size:var(--fs-small)}
+    .index-table th:nth-child(3),.index-table td:nth-child(3){display:none}
+  }
+</style>
+</head>
+<body>
+  <header class="site-header"><div class="container">
+    <div class="brand"><img src="../../assets/img/Logo/iitg-logo.png"><span>Centre for Career Development</span></div>
+    <nav><ul><li><a href="#">Home</a></li><li><a href="#">Recruiters</a></li><li><a href="#">Students</a></li><li><a href="#">Team</a></li><li><a href="#">Documents</a></li><li><a href="#">Events</a></li><li><a href="#">Contact</a></li></ul></nav>
+  </div></header>
+  <div class="container">
+    <div class="pagehead">
+      <h1 class="type-h1">Documents</h1>
+    </div>
+    <div class="tabs">
+      <a class="active">All</a><a>Reports</a><a>Brochures</a><a>Policies</a><a>Forms</a>
+    </div>
+    <table class="index-table">
+      <thead><tr><th>Title</th><th>Category</th><th>Period</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="type-body" style="font-weight:600">Placement Report 2025 – 2026</td><td class="type-small">Report</td><td class="type-small">2025–26</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Placement Report 2024 – 2025</td><td class="type-small">Report</td><td class="type-small">2024–25</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Overall Brochure 2027</td><td class="type-small">Brochure</td><td class="type-small">2027</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Department Brochure — CSE</td><td class="type-small">Brochure</td><td class="type-small">2026</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Internship Policies 25–26</td><td class="type-small">Policy</td><td class="type-small">2025–26</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Placement Policies 25–26</td><td class="type-small">Policy</td><td class="type-small">2025–26</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Job Application Form (JAF)</td><td class="type-small">Form</td><td class="type-small">—</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+        <tr><td class="type-body" style="font-weight:600">Internship NOC</td><td class="type-small">Form</td><td class="type-small">—</td><td style="text-align:right"><a class="btn-text" href="#">Download</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <footer class="observatory" style="margin-top:var(--sp-64)"><div class="container">© 2026 Centre for Career Development, Indian Institute of Technology Guwahati</div></footer>
+</body>
+</html>

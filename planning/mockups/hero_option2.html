@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Hero Option 2 — split-screen, flat panel + photo</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .hero {
+    display: flex;
+    width: 100%;
+    min-height: 560px;
+  }
+  .hero .panel {
+    flex: 0 0 44%;
+    background: var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px 56px;
+  }
+  .hero .photo {
+    flex: 1 1 auto;
+    background: url('life-img.jpg') center / cover no-repeat;
+  }
+  .hero .eyebrow { font-family: var(--font-body); font-weight: 600; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #D8D2C4; }
+  .hero h1 { font-family: var(--font-heading); font-weight: 600; font-size: 40px; line-height: 1.15; color: #fff; margin: 12px 0 0; }
+  .hero p.lead { font-family: var(--font-body); font-size: 17px; line-height: 1.5; color: #E3E0D6; margin-top: 20px; max-width: 46ch; }
+  .hero .cta-row { display: flex; gap: 16px; margin-top: 28px; flex-wrap: wrap; }
+  .hero .rule { border: none; border-top: 2px solid var(--color-accent); width: 56px; margin: 24px 0 0; }
+  @media (max-width: 480px) {
+    .hero { flex-direction: column; min-height: auto; }
+    .hero .panel { flex: none; padding: 40px 24px; }
+    .hero .photo { flex: none; height: 220px; }
+    .hero h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <div class="brand">
+        <div class="crest"></div>
+        <span class="name">Centre for Career Development</span>
+      </div>
+      <nav class="links">
+        <a href="#">Home</a>
+        <a href="#">For Recruiters</a>
+        <a href="#">For Students</a>
+        <a href="#">Team</a>
+        <a href="#">Documents</a>
+        <a href="#">Events</a>
+        <a class="btn-primary" href="#" style="color:#fff;">Contact the Cell</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="panel">
+      <p class="eyebrow">Placement Cell, IIT Guwahati</p>
+      <h1>Centre for Career Development</h1>
+      <hr class="rule" />
+      <p class="lead">Centre for Career Development (CCD) of the Institute centrally handles all aspects of campus placements for the graduating students of all Departments.</p>
+      <div class="cta-row">
+        <a class="btn-secondary" href="#">For Recruiters</a>
+        <a class="btn-secondary" href="#">For Students</a>
+      </div>
+    </div>
+    <div class="photo"></div>
+  </section>
+
+  <div class="container" style="padding-top: 48px; padding-bottom: 48px;">
+    <p style="font-family: var(--font-body); color: var(--color-muted); font-size: 14px;">— page continues below in the normal paper/band container-width sections —</p>
+  </div>
+</body>
+</html>

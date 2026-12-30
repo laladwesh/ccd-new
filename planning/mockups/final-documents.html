@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Documents — Centre for Career Development</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="final-style.css">
+<style>
+  .pagehead{padding:var(--sp-48) 0 var(--sp-32)}
+  .pagehead .meta{margin-bottom:var(--sp-16)}
+  @media (max-width:768px){
+    table.documents{font-size:14px}
+    table.documents th:nth-child(3),table.documents td:nth-child(3){display:none}
+  }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="container">
+  <div class="brand">
+    <img src="../../assets/img/Logo/iitg-logo.png" alt="Indian Institute of Technology Guwahati crest">
+    <span class="name">Centre for Career Development</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">For Recruiters</a></li>
+      <li><a href="#">For Students</a></li>
+      <li><a href="#">Team</a></li>
+      <li><a href="#">Documents</a></li>
+      <li><a href="#">Events</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#">Contact the Cell</a>
+  </nav>
+</div></header>
+
+<div class="container">
+  <div class="pagehead">
+    <p class="meta">Home / Documents</p>
+    <h1>Documents</h1>
+  </div>
+
+  <table class="documents">
+    <caption>Reports</caption>
+    <thead><tr><th>Title</th><th>Category</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Placement Report, 2025 – 2026</td><td>Report</td><td>2025</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Placement Report, 2024 – 2025</td><td>Report</td><td>2024</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Placement Report, 2023 – 2024</td><td>Report</td><td>2023</td><td><a href="#">Download</a></td></tr>
+    </tbody>
+  </table>
+
+  <table class="documents" style="margin-top:var(--sp-48)">
+    <caption>Brochures</caption>
+    <thead><tr><th>Title</th><th>Category</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Overall Brochure, 2027</td><td>Brochure</td><td>2027</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Department Brochure — Computer Science and Engineering</td><td>Brochure</td><td>2026</td><td><a href="#">Download</a></td></tr>
+    </tbody>
+  </table>
+
+  <table class="documents" style="margin-top:var(--sp-48)">
+    <caption>Policies and Forms</caption>
+    <thead><tr><th>Title</th><th>Category</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>Internship Policies, 25–26</td><td>Policy</td><td>2025</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Placement Policies, 25–26</td><td>Policy</td><td>2025</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Job Application Form</td><td>Form</td><td>—</td><td><a href="#">Download</a></td></tr>
+      <tr><td>Internship NOC</td><td>Form</td><td>—</td><td><a href="#">Download</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<footer class="site-footer" style="margin-top:var(--sp-96)"><div class="container">
+  <div class="cols">
+    <div><h3>Centre for Career Development</h3><ul><li>Indian Institute of Technology Guwahati</li><li>Guwahati, Assam 781039</li></ul></div>
+    <div><h3>For Companies</h3><ul><li><a href="#">Placement Process</a></li><li><a href="#">Reports</a></li></ul></div>
+    <div><h3>For Students</h3><ul><li><a href="#">Resources</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li>Tel: +91-361-258-2175</li><li><a href="mailto:ccd@iitg.ac.in">ccd@iitg.ac.in</a></li></ul></div>
+  </div>
+  <div class="legal">© <span id="y"></span> Centre for Career Development, Indian Institute of Technology Guwahati</div>
+</div></footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
